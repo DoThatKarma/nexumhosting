@@ -30,11 +30,11 @@
     <h2>{{ t.agent.detail_title }}</h2>
     <p class="section-sub">{{ t.agent.detail_intro }}</p>
     <div class="card-grid">
-      <article class="card glass clip"><h3>{{ t.agent.d1_title }}</h3><p>{{ t.agent.d1_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.agent.d2_title }}</h3><p>{{ t.agent.d2_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.agent.d3_title }}</h3><p>{{ t.agent.d3_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.agent.d4_title }}</h3><p>{{ t.agent.d4_body }}</p></article>
+      {% for d in t.agent.details %}
+      <article class="card glass clip"><h3>{{ d.title }}</h3><p>{{ d.body }}</p></article>
+      {% endfor %}
     </div>
+    {% if t.agent.resources_note %}<p class="muted" style="margin-top:1.2rem">{{ t.agent.resources_note }}</p>{% endif %}
     <p class="more-link"><a href="{{ prefix }}/#pricing">{{ t.agent.mid_cta_2 }} &rarr;</a></p>
   </div>
 </section>
