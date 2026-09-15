@@ -62,7 +62,11 @@
           <div><dt>{{ t.pricing.pro_r4 }}</dt><dd>{{ t.pricing.pro_r4v }}</dd></div>
         </dl>
         <p class="muted small">{{ t.pricing.pro_note }}</p>
-        <a class="btn ghost block" href="https://t.me/NexumBjorn" rel="noopener">{{ t.pricing.pro_cta }}</a>
+        <details class="clip">
+          <summary>{{ t.pricing.pro_cta }}</summary>
+          <p class="muted small">{{ t.pricing.pro_details }}</p>
+          <a class="btn ghost block" href="https://t.me/NexumBjorn" rel="noopener">{{ t.pricing.pro_contact }}</a>
+        </details>
       </article>
     </div>
     <p class="muted small center">{{ t.pricing.currency_note }}</p>
