@@ -47,6 +47,7 @@ if unknown:
 # page -> (template, en_url, nb_url)
 PAGES = {
     "index":   ("index.html", "/", "/nb/"),
+    "agent":   ("agent.html", "/agent.html", "/nb/agent.html"),
     "terms":   ("legal.html", "/terms.html", "/nb/terms.html"),
     "privacy": ("legal.html", "/privacy.html", "/nb/privacy.html"),
 }

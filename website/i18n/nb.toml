@@ -4,6 +4,8 @@
 # =============================================================================
 
 [meta]
+agent_title = "Agenten — se hva den kan | Nexum Hosting"
+agent_description = "Møt Nexum-agenten din: en personlig AI-arbeider med ekte Linux-arbeidsflate, tilgjengelig fra nettleseren. Skjermbilder og demoklipp inne."
 site_name = "Nexum Hosting"
 home_title = "Nexum Hosting — Dedikerte Agent Zero-instanser på *.nxm.nu"
 home_description = "Din egen hostede AI-agent i et fullt isolert miljø. Automatisk provisjonering, privat nettverksisolasjon, betal med Vipps, Klarna eller kort."
@@ -18,6 +20,16 @@ billing = "https://billing.nxm.nu"
 billing_login = "https://billing.nxm.nu/login"
 telegram_group = "https://t.me/+dyneo8fNnBFiNGM8"
 telegram_dm = "https://t.me/NexumBjorn"
+
+[agent]
+intro = "En Nexum-agent er din egen personlige AI-arbeider: en full Agent Zero-instans i sitt eget isolerte miljø, tilgjengelig fra nettleseren. Den kan researche, skrive kode, kjøre kommandoer, surfe på nettet og til og med bygge sine egne verktøy når noe mangler — alltid inne i ditt private, sikrede arbeidsområde."
+media_title = "Se den i aksjon"
+media_subtitle = "Skjermbilder og korte klipp av en ekte Nexum-agent i arbeid."
+media_coming = "Skjermbilder og demoklipp er på vei — sjekk igjen snart."
+# Skjermbilder: legg til én [[agent.screenshots]]-blokk per bilde (src, alt, caption). Filene legges i /img/.
+screenshots = []
+# YouTube-klipp: lim inn video-ID (delen etter watch?v=), én blokk per klipp.
+videos = []
 
 [nav]
 features = "Funksjoner"
@@ -64,7 +76,7 @@ credit = "Inkludert kreditt"
 mode = "Drift"
 always_on = "Alltid på"
 od_note = "Ved innlogging, stopp etter {h} t uten trafikk"
-currency_note = "Priser i USD, hentet rett fra plan-katalogen — samme tall som provisjoneringen validerer mot."
+currency_note = "Alle priser i USD."
 pro_badge = "Tilpasset"
 pro_name = "Professional"
 pro_price = "fra $70"
@@ -134,11 +146,11 @@ product = "Produkt"
 legal = "Juridisk"
 terms = "Bruksvilkår"
 privacy = "Personvern"
+org = "Norsk virksomhet"
 rights = "Alle rettigheter forbeholdt."
 community = "Fellesskap"
 telegram_group_label = "Telegram-gruppe"
 telegram_dm_label = "@NexumBjorn"
-org = "Norsk virksomhet — org.nr under registrering"
 
 [legal]
 draft_banner = "UTKAST — ikke juridisk bindende. Endelig tekst utarbeides med jurist før salg."

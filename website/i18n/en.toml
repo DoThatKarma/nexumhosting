@@ -4,6 +4,8 @@
 # =============================================================================
 
 [meta]
+agent_title = "The Agent — see what it can do | Nexum Hosting"
+agent_description = "Meet your Nexum agent: a personal AI worker with a real Linux workspace, reachable from your browser. Screenshots and demo clips inside."
 site_name = "Nexum Hosting"
 home_title = "Nexum Hosting — Dedicated Agent Zero instances on *.nxm.nu"
 home_description = "Your own hosted AI agent in a fully isolated environment. Automated provisioning, private networking, pay with Vipps, Klarna or card."
@@ -18,6 +20,16 @@ billing = "https://billing.nxm.nu"
 billing_login = "https://billing.nxm.nu/login"
 telegram_group = "https://t.me/+dyneo8fNnBFiNGM8"
 telegram_dm = "https://t.me/NexumBjorn"
+
+[agent]
+intro = "A Nexum agent is your own personal AI worker: a full Agent Zero instance in its own isolated environment, reachable from your browser. It can research, write code, run commands, browse the web and even build its own tools when something is missing — always inside your private, sandboxed workspace."
+media_title = "See it in action"
+media_subtitle = "Screenshots and short clips of a real Nexum agent at work."
+media_coming = "Screenshots and demo clips are on their way — check back soon."
+# Screenshots: add one [[agent.screenshots]] block per image (src, alt, caption). Files go in /img/.
+screenshots = []
+# YouTube clips: paste the video ID (the part after watch?v=), one block per clip.
+videos = []
 
 [nav]
 features = "Features"
@@ -64,7 +76,7 @@ credit = "Included credit"
 mode = "Mode"
 always_on = "Always on"
 od_note = "Starts on login, stops after {h} h idle"
-currency_note = "Prices in USD, read straight from the plan catalog — the same numbers provisioning validates against."
+currency_note = "All prices in USD."
 pro_badge = "Custom"
 pro_name = "Professional"
 pro_price = "from $70"
@@ -134,11 +146,11 @@ product = "Product"
 legal = "Legal"
 terms = "Terms"
 privacy = "Privacy"
+org = "Norwegian business"
 rights = "All rights reserved."
 community = "Community"
 telegram_group_label = "Telegram group"
 telegram_dm_label = "@NexumBjorn"
-org = "Norwegian business — org. number pending"
 
 [legal]
 draft_banner = "DRAFT — not legally binding. Final text will be prepared with a lawyer before sales start."

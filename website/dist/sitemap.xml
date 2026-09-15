@@ -12,6 +12,17 @@
     <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/"/>
   </url>
   <url>
+    <loc>https://nexumhosting.net/agent.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/agent.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/agent.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/agent.html"/>
+  </url>
+  <url>
+    <loc>https://nexumhosting.net/nb/agent.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/agent.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/agent.html"/>
+  </url>
+  <url>
     <loc>https://nexumhosting.net/terms.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/terms.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/terms.html"/>

@@ -18,19 +18,6 @@
   </div>
 </section>
 
-<section class="section" id="features">
-  <div class="wrap">
-    <h2>{{ t.what.title }}</h2>
-    <p class="section-sub">{{ t.what.subtitle }}</p>
-    <div class="card-grid">
-      <article class="card glass clip"><h3>{{ t.what.f1_title }}</h3><p>{{ t.what.f1_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.what.f2_title }}</h3><p>{{ t.what.f2_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.what.f3_title }}</h3><p>{{ t.what.f3_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.what.f4_title }}</h3><p>{{ t.what.f4_body }}</p></article>
-    </div>
-  </div>
-</section>
-
 <section class="section alt" id="pricing">
   <div class="wrap">
     <h2>{{ t.pricing.title }}</h2>
@@ -69,19 +56,6 @@
   </div>
 </section>
 
-<section class="section" id="how">
-  <div class="wrap">
-    <h2>{{ t.how.title }}</h2>
-    <p class="section-sub">{{ t.how.subtitle }}</p>
-    <ol class="steps">
-      <li class="card glass clip"><span class="step-n">1</span><h3>{{ t.how.s1_title }}</h3><p>{{ t.how.s1_body }}</p></li>
-      <li class="card glass clip"><span class="step-n">2</span><h3>{{ t.how.s2_title }}</h3><p>{{ t.how.s2_body }}</p></li>
-      <li class="card glass clip"><span class="step-n">3</span><h3>{{ t.how.s3_title }}</h3><p>{{ t.how.s3_body }}</p></li>
-      <li class="card glass clip"><span class="step-n">4</span><h3>{{ t.how.s4_title }}</h3><p>{{ t.how.s4_body }}</p></li>
-    </ol>
-  </div>
-</section>
-
 <section class="section alt" id="faq">
   <div class="wrap narrow">
     <h2>{{ t.faq.title }}</h2>
@@ -90,7 +64,7 @@
       {% for item in t.faq.qa %}
       <details class="clip"{% if item.id %} id="{{ item.id }}"{% endif %}>
         <summary>{{ item.q }}</summary>
-        <p>{{ item.a }}</p>
+        {% if item.a_html %}<p>{{ item.a_html|safe }}</p>{% else %}<p>{{ item.a }}</p>{% endif %}
       </details>
       {% endfor %}
     </div>
