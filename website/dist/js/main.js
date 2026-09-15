@@ -43,3 +43,31 @@
     });
   }
 })();
+
+// Lightbox for agent-page screenshots: click to enlarge, click/Esc to close
+(function () {
+  function initLightbox() {
+    if (document.getElementById('lightbox-overlay')) return;
+    var overlay = document.createElement('div');
+    overlay.id = 'lightbox-overlay';
+    overlay.className = 'lightbox-overlay';
+    var img = document.createElement('img');
+    overlay.appendChild(img);
+    document.body.appendChild(overlay);
+    function close() { overlay.classList.remove('open'); }
+    overlay.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    document.querySelectorAll('.shot-frame img').forEach(function (el) {
+      el.addEventListener('click', function () {
+        img.src = el.src;
+        img.alt = el.alt || '';
+        overlay.classList.add('open');
+      });
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initLightbox);
+  } else {
+    initLightbox();
+  }
+})();

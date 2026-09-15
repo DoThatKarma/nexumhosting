@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section">
+  <div class="wrap narrow">
+    <p class="draft-banner" role="note">{{ t.legal.draft_banner }}</p>
+    {% if page_id == 'terms' %}
+      <h1>{{ t.legal.terms_h }}</h1>
+      <p>{{ t.legal.terms_intro }}</p>
+      <ul class="legal-list">
+        {% for item in t.legal.terms_items %}<li><strong>{{ item.title }}</strong> — {{ item.body }}</li>{% endfor %}
+      </ul>
+    {% else %}
+      <h1>{{ t.legal.privacy_h }}</h1>
+      <p>{{ t.legal.privacy_intro }}</p>
+      <ul class="legal-list">
+        {% for item in t.legal.privacy_items %}<li><strong>{{ item.title }}</strong> — {{ item.body }}</li>{% endfor %}
+      </ul>
+    {% endif %}
+    <p class="muted small">{{ t.legal.contact }}</p>
+  </div>
+</section>
+{% endblock %}

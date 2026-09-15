@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- NEXUM HOSTING WEBSITE BUILD — content 2026-09-15 CEO-approved. Canonical: https://nexumhosting.net (nxm.nu = agent namespace). Built {{ build_stamp }}. -->
+{% if noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow">{% endif %}
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ canonical_url }}">
+<meta property="og:site_name" content="Nexum Hosting">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical_url }}">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+{% for l, p in alternates %}
+<link rel="alternate" hreflang="{{ l }}" href="{{ p }}">
+{% endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ xdefault }}">
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');
+try{var s=localStorage.getItem('nxm-theme');
+var dark=s?(s==='dark'):window.matchMedia('(prefers-color-scheme: dark)').matches;
+if(dark)d.classList.add('dark');}catch(e){}})();
+</script>
+{% if json_ld %}<script type="application/ld+json">{{ json_ld|safe }}</script>
+{% endif %}
+</head>
+<body>
+<a class="skip-link" href="#main">{{ t.misc.skip }}</a>
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="brand" href="{{ prefix }}/" aria-label="Nexum Hosting">NEXUM <span>HOSTING</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav aria-label="{{ t.misc.nav_label }}">
+      <ul class="navlinks" id="navlinks">
+        <li><a href="{{ prefix }}/agent.html#underthehood">{{ t.nav.features }}</a></li>
+        <li><a href="{{ prefix }}/#pricing">{{ t.nav.pricing }}</a></li>
+        <li><a href="{{ prefix }}/agent.html#how">{{ t.nav.how }}</a></li>
+        <li><a href="{{ prefix }}/#faq">{{ t.nav.faq }}</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="lang-toggle" href="{{ lang_alt_url }}" lang="{{ alt_lang }}" hreflang="{{ alt_lang }}" rel="alternate">{{ t.meta.lang_switch }}</a>
+      <button class="theme-toggle" type="button" aria-label="{{ t.misc.theme_toggle }}" title="{{ t.misc.theme_toggle }}"><span class="sun" aria-hidden="true">☀</span><span class="moon" aria-hidden="true">☾</span></button>
+      <a class="btn ghost sm" href="{{ t.links.billing_login }}" rel="noopener">{{ t.nav.login }}</a>
+      <a class="btn primary sm" href="{{ t.links.billing }}" rel="noopener">{{ t.nav.cta }}</a>
+    </div>
+  </div>
+  <p class="draft-strip" role="note">{{ t.nav.draft_note }}</p>
+</header>
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="brand footer-brand">NEXUM <span>HOSTING</span></p>
+      <p class="muted">{{ t.footer.tagline }}</p>
+      {% if t.footer.org %}<p class="muted small">{{ t.footer.org }}</p>{% endif %}
+    </div>
+    <div>
+      <h2 class="footer-h">{{ t.footer.product }}</h2>
+      <ul class="footer-links">
+        <li><a href="{{ prefix }}/agent.html#underthehood">{{ t.nav.features }}</a></li>
+        <li><a href="{{ prefix }}/#pricing">{{ t.nav.pricing }}</a></li>
+        <li><a href="{{ prefix }}/agent.html#how">{{ t.nav.how }}</a></li>
+        <li><a href="{{ prefix }}/#faq">{{ t.nav.faq }}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-h">{{ t.footer.legal }}</h2>
+      <ul class="footer-links">
+        <li><a href="{{ prefix }}/terms.html">{{ t.footer.terms }}</a></li>
+        <li><a href="{{ prefix }}/privacy.html">{{ t.footer.privacy }}</a></li>
+        <li><a href="{{ t.links.billing_login }}" rel="noopener">{{ t.nav.login }}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-h">{{ t.footer.community }}</h2>
+      <ul class="footer-links">
+        <li><a href="{{ t.links.telegram_group }}" rel="noopener">{{ t.footer.telegram_group_label }}</a></li>
+        <li><a href="{{ t.links.telegram_dm }}" rel="noopener">{{ t.footer.telegram_dm_label }}</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p class="muted small">&copy; 2025&ndash;2026 Nexum Hosting. {{ t.footer.rights }}{% if t.footer.org %} {{ t.footer.org }}.{% endif %}</p>
+  </div>
+</footer>
+<script src="/js/main.js" defer></script>
+</body>
+</html>

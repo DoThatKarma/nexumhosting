@@ -42,7 +42,13 @@ detail_intro = "Kortversjonen ligger på hovedsiden. Her er hele bildet — inkl
 group_power_title = "Rå kraft"
 group_growth_title = "Den vokser med deg"
 group_trust_title = "Personvern og trygghet"
-screenshots = [ { src = "/img/agent-ui.png", alt = "Skjermbilde av en Nexum-agent i arbeid i grensesnittet", caption = "Direkte fra systemet: agenten planlegger, kjører kommandoer og installerer det den trenger — på egen hånd." } ]
+screenshots = [
+  { src = "/img/agent-ui.png", alt = "Skjermbilde av en Nexum-agent i arbeid i sitt webgrensesnitt", caption = "Agenten planlegger, kjører kommandoer og installerer det den trenger — på egen hånd." },
+  { src = "/img/markdown-editor.gif", alt = "Animert klipp: agenten og brukeren skriver i samme markdown-dokument", caption = "Skriv sammen, i sanntid. Be agenten lage et utkast i det åpne dokumentet og se teksten dukke opp, tegn for tegn — mens du selv skriver videre i en annen seksjon. Planer, huskelister og notater blir felles arbeid, ikke noe som forsvinner i chatten." },
+  { src = "/img/plugin-hub-browse.png", alt = "Skjermbilde av plugin-huben med fellesskapsplugins", caption = "Et helt økosystem å vokse med. Utforsk over 100 plugins fra fellesskapet og gi agenten nye evner — fra dokumenthåndtering til integrasjoner — når du trenger dem." },
+  { src = "/img/host-browser.gif", alt = "Animert klipp: agenten bruker verktøy på maskinen til brukeren", caption = "Jobber med din egen maskin også. Når du tillater det, kan agenten nå verktøy der du er — slik at arbeidet ikke må stoppe ved nettleservinduet." },
+  { src = "/img/time-travel.png", alt = "Skjermbilde som viser versjonshistorikk og angring av agentarbeid", caption = "Tidsmaskin for alt den gjør. Se hva som endret seg, sammenlign versjoner, se på et tidligere punkt og rull tilbake når du vil — agentarbeid kan alltid gjenopprettes." }
+]
 resources_note = "Trenger agenten ekstra mye råkraft — for eksempel 3D-arbeid i Blender eller andre tunge kreative prosjekter — er Professional-planen laget nettopp for det."
 
 [[agent.details]]
@@ -238,14 +244,57 @@ telegram_group_label = "Telegram-gruppe"
 telegram_dm_label = "@NexumBjorn"
 
 [legal]
-draft_banner = "UTKAST — ikke juridisk bindende. Endelig tekst utarbeides med jurist før salg."
+draft_banner = "UTKAST — ikke juridisk bindende. Endelig tekst utarbeides med jurist før salgsstart."
 terms_h = "Bruksvilkår"
-terms_p1 = "Dette er et placeholder-utkast. Endelige vilkår utarbeides før salg starter, inkludert forbrukerkjøpsloven, angrerett og håndtering av mva/VOEC."
-terms_p2 = "Hensiktsbeskrivelse: månedlig abonnement uten binding, suspendring ved uteblitt betaling etter grace-periode, sletting av data etter varsel, rett til å si opp når som helst."
-privacy_h = "Personvernerklæring"
-privacy_p1 = "Dette er et placeholder-utkast. Full GDPR-gjennomgang gjøres før lansering: hvilke data samles inn (konto, faktura, agentlogger), hvor de lagres, sletting og dine rettigheter."
-privacy_p2 = "Hensiktsbeskrivelse: minst mulig data, drift i EU/EØS, ingen sporingsskript på dette nettstedet. Fakturadata behandles av Stripe og Paymenter."
-contact = "Spørsmål om dette innholdet? Kontakt oss via kundeportalen."
+terms_intro = "Nexum Hosting gir deg en personlig AI-agent i skyen, fra 15 dollar i måneden. Disse vilkårene forklarer hva du kan forvente av oss — og hva vi forventer av deg. Vi skriver dem i vanlig språk og lover aldri mer enn vi kan holde. Ved å bruke tjenesten godtar du vilkårene nedenfor."
+privacy_h = "Personvern"
+privacy_intro = "Personvern er ikke noe vi legger til i etterkant — det er måten vi driver selskapet på. Her forklarer vi i vanlig språk hva vi gjør, og ikke gjør, med dataene dine."
+contact = "Spørsmål om dette innholdet? Nå oss gjennom kundeområdet."
+
+[[legal.terms_items]]
+title = "Tenk gjennom hva du deler."
+body = "Agenten din er en dyktig medarbeider, ikke et hvelv. Deler du personlige eller sensitive opplysninger med den, gjør du det på eget ansvar — det er opp til deg å vurdere hva du deler, og vi kan ikke holdes ansvarlige hvis slike data lekker fra agenten."
+
+[[legal.terms_items]]
+title = "AI er fortsatt en eksperimentell teknologi."
+body = "Agenter kan misforstå, ta feil eller levere resultater som ser riktige ut, men ikke er det. Behandle det agenten lager som et utkast, og gå gjennom viktig arbeid selv."
+
+[[legal.terms_items]]
+title = "API-kreditt er ditt ansvar."
+body = "Du styrer selv hvordan API-kredittene dine brukes. Følg med på forbruket — brukt kreditt refunderes ikke."
+
+[[legal.terms_items]]
+title = "Vi kan stenge kontoer."
+body = "Ser vi bevis på misbruk, eller har vi mistanke om brudd på reglene for ansvarlig bruk, kan vi stenge kontoen din midlertidig — eller permanent."
+
+[[legal.terms_items]]
+title = "God skikk."
+body = "Vi tilbyr tjenesten på en ærlig måte og regner med det samme fra deg. Å bevisst utnytte ressursgrensene for å få mer enn du har betalt for, kan gi midlertidig stenging — blir det gjentatt, blir stengingen permanent."
+
+[[legal.terms_items]]
+title = "Ta egne sikkerhetskopier."
+body = "Vi gjør det vi kan for å ta vare på dataene dine, men lave priser betyr at vi ikke har råd til å sikkerhetskopiere like ofte som vi skulle ønske. Ta derfor regelmessige egne kopier av viktig kode og filer."
+
+[[legal.privacy_items]]
+title = "Vi samler ikke inn eller selger kundedata."
+body = "Vi lager ingen profiler og selger ingenting videre. Det eneste vi behandler er det som skal til for å drifte kontoen din og betalingen."
+
+[[legal.privacy_items]]
+title = "Dataene dine blir i Europa."
+body = "Agenten din kjører på servere i sikre datasentre i Europa, under noen av verdens strengeste personvernlover."
+
+[[legal.privacy_items]]
+title = "Norsk personvernstandard."
+body = "Vi følger norske personvernstandarder, og personvern er noe vi verdsetter høyt — det preger hvordan vi bygger tjenesten, ikke bare hva vi skriver her."
+
+[[legal.privacy_items]]
+title = "Åpen kildekode og kryptering."
+body = "Vi tror sterkt på åpen kildekode og krypterte applikasjoner. Jo mindre du må ta på tro, jo bedre."
+
+[[legal.privacy_items]]
+title = "Veien videre."
+body = "Vi jobber med å kunne tilby full, verifiserbar kryptering fra modell til agent — slik at du ikke må ta vårt ord for det. Dette er et mål vi jobber mot, ikke en funksjon vi kan tilby i dag."
+
 
 [misc]
 skip = "Hopp til innhold"

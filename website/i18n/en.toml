@@ -42,7 +42,13 @@ detail_intro = "The short version lives on the home page. Here is the full pictu
 group_power_title = "Raw power"
 group_growth_title = "It grows with you"
 group_trust_title = "Privacy and peace of mind"
-screenshots = [ { src = "/img/agent-ui.png", alt = "Screenshot of a Nexum agent working in its web interface", caption = "Straight from the system: the agent plans, runs commands and installs what it needs — on its own." } ]
+screenshots = [
+  { src = "/img/agent-ui.png", alt = "Screenshot of a Nexum agent working in its web interface", caption = "The agent plans, runs commands and installs what it needs — on its own." },
+  { src = "/img/markdown-editor.gif", alt = "Animated clip: the agent and the user writing in the same markdown document", caption = "Write together, live. Ask the agent to draft a plan in the open document and watch the text appear, character by character — while you keep typing in another section. Plans, TODOs and notes become shared work, not chat scrollback." },
+  { src = "/img/plugin-hub-browse.png", alt = "Screenshot of the plugin hub with community plugins", caption = "A whole ecosystem to grow with. Browse 100+ community plugins and add new abilities to your agent — from document handling to integrations — whenever you need them." },
+  { src = "/img/host-browser.gif", alt = "Animated clip: the agent using tools on the machine of its user", caption = "Works with your own computer too. When you allow it, the agent can reach tools where you are — so its work does not have to stop at the browser window." },
+  { src = "/img/time-travel.png", alt = "Screenshot showing version history and rollback of agent work", caption = "Time travel for everything it does. See what changed, compare versions, inspect an earlier state and roll back when you want — agent work stays recoverable." }
+]
 resources_note = "If your agent needs extra raw power — say, 3D work in Blender or other heavy creative projects — the Professional plan is built exactly for that."
 
 [[agent.details]]
@@ -240,13 +246,56 @@ telegram_dm_label = "@NexumBjorn"
 
 [legal]
 draft_banner = "DRAFT — not legally binding. Final text will be prepared with a lawyer before sales start."
-terms_h = "Terms of Service"
-terms_p1 = "This is a placeholder draft. Final terms will be prepared before sales start, including Norwegian consumer law, right of withdrawal, and VAT/VOEC handling."
-terms_p2 = "Statement of intent: monthly subscription with no lock-in, suspension on missed payment after a grace period, data deletion after notice, right to cancel at any time."
-privacy_h = "Privacy Statement"
-privacy_p1 = "This is a placeholder draft. A full GDPR review happens before launch: what data is collected (account, invoice, agent logs), where it is stored, deletion, and your rights."
-privacy_p2 = "Statement of intent: collect as little as possible, run in the EU/EEA, no tracking scripts on this site. Invoice data is processed by Stripe and Paymenter."
+terms_h = "Terms of Use"
+terms_intro = "Nexum Hosting gives you a personal AI agent in the cloud, from $15 a month. These terms set out what you can expect from us and what we expect from you — in plain language, promising only what we can deliver. By using the service, you accept the terms below."
+privacy_h = "Privacy"
+privacy_intro = "Privacy is not a feature we add afterwards — it is how we run the company. Here, in plain language, is what we do and do not do with your data."
 contact = "Questions about this content? Reach us through the client area."
+
+[[legal.terms_items]]
+title = "Think before you share."
+body = "Your agent is a capable worker, not a vault. If you share personal or sensitive information with it, you do so at your own risk — it is your responsibility to consider what you share, and we cannot accept liability if such data leaks from your agent."
+
+[[legal.terms_items]]
+title = "AI is still experimental."
+body = "Agents can misunderstand, make mistakes, or deliver results that look right but are not. Treat what your agent produces as a draft, and review important work yourself."
+
+[[legal.terms_items]]
+title = "API credits are your responsibility."
+body = "You manage the API credits connected to your account. Keep an eye on your usage — credits that are spent will not be refunded."
+
+[[legal.terms_items]]
+title = "We can suspend accounts."
+body = "If there is proof of abuse, or suspicion of a breach of our responsible-use rules, we may close your account temporarily — or permanently."
+
+[[legal.terms_items]]
+title = "Fair play."
+body = "We provide the service in good faith and expect the same from you. Deliberately pushing the limits of your plan to get more than you paid for can lead to temporary suspension — and permanent closure if repeated."
+
+[[legal.terms_items]]
+title = "Keep your own backups."
+body = "We do what we can to look after your data, but keeping prices this low means we cannot back up as often as we would like. Back up important code and files regularly."
+
+[[legal.privacy_items]]
+title = "We do not collect or sell customer data."
+body = "We do not build profiles and we do not sell anything on. The only data we handle is what it takes to run your account and your billing."
+
+[[legal.privacy_items]]
+title = "Your data stays in Europe."
+body = "Your agent runs on servers in secure European datacenters, governed by some of the strictest privacy laws in the world."
+
+[[legal.privacy_items]]
+title = "Norwegian privacy standards."
+body = "We follow Norwegian privacy standards and treat privacy as a core value — it shapes how we build, not just what we write here."
+
+[[legal.privacy_items]]
+title = "Open source and encryption."
+body = "We are firm believers in open source and encrypted applications — the less you have to take on faith, the better."
+
+[[legal.privacy_items]]
+title = "Where we are heading."
+body = "We are working toward full, verifiable encryption from model to agent, so you do not have to take our word for it. This is a goal we are building toward — not a feature we offer today."
+
 
 [misc]
 skip = "Skip to content"

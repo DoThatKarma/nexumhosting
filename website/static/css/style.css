@@ -302,7 +302,10 @@ html.dark .theme-toggle .moon { display: none; }
 
 /* --- Agent page: full-width screenshot frame + detail group titles --- */
 .shot-frame {
+  max-width: 720px;
   margin: 1.5rem auto 0.5rem;
+  cursor: zoom-in;
+  transition: box-shadow 0.2s ease;
   border: 1px solid var(--border, rgba(255,255,255,0.12));
   border-radius: var(--radius, 14px);
   overflow: hidden;
@@ -327,4 +330,34 @@ html.dark .theme-toggle .moon { display: none; }
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--text-2, #9aa3b2);
+}
+
+.lightbox-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(0,0,0,0.85);
+  align-items: center;
+  justify-content: center;
+  cursor: zoom-out;
+  padding: 2rem;
+}
+.lightbox-overlay.open { display: flex; }
+.lightbox-overlay img {
+  max-width: 96vw;
+  max-height: 92vh;
+  border-radius: var(--radius, 14px);
+  box-shadow: 0 24px 80px rgba(0,0,0,0.6);
+}
+
+/* Legal pages: item lists (terms/privacy) */
+.legal-list {
+  margin: 1.25rem 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.9rem;
+}
+.legal-list li::marker {
+  color: var(--accent, #7c8cf8);
 }
