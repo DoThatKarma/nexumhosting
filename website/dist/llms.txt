@@ -1,6 +1,6 @@
 # Nexum Hosting
 
-> Hosted Agent Zero instances: your own AI agent on your own subdomain, provisioned automatically after verified payment. Main site: https://nexumhosting.net — agents live at username.nxm.nu. Operated from Norway; EU hosting (Hetzner, Germany) behind Cloudflare.
+> Hosted Agent Zero instances: your own AI agent on your own subdomain, provisioned automatically after verified payment. Main site: https://nexumhosting.net — agents live at username.nxm.nu. Operated from Norway; EU hosting in Germany.
 
 ## Plans (USD/month, catalog v1)
 - Small: $15/mo — 1.6 CPU max, 3200 MB RAM, $10 included agent credit
@@ -13,7 +13,7 @@
 3. Your agent goes live at username.nxm.nu, typically in 2-3 minutes.
 
 ## Key facts
-- Real Agent Zero in an isolated Docker Swarm container: cap_drop ALL, per-agent encrypted overlay network, process limits, HTTPS via Traefik + Cloudflare.
+- Real Agent Zero in a strictly isolated environment: minimal system privileges, hard resource limits, a private encrypted network per agent, and automatic HTTPS on your own subdomain.
 - Plans are fixed tiers from a read-only plan catalog — the same numbers provisioning validates against. 30% early-bird pricing for the first 1,000 customers.
 - Non-renewal: suspension after a short grace period, then cold storage for at least 3 months (reactivation possible) — never instant deletion.
 - Professional managed tier from $70/mo: same as Large + resource priority, custom domain, optional private-network-only access, optional dedicated server ($50 setup). Contact @NexumBjorn.

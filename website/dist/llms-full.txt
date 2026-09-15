@@ -1,6 +1,6 @@
 # Nexum Hosting
 
-> Hosted Agent Zero instances: your own AI agent on your own subdomain, provisioned automatically after verified payment. Main site: https://nexumhosting.net — agents live at username.nxm.nu. Operated from Norway; EU hosting (Hetzner, Germany) behind Cloudflare.
+> Hosted Agent Zero instances: your own AI agent on your own subdomain, provisioned automatically after verified payment. Main site: https://nexumhosting.net — agents live at username.nxm.nu. Operated from Norway; EU hosting in Germany.
 
 ## Plans (USD/month, catalog v1)
 - Small: $15/mo — 1.6 CPU max, 3200 MB RAM, $10 included agent credit
@@ -13,7 +13,7 @@
 3. Your agent goes live at username.nxm.nu, typically in 2-3 minutes.
 
 ## Key facts
-- Real Agent Zero in an isolated Docker Swarm container: cap_drop ALL, per-agent encrypted overlay network, process limits, HTTPS via Traefik + Cloudflare.
+- Real Agent Zero in a strictly isolated environment: minimal system privileges, hard resource limits, a private encrypted network per agent, and automatic HTTPS on your own subdomain.
 - Plans are fixed tiers from a read-only plan catalog — the same numbers provisioning validates against. 30% early-bird pricing for the first 1,000 customers.
 - Non-renewal: suspension after a short grace period, then cold storage for at least 3 months (reactivation possible) — never instant deletion.
 - Professional managed tier from $70/mo: same as Large + resource priority, custom domain, optional private-network-only access, optional dedicated server ($50 setup). Contact @NexumBjorn.
@@ -33,7 +33,7 @@
 ## Full FAQ
 
 Q: How fast is my agent ready?
-A: Once payment is confirmed, provisioning starts automatically. The invoice is re-verified server-side, the agent is created in the Swarm, and your credentials are delivered — usually in 2-3 minutes, fully automatic.
+A: Once payment is confirmed, provisioning starts automatically. The payment is re-verified securely, your agent is created in its own isolated environment, and your credentials are delivered — usually in 2-3 minutes, fully automatic.
 Q: Can I upgrade or downgrade later?
 A: Yes. Plans are fixed tiers (Small, Medium, Large). Switch in the client area; the new resource limits apply at the next restart of your instance.
 Q: Which payment methods are supported?
@@ -41,9 +41,9 @@ A: Vipps, Klarna, bank cards and PayPal via Stripe — all handled in the client
 Q: Am I locked in?
 A: No. You pay month to month and can cancel at any time.
 Q: Where do the agents run?
-A: On our Docker Swarm cluster at Hetzner (Germany), behind Cloudflare and Traefik. Low latency from all of Northern Europe.
+A: In our own secure data centre in Europe (Germany). Low latency from all of Northern Europe.
 Q: How isolated is my agent?
-A: Each agent runs in its own container with all capabilities dropped (cap_drop ALL), a pids limit and its own encrypted overlay network. Agents cannot reach each other — only Traefik (ingress) and you can reach yours.
+A: Each agent runs in a strictly isolated environment with minimal system privileges, hard process limits and its own private encrypted network. Agents cannot reach each other — only you can reach your own agent.
 Q: How is model usage paid?
 A: All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on a dedicated management key with a hard cap — never the master key.
 Q: What happens if I don't renew?

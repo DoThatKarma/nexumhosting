@@ -6,7 +6,7 @@
 [meta]
 site_name = "Nexum Hosting"
 home_title = "Nexum Hosting — Dedikerte Agent Zero-instanser på *.nxm.nu"
-home_description = "Hostede Agent Zero-agenter i isolerte Docker Swarm-miljøer. Automatisk provisjonering, per-agent nettisolasjon, betaling med Vipps, Klarna eller kort."
+home_description = "Din egen hostede AI-agent i et fullt isolert miljø. Automatisk provisjonering, privat nettverksisolasjon, betal med Vipps, Klarna eller kort."
 terms_title = "Bruksvilkår — Nexum Hosting (utkast)"
 terms_description = "Bruksvilkår for Nexum Hosting. Utkast — ikke juridisk bindende."
 privacy_title = "Personvern — Nexum Hosting (utkast)"
@@ -42,11 +42,11 @@ badge_4 = "Norsk operatør"
 title = "Hva du får"
 subtitle = "Én plan dekker alt. Ingen skjulte gebyrer."
 f1_title = "Dedikert Agent Zero-instans"
-f1_body = "Din egen container i Swarm: faste maks-grenser for CPU, RAM og prosesser — ikke delt nabo-støy."
+f1_body = "Agenten din kjører i et strengt isolert eget miljø med dedikerte ressursgrenser for CPU, RAM og prosesser — ingen nabo-støy."
 f2_title = "Egen adresse på nxm.nu"
-f2_body = "Traefik ruter brukernavn.nxm.nu til agenten din via Cloudflare-tunnelen. HTTPS-håndtering skjer automatisk."
+f2_body = "Agenten din får sin egen sikre adresse på brukernavn.nxm.nu, med kryptert HTTPS-tilgang håndtert automatisk."
 f3_title = "Nettverksisolasjon"
-f3_body = "Hver agent får eget kryptert overlay-nettverk. Agenter når ikke hverandre — bare ingressen og deg."
+f3_body = "Hver agent lever på sitt eget private krypterte nettverk. Agenter når ikke hverandre — bare du når din."
 f4_title = "Agent-kreditt inkludert"
 f4_body = "Alle planer inkluderer kreditsaldo til modellbruk fra første dag. Top-ups kun med forhåndsdefinerte beløp."
 
@@ -88,13 +88,13 @@ s1_body = "Vipps, Klarna eller kort via Stripe i kundeportalen på billing.nxm.n
 s2_title = "Betaling verifiseres"
 s2_body = "Systemet re-verifiserer fakturaen server-side før noe opprettes. Fail-closed: ingen betaling, ingen agent."
 s3_title = "Agenten provisioneres"
-s3_body = "Instansen startes i Swarm med eget nett, ressursgarantier og subdomene — fullt automatisert."
+s3_body = "Agenten din opprettes i sitt eget isolerte miljø med dedikerte ressurser og subdomene — fullt automatisert."
 s4_title = "Logg inn og kjør"
 s4_body = "Du får innloggingsdetaljer. Agenten står på brukernavn.nxm.nu. Start, stopp og forny fra portalen."
 
 [[faq.qa]]
 q = "Hvor raskt er agenten min klar?"
-a = "Etter bekreftet betaling starter provisjoneringen automatisk. Betalingen re-verifiseres server-side, agenten opprettes i Swarm, og innloggingsdetaljer leveres — normalt på 2-3 minutter, helt automatisk."
+a = "Etter bekreftet betaling starter provisjoneringen automatisk. Betalingen re-verifiseres sikkert, agenten din opprettes i sitt eget isolerte miljø, og innloggingsdetaljene leveres — normalt på 2-3 minutter, helt automatisk."
 
 [[faq.qa]]
 q = "Kan jeg oppgradere eller nedgradere senere?"
@@ -110,11 +110,11 @@ a = "Nei. Du betaler måned for måned og kan avslutte når som helst."
 
 [[faq.qa]]
 q = "Hvor kjører agentene?"
-a = "På vår Docker Swarm-klynge hos Hetzner (Tyskland), bak Cloudflare og Traefik. Lav latens fra hele Nord-Europa."
+a = "I vårt eget sikre datasenter i Europa (Tyskland). Lav latens fra hele Nord-Europa."
 
 [[faq.qa]]
 q = "Hvor isolert er min agent?"
-a = "Hver agent kjører i egen container med alle capabilities droppet (cap_drop ALL), pids-grense og eget kryptert overlay-nettverk. Agenter kan ikke nå hverandre — kun Traefik (ingress) og du kan nå din."
+a = "Hver agent kjører i et strengt isolert miljø med minimale systemrettigheter, harde prosessgrenser og sitt eget private krypterte nettverk. Agenter kan ikke nå hverandre — bare du kan nå din egen agent."
 
 [[faq.qa]]
 q = "Hvordan betales modellbruk?"

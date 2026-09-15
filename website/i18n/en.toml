@@ -6,7 +6,7 @@
 [meta]
 site_name = "Nexum Hosting"
 home_title = "Nexum Hosting — Dedicated Agent Zero instances on *.nxm.nu"
-home_description = "Hosted Agent Zero agents in isolated Docker Swarm environments. Automated provisioning, per-agent network isolation, pay with Vipps, Klarna or card."
+home_description = "Your own hosted AI agent in a fully isolated environment. Automated provisioning, private networking, pay with Vipps, Klarna or card."
 terms_title = "Terms of Service — Nexum Hosting (draft)"
 terms_description = "Terms of service for Nexum Hosting. Draft — not legally binding."
 privacy_title = "Privacy — Nexum Hosting (draft)"
@@ -42,11 +42,11 @@ badge_4 = "Norwegian operator"
 title = "What you get"
 subtitle = "One plan covers everything. No hidden fees."
 f1_title = "Dedicated Agent Zero instance"
-f1_body = "Your own container in the Swarm: fixed max limits for CPU, RAM and processes — no noisy neighbours."
+f1_body = "Your agent runs in its own strictly isolated environment with dedicated resource limits for CPU, RAM and processes — no noisy neighbours."
 f2_title = "Your own nxm.nu address"
-f2_body = "Traefik routes username.nxm.nu to your agent through the Cloudflare tunnel. HTTPS is handled automatically."
+f2_body = "Your agent gets its own secure address at username.nxm.nu, with encrypted HTTPS access handled automatically."
 f3_title = "Network isolation"
-f3_body = "Every agent gets its own encrypted overlay network. Agents cannot reach each other — only the ingress and you."
+f3_body = "Every agent lives on its own private encrypted network. Agents cannot reach each other — only you can reach yours."
 f4_title = "Agent credit included"
 f4_body = "All plans include model-usage credit from day one. Top-ups come only in fixed, predefined amounts."
 
@@ -88,13 +88,13 @@ s1_body = "Vipps, Klarna or card via Stripe in the client area at billing.nxm.nu
 s2_title = "Payment is verified"
 s2_body = "The invoice is re-verified server-side before anything is created. Fail-closed: no payment, no agent."
 s3_title = "Your agent is provisioned"
-s3_body = "The instance starts in the Swarm with its own network, resource guarantees and subdomain — fully automated."
+s3_body = "Your agent is created in its own isolated environment with dedicated resources and subdomain — fully automated."
 s4_title = "Log in and run"
 s4_body = "You receive your credentials. Your agent lives at username.nxm.nu. Start, stop and renew from the portal."
 
 [[faq.qa]]
 q = "How fast is my agent ready?"
-a = "Once payment is confirmed, provisioning starts automatically. The invoice is re-verified server-side, the agent is created in the Swarm, and your credentials are delivered — usually in 2-3 minutes, fully automatic."
+a = "Once payment is confirmed, provisioning starts automatically. The payment is re-verified securely, your agent is created in its own isolated environment, and your credentials are delivered — usually in 2-3 minutes, fully automatic."
 
 [[faq.qa]]
 q = "Can I upgrade or downgrade later?"
@@ -110,11 +110,11 @@ a = "No. You pay month to month and can cancel at any time."
 
 [[faq.qa]]
 q = "Where do the agents run?"
-a = "On our Docker Swarm cluster at Hetzner (Germany), behind Cloudflare and Traefik. Low latency from all of Northern Europe."
+a = "In our own secure data centre in Europe (Germany). Low latency from all of Northern Europe."
 
 [[faq.qa]]
 q = "How isolated is my agent?"
-a = "Each agent runs in its own container with all capabilities dropped (cap_drop ALL), a pids limit and its own encrypted overlay network. Agents cannot reach each other — only Traefik (ingress) and you can reach yours."
+a = "Each agent runs in a strictly isolated environment with minimal system privileges, hard process limits and its own private encrypted network. Agents cannot reach each other — only you can reach your own agent."
 
 [[faq.qa]]
 q = "How is model usage paid?"
