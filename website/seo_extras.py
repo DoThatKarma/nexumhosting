@@ -115,7 +115,7 @@ def write_extras(meta, plans, t, pages, site_base, dist):
 
 ## Key facts
 - Real Agent Zero in a strictly isolated environment: minimal system privileges, hard resource limits, a private encrypted network per agent, and automatic HTTPS on your own subdomain.
-- Plans are fixed tiers from a read-only plan catalog — the same numbers provisioning validates against. 30% early-bird pricing for the first 1,000 customers.
+- Plans are fixed tiers. 30% early-bird pricing for the first 1,000 customers.
 - Non-renewal: suspension after a short grace period, then cold storage for at least 3 months (reactivation possible) — never instant deletion.
 - Professional managed tier from $70/mo: same as Large + resource priority, custom domain, optional private-network-only access, optional dedicated server ($50 setup). Contact @NexumBjorn.
 
