@@ -230,7 +230,7 @@ a = "Each agent runs in a strictly isolated environment with minimal system priv
 
 [[faq.qa]]
 q = "How is model usage paid?"
-a = "All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on a dedicated management key with a hard cap — never the master key."
+a = "All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on its own dedicated API key, with a monthly credit limit — refills are possible whenever you need."
 
 [[faq.qa]]
 q = "What happens if I don't renew?"

@@ -230,7 +230,7 @@ a = "Hver agent kjører i et strengt isolert miljø med minimale systemrettighet
 
 [[faq.qa]]
 q = "Hvordan betales modellbruk?"
-a = "Alle planer inkluderer kreditsaldo. Top-ups er faste, forhåndsdefinerte beløp. Agenten din kjører med en dedikert management-nøkkel med makstak — aldri hovednøkkelen."
+a = "Alle planer inkluderer kreditsaldo. Top-ups er faste, forhåndsdefinerte beløp. Agenten din kjører på sin egen dedikerte API-nøkkel, med en månedlig kredittgrense — du kan fylle på med mer når du trenger det."
 
 [[faq.qa]]
 q = "Hva skjer hvis jeg ikke fornyer?"
