@@ -1,29 +1,12 @@
 {% extends "base.html" %}
 {% block content %}
-<section class="section" id="features">
-  <div class="wrap">
-    <h1>{{ t.what.title }}</h1>
-    <p class="section-sub">{{ t.what.subtitle }}</p>
-    <p class="section-sub">{{ t.agent.intro }}</p>
-    <div class="card-grid">
-      <article class="card glass clip"><h3>{{ t.what.f1_title }}</h3><p>{{ t.what.f1_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.what.f2_title }}</h3><p>{{ t.what.f2_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.what.f3_title }}</h3><p>{{ t.what.f3_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.what.f4_title }}</h3><p>{{ t.what.f4_body }}</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="section alt" id="detail">
-  <div class="wrap">
-    <h2>{{ t.agent.detail_title }}</h2>
-    <p class="section-sub">{{ t.agent.detail_intro }}</p>
-    <div class="card-grid">
-      <article class="card glass clip"><h3>{{ t.agent.d1_title }}</h3><p>{{ t.agent.d1_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.agent.d2_title }}</h3><p>{{ t.agent.d2_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.agent.d3_title }}</h3><p>{{ t.agent.d3_body }}</p></article>
-      <article class="card glass clip"><h3>{{ t.agent.d4_title }}</h3><p>{{ t.agent.d4_body }}</p></article>
-    </div>
+<section class="section" id="meet">
+  <div class="wrap narrow">
+    <h1>{{ t.agent.hero_title }}</h1>
+    <p class="section-sub">{{ t.agent.hero_lead1 }}</p>
+    <p>{{ t.agent.hero_lead2 }}</p>
+    <p>{{ t.agent.hero_lead3 }}</p>
+    <p class="more-link"><a href="{{ prefix }}/#pricing">{{ t.agent.see_plans }} &rarr;</a></p>
   </div>
 </section>
 
@@ -35,6 +18,19 @@
       {% for u in t.agent.usecases %}
       <article class="card glass clip"><h3>{{ u.title }}</h3><p>{{ u.body }}</p></article>
       {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="underthehood">
+  <div class="wrap">
+    <h2>{{ t.agent.detail_title }}</h2>
+    <p class="section-sub">{{ t.agent.detail_intro }}</p>
+    <div class="card-grid">
+      <article class="card glass clip"><h3>{{ t.agent.d1_title }}</h3><p>{{ t.agent.d1_body }}</p></article>
+      <article class="card glass clip"><h3>{{ t.agent.d2_title }}</h3><p>{{ t.agent.d2_body }}</p></article>
+      <article class="card glass clip"><h3>{{ t.agent.d3_title }}</h3><p>{{ t.agent.d3_body }}</p></article>
+      <article class="card glass clip"><h3>{{ t.agent.d4_title }}</h3><p>{{ t.agent.d4_body }}</p></article>
     </div>
   </div>
 </section>
@@ -71,21 +67,15 @@
 
 <section class="section" id="how">
   <div class="wrap">
-    <h2>{{ t.how.title }}</h2>
+    <h2>{{ t.agent.dhow_title }}</h2>
     <p class="section-sub">{{ t.how.subtitle }}</p>
-    <ol class="steps">
-      <li class="card glass clip"><span class="step-n">1</span><h3>{{ t.how.s1_title }}</h3><p>{{ t.how.s1_body }}</p></li>
-      <li class="card glass clip"><span class="step-n">2</span><h3>{{ t.how.s2_title }}</h3><p>{{ t.how.s2_body }}</p></li>
-      <li class="card glass clip"><span class="step-n">3</span><h3>{{ t.how.s3_title }}</h3><p>{{ t.how.s3_body }}</p></li>
-      <li class="card glass clip"><span class="step-n">4</span><h3>{{ t.how.s4_title }}</h3><p>{{ t.how.s4_body }}</p></li>
-    </ol>
-    <h3 class="sub-h" style="margin-top:2rem">{{ t.agent.dhow_title }}</h3>
     <div class="card-grid">
-      <article class="card glass clip"><h4>{{ t.how.s1_title }}</h4><p>{{ t.agent.dh1_body }}</p></article>
-      <article class="card glass clip"><h4>{{ t.how.s2_title }}</h4><p>{{ t.agent.dh2_body }}</p></article>
-      <article class="card glass clip"><h4>{{ t.how.s3_title }}</h4><p>{{ t.agent.dh3_body }}</p></article>
-      <article class="card glass clip"><h4>{{ t.how.s4_title }}</h4><p>{{ t.agent.dh4_body }}</p></article>
+      <article class="card glass clip"><h3><span class="step-n">1</span> {{ t.how.s1_title }}</h3><p>{{ t.agent.dh1_body }}</p></article>
+      <article class="card glass clip"><h3><span class="step-n">2</span> {{ t.how.s2_title }}</h3><p>{{ t.agent.dh2_body }}</p></article>
+      <article class="card glass clip"><h3><span class="step-n">3</span> {{ t.how.s3_title }}</h3><p>{{ t.agent.dh3_body }}</p></article>
+      <article class="card glass clip"><h3><span class="step-n">4</span> {{ t.how.s4_title }}</h3><p>{{ t.agent.dh4_body }}</p></article>
     </div>
+    <p class="more-link"><a href="{{ prefix }}/#faq">{{ t.agent.more_questions }} &rarr;</a></p>
   </div>
 </section>
 {% endblock %}

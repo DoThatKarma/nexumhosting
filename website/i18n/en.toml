@@ -22,7 +22,12 @@ telegram_group = "https://t.me/+dyneo8fNnBFiNGM8"
 telegram_dm = "https://t.me/NexumBjorn"
 
 [agent]
-intro = "A Nexum agent is your own personal AI worker: a full Agent Zero instance in its own isolated environment, reachable from your browser. It can research, write code, run commands, browse the web and even build its own tools when something is missing — always inside your private, sandboxed workspace."
+hero_title = "Meet your agent"
+hero_lead1 = "Most AI tools are a chat window: you ask, it answers, and everything it did is gone when you close the tab. A Nexum agent is something else — a persistent AI worker with its own private computer in the cloud, ready whenever you are."
+hero_lead2 = "You give it a task and it actually works on it: it reads, writes, runs commands, checks its own results and keeps going until the job is done. Everything it builds — files, code, notes, projects — stays in your workspace between sessions, so you and your agent pick up where you left off."
+hero_lead3 = "And because it can extend itself with new tools (always through a security scan first), it grows with you: the longer you use it, the more it can do — without you ever touching a server."
+see_plans = "See plans and prices"
+more_questions = "More questions? Check the FAQ"
 more_features = "More about what the agent can do"
 more_how = "A deeper look at how it works"
 detail_title = "Under the hood — what your agent really gets"
