@@ -50,6 +50,10 @@ title = "Start from your own GitHub projects"
 body = "When you start a new project, you can pick a public GitHub repository — or connect your private GitHub with your own login — and it is cloned into your project folder, ready to work on. Find an open-source project you want to change and make your own custom version. The repository's license applies when you change and share — your agent can help you check what it allows. Be your own software developer!"
 
 [[agent.details]]
+title = "It gets smarter the more you use it"
+body = "Your agent remembers what matters. As you work together, the long and unimportant gets compressed over time — what is important stays. The more you use it, the more robust and capable it becomes at exactly what you do. And feel free to play and experiment: if you are curious, just try things out — that is how you discover what it can really do."
+
+[[agent.details]]
 title = "Works in real documents and on the web"
 body = "The agent works alongside you in real documents — texts, spreadsheets and presentations — instead of losing work in chat. And it uses its browser as a tool: reading pages, filling in forms and pulling structured information out of websites."
 
