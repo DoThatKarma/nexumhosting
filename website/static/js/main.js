@@ -1,0 +1,27 @@
+/* Nexum static site — minimal vanilla JS.
+   1. Theme toggle (light default; html.dark class + localStorage).
+   2. Language toggle is a plain link (no JS needed).
+   3. Mobile nav toggle. */
+(function () {
+  "use strict";
+
+  // Theme toggle
+  var root = document.documentElement;
+  var tbtn = document.querySelector(".theme-toggle");
+  if (tbtn) {
+    tbtn.addEventListener("click", function () {
+      var dark = root.classList.toggle("dark");
+      try { localStorage.setItem("nxm-theme", dark ? "dark" : "light"); } catch (e) {}
+    });
+  }
+
+  // Mobile nav toggle
+  var nbtn = document.querySelector(".nav-toggle");
+  var nav = document.querySelector(".site-header nav");
+  if (nbtn && nav) {
+    nbtn.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      nbtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+})();

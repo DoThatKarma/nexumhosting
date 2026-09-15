@@ -1,0 +1,155 @@
+# =============================================================================
+# Nexum Hosting — norske tekststrenger (speil, serveres fra /nb/)
+# STATUS: 2026-09-15 innholdsrunde godkjent av CEO (tier-navn, Professional, early-bird).
+# =============================================================================
+
+[meta]
+site_name = "Nexum Hosting"
+home_title = "Nexum Hosting — Dedikerte Agent Zero-instanser på *.nxm.nu"
+home_description = "Hostede Agent Zero-agenter i isolerte Docker Swarm-miljøer. Automatisk provisjonering, per-agent nettisolasjon, betaling med Vipps, Klarna eller kort."
+terms_title = "Bruksvilkår — Nexum Hosting (utkast)"
+terms_description = "Bruksvilkår for Nexum Hosting. Utkast — ikke juridisk bindende."
+privacy_title = "Personvern — Nexum Hosting (utkast)"
+privacy_description = "Personvernerklæring for Nexum Hosting. Utkast — ikke juridisk bindende."
+lang_switch = "English"
+
+[links]
+billing = "https://billing.nxm.nu"
+billing_login = "https://billing.nxm.nu/login"
+telegram_group = "https://t.me/+dyneo8fNnBFiNGM8"
+telegram_dm = "https://t.me/NexumBjorn"
+
+[nav]
+features = "Funksjoner"
+pricing = "Priser"
+how = "Slik fungerer det"
+faq = "FAQ"
+login = "Kundeportal"
+cta = "Kom i gang"
+draft_note = "30 % EARLY BIRD-pris for de første 1 000 kundene — sikre deg prisene før mva. kommer til."
+
+[hero]
+title = "Din egen Agent Zero. Hostet, isolert, klar på minutter."
+subtitle = "Nexum kjører Agent Zero-instanser i Docker Swarm med per-agent nettverksisolasjon, krypterte overlay-nett og HTTPS på brukernavn.nxm.nu — provisionert automatisk etter verifisert betaling."
+cta_primary = "Velg plan"
+cta_secondary = "Slik fungerer det"
+badge_1 = "Automatisk provisjonering"
+badge_2 = "Per-agent isolasjon"
+badge_3 = "Vipps, Klarna & kort"
+badge_4 = "Norsk operatør"
+
+[what]
+title = "Hva du får"
+subtitle = "Én plan dekker alt. Ingen skjulte gebyrer."
+f1_title = "Dedikert Agent Zero-instans"
+f1_body = "Din egen container i Swarm: faste maks-grenser for CPU, RAM og prosesser — ikke delt nabo-støy."
+f2_title = "Egen adresse på nxm.nu"
+f2_body = "Traefik ruter brukernavn.nxm.nu til agenten din via Cloudflare-tunnelen. HTTPS-håndtering skjer automatisk."
+f3_title = "Nettverksisolasjon"
+f3_body = "Hver agent får eget kryptert overlay-nettverk. Agenter når ikke hverandre — bare ingressen og deg."
+f4_title = "Agent-kreditt inkludert"
+f4_body = "Alle planer inkluderer kreditsaldo til modellbruk fra første dag. Top-ups kun med forhåndsdefinerte beløp."
+
+[pricing]
+title = "Velg din plan"
+subtitle = "Faste priser. Måned for måned. Avslutt når du vil."
+per_month = "/mnd"
+popular = "Mest populær"
+on_demand = "On-demand"
+choose = "Velg {plan}"
+cpu = "CPU (maks)"
+ram = "RAM (maks)"
+pids = "Prosessgrense"
+credit = "Inkludert kreditt"
+mode = "Drift"
+always_on = "Alltid på"
+od_note = "Ved innlogging, stopp etter {h} t uten trafikk"
+currency_note = "Priser i USD, hentet rett fra plan-katalogen — samme tall som provisjoneringen validerer mot."
+pro_badge = "Administrert tjeneste"
+pro_name = "Professional"
+pro_price = "fra $70"
+pro_r1 = "Ressurser"
+pro_r1v = "Samme som Large + prioritet"
+pro_r2 = "Domene"
+pro_r2v = "Eget domene"
+pro_r3 = "Tilgang"
+pro_r3v = "Privat nettverk (valgfritt)"
+pro_r4 = "Oppsett"
+pro_r4v = "24-48 t · $20 gebyr"
+pro_note = "Fullt administrert. $70-$300/mnd avhengig av behov. Valgfri dedikert server for team og familie — $50 engangs oppsett + kostnader."
+pro_cta = "Be om Professional"
+
+[how]
+title = "Slik fungerer det"
+subtitle = "Fire steg. Null manuelt oppsett."
+s1_title = "Velg plan og betal"
+s1_body = "Vipps, Klarna eller kort via Stripe i kundeportalen på billing.nxm.nu. Ingen binding."
+s2_title = "Betaling verifiseres"
+s2_body = "Systemet re-verifiserer fakturaen server-side før noe opprettes. Fail-closed: ingen betaling, ingen agent."
+s3_title = "Agenten provisioneres"
+s3_body = "Instansen startes i Swarm med eget nett, ressursgarantier og subdomene — fullt automatisert."
+s4_title = "Logg inn og kjør"
+s4_body = "Du får innloggingsdetaljer. Agenten står på brukernavn.nxm.nu. Start, stopp og forny fra portalen."
+
+[[faq.qa]]
+q = "Hvor raskt er agenten min klar?"
+a = "Etter bekreftet betaling starter provisjoneringen automatisk. Betalingen re-verifiseres server-side, agenten opprettes i Swarm, og innloggingsdetaljer leveres — normalt på 2-3 minutter, helt automatisk."
+
+[[faq.qa]]
+q = "Kan jeg oppgradere eller nedgradere senere?"
+a = "Ja. Planene er faste tiers (Small, Medium, Large). Bytte gjøres i kundeportalen; ressursgrensene gjelder ved neste omstart av instansen din."
+
+[[faq.qa]]
+q = "Hvilke betalingsmetoder støttes?"
+a = "Vipps, Klarna, bankkort og PayPal via Stripe — alt håndteres i kundeportalen på billing.nxm.nu."
+
+[[faq.qa]]
+q = "Er det binding?"
+a = "Nei. Du betaler måned for måned og kan avslutte når som helst."
+
+[[faq.qa]]
+q = "Hvor kjører agentene?"
+a = "På vår Docker Swarm-klynge hos Hetzner (Tyskland), bak Cloudflare og Traefik. Lav latens fra hele Nord-Europa."
+
+[[faq.qa]]
+q = "Hvor isolert er min agent?"
+a = "Hver agent kjører i egen container med alle capabilities droppet (cap_drop ALL), pids-grense og eget kryptert overlay-nettverk. Agenter kan ikke nå hverandre — kun Traefik (ingress) og du kan nå din."
+
+[[faq.qa]]
+q = "Hvordan betales modellbruk?"
+a = "Alle planer inkluderer kreditsaldo. Top-ups er faste, forhåndsdefinerte beløp. Agenten din kjører med en dedikert management-nøkkel med makstak — aldri hovednøkkelen."
+
+[[faq.qa]]
+q = "Hva skjer hvis jeg ikke fornyer?"
+a = "Du får varsler før forfall. Uteblir betalingen, suspenderes agenten etter en kort grace-periode — den slettes ikke med en gang. Etter suspensjon flyttes dataene dine til kald-lager, der de bevares i minst 3 måneder offline med mindre du ber oss om å slette dem. Tidligere kunder kan reaktivere agenten sin. Ta kontakt for å redde eller gjenopprette filene dine."
+
+[[faq.qa]]
+q = "Hva får jeg med Professional?"
+a = "Professional er vår administrerte plan for bedrifter, team og profesjonelle brukere. Du får samme ressurser som Large — men med høyere prioritet på ressurser, slik at agenten din beholder sin del selv når en node er travel. Du kan bruke ditt eget domene i stedet for brukernavn.nxm.nu, og for maksimal sikkerhet kan vi begrense tilgangen slik at agenten kun nås via ditt eget private virtuelle nettverk — ingenting eksponeres offentlig i det hele tatt. Du får også tettere og mer personlig support. Trenger du mer, setter vi opp en dedikert server kun for deg — enkelt-tenant, med plass til flere agenter slik at kollegaer, ansatte eller familie også kan ha hver sin agent. Oppsett gjøres innen 24-48 timer. Professional koster fra $70/mnd (opp mot rundt $300/mnd avhengig av behov) med $20 engangs oppsettsgebyr; dedikert server har $50 engangs gebyr i tillegg til server- og domenekostnader. Ta kontakt via @NexumBjorn for et tilbud."
+
+[footer]
+tagline = "Hostede Agent Zero-instanser for tekniske brukere."
+product = "Produkt"
+legal = "Juridisk"
+terms = "Bruksvilkår"
+privacy = "Personvern"
+rights = "Alle rettigheter forbeholdt."
+community = "Fellesskap"
+telegram_group_label = "Telegram-gruppe"
+telegram_dm_label = "@NexumBjorn"
+org = "Norsk virksomhet — org.nr under registrering"
+
+[legal]
+draft_banner = "UTKAST — ikke juridisk bindende. Endelig tekst utarbeides med jurist før salg."
+terms_h = "Bruksvilkår"
+terms_p1 = "Dette er et placeholder-utkast. Endelige vilkår utarbeides før salg starter, inkludert forbrukerkjøpsloven, angrerett og håndtering av mva/VOEC."
+terms_p2 = "Hensiktsbeskrivelse: månedlig abonnement uten binding, suspendring ved uteblitt betaling etter grace-periode, sletting av data etter varsel, rett til å si opp når som helst."
+privacy_h = "Personvernerklæring"
+privacy_p1 = "Dette er et placeholder-utkast. Full GDPR-gjennomgang gjøres før lansering: hvilke data samles inn (konto, faktura, agentlogger), hvor de lagres, sletting og dine rettigheter."
+privacy_p2 = "Hensiktsbeskrivelse: minst mulig data, drift i EU/EØS, ingen sporingsskript på dette nettstedet. Fakturadata behandles av Stripe og Paymenter."
+contact = "Spørsmål om dette innholdet? Kontakt oss via kundeportalen."
+
+[misc]
+skip = "Hopp til innhold"
+nav_label = "Hovedmeny"
+theme_toggle = "Bytt mellom lys og mørk modus"

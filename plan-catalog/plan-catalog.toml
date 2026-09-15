@@ -1,0 +1,66 @@
+# =============================================================================
+# NEXUM PLAN CATALOG — website build copy (display fields only)
+# =============================================================================
+# This is the pricing source for the static website build ONLY.
+# Synced from the internal master catalog whenever prices/tiers change:
+# keep display values identical (price_monthly, burst_cpus, memory, pids,
+# nc_balance, on_demand). Internal provisioning fields (credit limits,
+# margin factors, topup rules) deliberately do NOT live in this repo.
+# Fail-closed: the build aborts if any required plan or field is missing.
+# =============================================================================
+
+[meta]
+version = 1
+currency = "USD"
+updated = "2026-09-15"
+
+[plans.bas]
+id = "NX-BAS"
+name = "Bas"
+price_monthly = 5.0
+burst_cpus = "1.5"
+memory = "2000M"
+pids = 200
+nc_balance = 5
+on_demand = false
+
+[plans.liten]
+id = "NX-LITEN"
+name = "Small"
+price_monthly = 15.0
+burst_cpus = "1.6"
+memory = "3200M"
+pids = 360
+nc_balance = 10
+on_demand = false
+
+[plans.liten-od]
+id = "NX-LITEN-OD"
+name = "Small On-Demand"
+price_monthly = 10.0
+burst_cpus = "1.6"
+memory = "3200M"
+pids = 360
+nc_balance = 10
+on_demand = true
+idle_stop_hours = 2
+
+[plans.mellom]
+id = "NX-MELLOM"
+name = "Medium"
+price_monthly = 20.0
+burst_cpus = "2"
+memory = "3500M"
+pids = 480
+nc_balance = 20
+on_demand = false
+
+[plans.stor]
+id = "NX-STOR"
+name = "Large"
+price_monthly = 30.0
+burst_cpus = "2.5"
+memory = "4500M"
+pids = 600
+nc_balance = 30
+on_demand = false

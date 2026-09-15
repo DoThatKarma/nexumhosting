@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""SEO + AI-bot extras for the Nexum site build.
+
+Emitted from the SAME plan catalog + i18n the HTML is built from, so prices
+and facts can never drift from the rendered site (house rule).
+
+Outputs (into dist/):
+  sitemap.xml    hreflang en/nb pairs + x-default, absolute site_base URLs
+  llms.txt       curated summary for AI assistants
+  llms-full.txt  same + full FAQ
+
+All fail-closed: missing pieces abort the build.
+"""
+from __future__ import annotations
+
+import json
+import sys
+
+
+def json_ld_for(page, t, plans, site_base):
+    """JSON-LD graph (Organization + FAQPage + Product offers) for the index
+    page, built from catalog rows + i18n passed in by build.py."""
+    if page != "index":
+        return ""
+    rows = plans
+    data = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "name": "Nexum Hosting",
+                "url": site_base + "/",
+                "sameAs": [t.links.telegram_group, t.links.telegram_dm],
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": qa.q,
+                        "acceptedAnswer": {"@type": "Answer", "text": qa.a},
+                    }
+                    for qa in t.faq.qa
+                ],
+            },
+            {
+                "@type": "Product",
+                "name": "Hosted Agent Zero instance",
+                "description": t.meta.home_description,
+                "brand": {"@type": "Brand", "name": "Nexum Hosting"},
+                "offers": [
+                    {
+                        "@type": "Offer",
+                        "name": f"{r['display_name']} plan",
+                        "price": r["price"],
+                        "priceCurrency": "USD",
+                        "description": (
+                            f"{r['cpu_label']} CPU max, {r['ram_label']} RAM, "
+                            f"{r['credit']} USD included agent credit"
+                        ),
+                        "url": site_base + "/#pricing",
+                    }
+                    for r in rows
+                ],
+            },
+        ],
+    }
+    return json.dumps(data).replace("</", r"<\/")
+
+
+def write_extras(meta, plans, t, pages, site_base, dist):
+    """Emit sitemap.xml, llms.txt, llms-full.txt from catalog + i18n passed in."""
+    urls = []
+    for page, (tpl, en_url, nb_url) in pages.items():
+        en = site_base + en_url
+        nb = site_base + nb_url
+        urls.append(
+            "  <url>\n"
+            f"    <loc>{en}</loc>\n"
+            f'    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>\n'
+            f'    <xhtml:link rel="alternate" hreflang="nb" href="{nb}"/>\n'
+            f'    <xhtml:link rel="alternate" hreflang="x-default" href="{en}"/>\n'
+            "  </url>\n"
+            "  <url>\n"
+            f"    <loc>{nb}</loc>\n"
+            f'    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>\n'
+            f'    <xhtml:link rel="alternate" hreflang="nb" href="{nb}"/>\n'
+            "  </url>"
+        )
+    sitemap = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        + "\n".join(urls)
+        + "\n</urlset>\n"
+    )
+    (dist / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+
+    plan_lines = "\n".join(
+        f"- {r['display_name']}: ${r['price']}/mo — {r['cpu_label']} CPU max, "
+        f"{r['ram_label']} RAM, ${r['credit']} included agent credit"
+        for r in plans
+    )
+    llms = f"""# Nexum Hosting
+
+> Hosted Agent Zero instances: your own AI agent on your own subdomain, provisioned automatically after verified payment. Main site: https://nexumhosting.net — agents live at username.nxm.nu. Operated from Norway; EU hosting (Hetzner, Germany) behind Cloudflare.
+
+## Plans (USD/month, catalog v{meta.get('version')})
+{plan_lines}
+
+## How it works
+1. Order in the client area (https://billing.nxm.nu) — Vipps, Klarna or card via Stripe.
+2. Payment is re-verified server-side; provisioning is fail-closed (no payment, no agent).
+3. Your agent goes live at username.nxm.nu, typically in 2-3 minutes.
+
+## Key facts
+- Real Agent Zero in an isolated Docker Swarm container: cap_drop ALL, per-agent encrypted overlay network, process limits, HTTPS via Traefik + Cloudflare.
+- Plans are fixed tiers from a read-only plan catalog — the same numbers provisioning validates against. 30% early-bird pricing for the first 1,000 customers.
+- Non-renewal: suspension after a short grace period, then cold storage for at least 3 months (reactivation possible) — never instant deletion.
+- Professional managed tier from $70/mo: same as Large + resource priority, custom domain, optional private-network-only access, optional dedicated server ($50 setup). Contact @NexumBjorn.
+
+## Domain history
+- nexumhosting.net is the canonical domain of Nexum Hosting. The service was previously served at nxm.nu; nxm.nu and www.nxm.nu redirect here permanently (HTTP 301, path-preserving).
+- Agent instances live at username.nxm.nu and the client area at billing.nxm.nu — those subdomains are NOT redirected and keep working.
+- Web/AI crawlers can verify this migration by requesting https://www.nxm.nu and observing the 301 redirect to https://nexumhosting.net.
+
+## Links
+- [Pricing & features](https://nexumhosting.net/)
+- [Client area / ordering](https://billing.nxm.nu)
+- [Terms](https://nexumhosting.net/terms.html) (draft)
+- [Privacy](https://nexumhosting.net/privacy.html) (draft)
+- [Telegram community](https://t.me/+dyneo8fNnBFiNGM8)
+"""
+    (dist / "llms.txt").write_text(llms, encoding="utf-8")
+    faq_lines = "\n".join(f"Q: {qa.q}\nA: {qa.a}" for qa in t.faq.qa)
+    (dist / "llms-full.txt").write_text(llms + f"\n## Full FAQ\n\n{faq_lines}\n", encoding="utf-8")
+
+    if site_base not in (dist / "sitemap.xml").read_text(encoding="utf-8"):
+        sys.exit("build FAILED: sitemap missing site_base URLs")
+    if "Small: $" not in (dist / "llms.txt").read_text(encoding="utf-8"):
+        sys.exit("build FAILED: llms.txt missing plan prices")
+    print(f"  extras: sitemap.xml ({len(urls)} url blocks), llms.txt, llms-full.txt")
