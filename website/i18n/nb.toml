@@ -29,8 +29,8 @@ cta = "Kom i gang"
 draft_note = "30 % EARLY BIRD-pris for de første 1 000 kundene — sikre deg prisene før mva. kommer til."
 
 [hero]
-title = "Din egen Agent Zero. Hostet, isolert, klar på minutter."
-subtitle = "Nexum kjører Agent Zero-instanser i Docker Swarm med per-agent nettverksisolasjon, krypterte overlay-nett og HTTPS på brukernavn.nxm.nu — provisionert automatisk etter verifisert betaling."
+title = "Din egen Agent. Hostet, isolert, klar på minutter."
+subtitle = "Tilgjengelig direkte i nettleseren, på ditt eget tilpassede subdomene. Kjører i isolerte containere med krypterte per-agent-nettverk. Bruk den med TLS (HTTPS) på dittomene.nxm.nu — provisionert automatisk etter betaling."
 cta_primary = "Velg plan"
 cta_secondary = "Slik fungerer det"
 badge_1 = "Automatisk provisjonering"
