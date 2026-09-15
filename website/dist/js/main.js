@@ -15,6 +15,15 @@
     });
   }
 
+  // Open the details element targeted by the URL hash (e.g. #pro-faq from "Read more")
+  function openHashTarget() {
+    if (!location.hash) return;
+    var el = document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === "DETAILS") el.open = true;
+  }
+  window.addEventListener("hashchange", openHashTarget);
+  openHashTarget();
+
   // Mobile nav toggle
   var nbtn = document.querySelector(".nav-toggle");
   var nav = document.querySelector(".site-header nav");
