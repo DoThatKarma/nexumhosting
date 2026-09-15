@@ -60,7 +60,7 @@ if(dark)d.classList.add('dark');}catch(e){}})();
     <div>
       <p class="brand footer-brand">NEXUM <span>HOSTING</span></p>
       <p class="muted">{{ t.footer.tagline }}</p>
-      <p class="muted small">{{ t.footer.org }}</p>
+      {% if t.footer.org %}<p class="muted small">{{ t.footer.org }}</p>{% endif %}
     </div>
     <div>
       <h2 class="footer-h">{{ t.footer.product }}</h2>
@@ -88,7 +88,7 @@ if(dark)d.classList.add('dark');}catch(e){}})();
     </div>
   </div>
   <div class="wrap footer-base">
-    <p class="muted small">&copy; 2026 Nexum Hosting. {{ t.footer.rights }}</p>
+    <p class="muted small">&copy; 2025&ndash;2026 Nexum Hosting. {{ t.footer.rights }}</p>
   </div>
 </footer>
 <script src="/js/main.js" defer></script>
