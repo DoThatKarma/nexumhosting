@@ -297,3 +297,5 @@ html.dark .theme-toggle .moon { display: none; }
 .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
 .video-embed iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; }
 .video-embed p { margin-top: 0.4rem; font-size: 0.9rem; opacity: 0.8; }
+.more-link { margin-top: 1.5rem; }
+.more-link a { font-weight: 600; }
