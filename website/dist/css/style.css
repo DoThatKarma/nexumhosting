@@ -112,7 +112,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .brand span { color: var(--accent-text); }
 .site-header nav { margin-left: auto; }
 .navlinks { display: flex; gap: 1.4rem; }
-.navlinks a { color: var(--text-2); font-weight: 500; font-size: 0.95rem; }
+.navlinks a { color: var(--text-2); font-weight: 600; font-size: 0.95rem; }
 .navlinks a:hover { color: var(--accent-text); text-decoration: none; }
 .nav-actions { display: flex; align-items: center; gap: 0.6rem; }
 .lang-toggle {
