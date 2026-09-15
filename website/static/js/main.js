@@ -24,6 +24,15 @@
   window.addEventListener("hashchange", openHashTarget);
   openHashTarget();
 
+  // Linkify email addresses and Telegram handles in FAQ answers
+  document.querySelectorAll("details.clip p").forEach(function (p) {
+    var html = p.innerHTML;
+    html = html.replace(/([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g, '<a href="mailto:$1">$1</a>');
+    html = html.replace(/\bt\.me\/NexumBjorn\b/g, '<a href="https://t.me/NexumBjorn" rel="noopener">t.me/NexumBjorn</a>');
+    html = html.replace(/(?<!t.me\/)@NexumBjorn\b/g, '<a href="https://t.me/NexumBjorn" rel="noopener">@NexumBjorn</a>');
+    p.innerHTML = html;
+  });
+
   // Mobile nav toggle
   var nbtn = document.querySelector(".nav-toggle");
   var nav = document.querySelector(".site-header nav");
