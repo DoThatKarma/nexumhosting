@@ -299,3 +299,32 @@ html.dark .theme-toggle .moon { display: none; }
 .video-embed p { margin-top: 0.4rem; font-size: 0.9rem; opacity: 0.8; }
 .more-link { margin-top: 1.5rem; }
 .more-link a { font-weight: 600; }
+
+/* --- Agent page: full-width screenshot frame + detail group titles --- */
+.shot-frame {
+  margin: 1.5rem auto 0.5rem;
+  border: 1px solid var(--border, rgba(255,255,255,0.12));
+  border-radius: var(--radius, 14px);
+  overflow: hidden;
+  background: rgba(255,255,255,0.03);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+}
+.shot-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.shot-frame figcaption {
+  padding: 0.75rem 1.1rem;
+  font-size: 0.9rem;
+  color: var(--text-2, #9aa3b2);
+  border-top: 1px solid var(--border, rgba(255,255,255,0.12));
+}
+.group-title {
+  margin: 2.4rem 0 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-2, #9aa3b2);
+}

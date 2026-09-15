@@ -39,6 +39,10 @@ more_features = "More about what the agent can do"
 more_how = "A deeper look at how it works"
 detail_title = "Under the hood — what your agent really gets"
 detail_intro = "The short version lives on the home page. Here is the full picture — including what truly sets a Nexum agent apart from a chatbot."
+group_power_title = "Raw power"
+group_growth_title = "It grows with you"
+group_trust_title = "Privacy and peace of mind"
+screenshots = [ { src = "/img/agent-ui.png", alt = "Screenshot of a Nexum agent working in its web interface", caption = "Straight from the system: the agent plans, runs commands and installs what it needs — on its own." } ]
 resources_note = "If your agent needs extra raw power — say, 3D work in Blender or other heavy creative projects — the Professional plan is built exactly for that."
 
 [[agent.details]]
@@ -110,7 +114,6 @@ media_title = "See it in action"
 media_subtitle = "A look at a real Nexum agent at work."
 media_coming = "Real screenshots and demo clips are being built right now — check back soon."
 # Screenshots: add one [[agent.screenshots]] block per image (src, alt, caption). Files go in /img/.
-screenshots = []
 # YouTube clips: paste the video ID (the part after watch?v=), one block per clip.
 videos = []
 
