@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- NEXUM HOSTING WEBSITE BUILD — content 2026-09-15 CEO-approved. Canonical: https://nexumhosting.net (nxm.nu = agent namespace). Built 2026-09-15 13:47 UTC. -->
+<meta name="robots" content="noindex"><title>Nexum Hosting — Dedikerte Agent Zero-instanser på *.nxm.nu</title>
+<meta name="description" content="Hostede Agent Zero-agenter i isolerte Docker Swarm-miljøer. Automatisk provisjonering, per-agent nettisolasjon, betaling med Vipps, Klarna eller kort.">
+<link rel="canonical" href="https://nexumhosting.net/nb/">
+<meta property="og:site_name" content="Nexum Hosting">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nexum Hosting — Dedikerte Agent Zero-instanser på *.nxm.nu">
+<meta property="og:description" content="Hostede Agent Zero-agenter i isolerte Docker Swarm-miljøer. Automatisk provisjonering, per-agent nettisolasjon, betaling med Vipps, Klarna eller kort.">
+<meta property="og:url" content="https://nexumhosting.net/nb/">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="/">
+<link rel="alternate" hreflang="x-default" href="/">
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');
+try{var s=localStorage.getItem('nxm-theme');
+var dark=s?(s==='dark'):window.matchMedia('(prefers-color-scheme: dark)').matches;
+if(dark)d.classList.add('dark');}catch(e){}})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Nexum Hosting", "url": "https://nexumhosting.net/", "sameAs": ["https://t.me/+dyneo8fNnBFiNGM8", "https://t.me/NexumBjorn"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hvor raskt er agenten min klar?", "acceptedAnswer": {"@type": "Answer", "text": "Etter bekreftet betaling starter provisjoneringen automatisk. Betalingen re-verifiseres server-side, agenten opprettes i Swarm, og innloggingsdetaljer leveres \u2014 normalt p\u00e5 2-3 minutter, helt automatisk."}}, {"@type": "Question", "name": "Kan jeg oppgradere eller nedgradere senere?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Planene er faste tiers (Small, Medium, Large). Bytte gj\u00f8res i kundeportalen; ressursgrensene gjelder ved neste omstart av instansen din."}}, {"@type": "Question", "name": "Hvilke betalingsmetoder st\u00f8ttes?", "acceptedAnswer": {"@type": "Answer", "text": "Vipps, Klarna, bankkort og PayPal via Stripe \u2014 alt h\u00e5ndteres i kundeportalen p\u00e5 billing.nxm.nu."}}, {"@type": "Question", "name": "Er det binding?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. Du betaler m\u00e5ned for m\u00e5ned og kan avslutte n\u00e5r som helst."}}, {"@type": "Question", "name": "Hvor kj\u00f8rer agentene?", "acceptedAnswer": {"@type": "Answer", "text": "P\u00e5 v\u00e5r Docker Swarm-klynge hos Hetzner (Tyskland), bak Cloudflare og Traefik. Lav latens fra hele Nord-Europa."}}, {"@type": "Question", "name": "Hvor isolert er min agent?", "acceptedAnswer": {"@type": "Answer", "text": "Hver agent kj\u00f8rer i egen container med alle capabilities droppet (cap_drop ALL), pids-grense og eget kryptert overlay-nettverk. Agenter kan ikke n\u00e5 hverandre \u2014 kun Traefik (ingress) og du kan n\u00e5 din."}}, {"@type": "Question", "name": "Hvordan betales modellbruk?", "acceptedAnswer": {"@type": "Answer", "text": "Alle planer inkluderer kreditsaldo. Top-ups er faste, forh\u00e5ndsdefinerte bel\u00f8p. Agenten din kj\u00f8rer med en dedikert management-n\u00f8kkel med makstak \u2014 aldri hovedn\u00f8kkelen."}}, {"@type": "Question", "name": "Hva skjer hvis jeg ikke fornyer?", "acceptedAnswer": {"@type": "Answer", "text": "Du f\u00e5r varsler f\u00f8r forfall. Uteblir betalingen, suspenderes agenten etter en kort grace-periode \u2014 den slettes ikke med en gang. Etter suspensjon flyttes dataene dine til kald-lager, der de bevares i minst 3 m\u00e5neder offline med mindre du ber oss om \u00e5 slette dem. Tidligere kunder kan reaktivere agenten sin. Ta kontakt for \u00e5 redde eller gjenopprette filene dine."}}, {"@type": "Question", "name": "Hva f\u00e5r jeg med Professional?", "acceptedAnswer": {"@type": "Answer", "text": "Professional er v\u00e5r administrerte plan for bedrifter, team og profesjonelle brukere. Du f\u00e5r samme ressurser som Large \u2014 men med h\u00f8yere prioritet p\u00e5 ressurser, slik at agenten din beholder sin del selv n\u00e5r en node er travel. Du kan bruke ditt eget domene i stedet for brukernavn.nxm.nu, og for maksimal sikkerhet kan vi begrense tilgangen slik at agenten kun n\u00e5s via ditt eget private virtuelle nettverk \u2014 ingenting eksponeres offentlig i det hele tatt. Du f\u00e5r ogs\u00e5 tettere og mer personlig support. Trenger du mer, setter vi opp en dedikert server kun for deg \u2014 enkelt-tenant, med plass til flere agenter slik at kollegaer, ansatte eller familie ogs\u00e5 kan ha hver sin agent. Oppsett gj\u00f8res innen 24-48 timer. Professional koster fra $70/mnd (opp mot rundt $300/mnd avhengig av behov) med $20 engangs oppsettsgebyr; dedikert server har $50 engangs gebyr i tillegg til server- og domenekostnader. Ta kontakt via @NexumBjorn for et tilbud."}}]}, {"@type": "Product", "name": "Hosted Agent Zero instance", "description": "Hostede Agent Zero-agenter i isolerte Docker Swarm-milj\u00f8er. Automatisk provisjonering, per-agent nettisolasjon, betaling med Vipps, Klarna eller kort.", "brand": {"@type": "Brand", "name": "Nexum Hosting"}, "offers": [{"@type": "Offer", "name": "Small plan", "price": "15", "priceCurrency": "USD", "description": "1.6 CPU max, 3200 MB RAM, 10 USD included agent credit", "url": "https://nexumhosting.net/#pricing"}, {"@type": "Offer", "name": "Medium plan", "price": "20", "priceCurrency": "USD", "description": "2 CPU max, 3500 MB RAM, 20 USD included agent credit", "url": "https://nexumhosting.net/#pricing"}, {"@type": "Offer", "name": "Large plan", "price": "30", "priceCurrency": "USD", "description": "2.5 CPU max, 4500 MB RAM, 30 USD included agent credit", "url": "https://nexumhosting.net/#pricing"}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Hopp til innhold</a>
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="brand" href="/nb/" aria-label="Nexum Hosting">NEXUM <span>HOSTING</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Hovedmeny">
+      <ul class="navlinks" id="navlinks">
+        <li><a href="/nb/#features">Funksjoner</a></li>
+        <li><a href="/nb/#pricing">Priser</a></li>
+        <li><a href="/nb/#how">Slik fungerer det</a></li>
+        <li><a href="/nb/#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="lang-toggle" href="/" lang="en" hreflang="en" rel="alternate">English</a>
+      <button class="theme-toggle" type="button" aria-label="Bytt mellom lys og mørk modus" title="Bytt mellom lys og mørk modus"><span class="sun" aria-hidden="true">☀</span><span class="moon" aria-hidden="true">☾</span></button>
+      <a class="btn ghost sm" href="https://billing.nxm.nu/login" rel="noopener">Kundeportal</a>
+      <a class="btn primary sm" href="https://billing.nxm.nu" rel="noopener">Kom i gang</a>
+    </div>
+  </div>
+  <p class="draft-strip" role="note">30 % EARLY BIRD-pris for de første 1 000 kundene — sikre deg prisene før mva. kommer til.</p>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Nexum Hosting &middot; Agent Zero &middot; *.nxm.nu</p>
+    <h1>Din egen Agent Zero. Hostet, isolert, klar på minutter.</h1>
+    <p class="hero-sub">Nexum kjører Agent Zero-instanser i Docker Swarm med per-agent nettverksisolasjon, krypterte overlay-nett og HTTPS på brukernavn.nxm.nu — provisionert automatisk etter verifisert betaling.</p>
+    <div class="cta-row">
+      <a class="btn primary lg" href="#pricing">Velg plan</a>
+      <a class="btn ghost lg" href="#how">Slik fungerer det</a>
+    </div>
+    <ul class="badges" role="list">
+      <li>Automatisk provisjonering</li>
+      <li>Per-agent isolasjon</li>
+      <li>Vipps, Klarna &amp; kort</li>
+      <li>Norsk operatør</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <h2>Hva du får</h2>
+    <p class="section-sub">Én plan dekker alt. Ingen skjulte gebyrer.</p>
+    <div class="card-grid">
+      <article class="card glass clip"><h3>Dedikert Agent Zero-instans</h3><p>Din egen container i Swarm: faste maks-grenser for CPU, RAM og prosesser — ikke delt nabo-støy.</p></article>
+      <article class="card glass clip"><h3>Egen adresse på nxm.nu</h3><p>Traefik ruter brukernavn.nxm.nu til agenten din via Cloudflare-tunnelen. HTTPS-håndtering skjer automatisk.</p></article>
+      <article class="card glass clip"><h3>Nettverksisolasjon</h3><p>Hver agent får eget kryptert overlay-nettverk. Agenter når ikke hverandre — bare ingressen og deg.</p></article>
+      <article class="card glass clip"><h3>Agent-kreditt inkludert</h3><p>Alle planer inkluderer kreditsaldo til modellbruk fra første dag. Top-ups kun med forhåndsdefinerte beløp.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="pricing">
+  <div class="wrap">
+    <h2>Velg din plan</h2>
+    <p class="section-sub">Faste priser. Måned for måned. Avslutt når du vil.</p>
+    <div class="plan-grid">
+      <article class="card plan clip">
+        <h3>Small</h3>
+        <p class="price"><span class="amount">$15</span><span class="per">/mnd</span></p>
+        <dl class="spec">
+          <div><dt>CPU (maks)</dt><dd>1.6</dd></div>
+          <div><dt>RAM (maks)</dt><dd>3200 MB</dd></div>
+          <div><dt>Prosessgrense</dt><dd>360</dd></div>
+          <div><dt>Inkludert kreditt</dt><dd>$10</dd></div>
+          <div><dt>Drift</dt><dd>Alltid på</dd></div>
+        </dl>
+        <a class="btn ghost block" href="https://billing.nxm.nu" rel="noopener">Velg Small</a>
+      </article>
+      <article class="card plan clip popular">
+<p class="plan-badge">Mest populær</p>        <h3>Medium</h3>
+        <p class="price"><span class="amount">$20</span><span class="per">/mnd</span></p>
+        <dl class="spec">
+          <div><dt>CPU (maks)</dt><dd>2</dd></div>
+          <div><dt>RAM (maks)</dt><dd>3500 MB</dd></div>
+          <div><dt>Prosessgrense</dt><dd>480</dd></div>
+          <div><dt>Inkludert kreditt</dt><dd>$20</dd></div>
+          <div><dt>Drift</dt><dd>Alltid på</dd></div>
+        </dl>
+        <a class="btn primary block" href="https://billing.nxm.nu" rel="noopener">Velg Medium</a>
+      </article>
+      <article class="card plan clip">
+        <h3>Large</h3>
+        <p class="price"><span class="amount">$30</span><span class="per">/mnd</span></p>
+        <dl class="spec">
+          <div><dt>CPU (maks)</dt><dd>2.5</dd></div>
+          <div><dt>RAM (maks)</dt><dd>4500 MB</dd></div>
+          <div><dt>Prosessgrense</dt><dd>600</dd></div>
+          <div><dt>Inkludert kreditt</dt><dd>$30</dd></div>
+          <div><dt>Drift</dt><dd>Alltid på</dd></div>
+        </dl>
+        <a class="btn ghost block" href="https://billing.nxm.nu" rel="noopener">Velg Large</a>
+      </article>
+      <article class="card plan clip">
+        <p class="plan-badge">Administrert tjeneste</p>
+        <h3>Professional</h3>
+        <p class="price"><span class="amount">fra $70</span><span class="per">/mnd</span></p>
+        <dl class="spec">
+          <div><dt>Ressurser</dt><dd>Samme som Large + prioritet</dd></div>
+          <div><dt>Domene</dt><dd>Eget domene</dd></div>
+          <div><dt>Tilgang</dt><dd>Privat nettverk (valgfritt)</dd></div>
+          <div><dt>Oppsett</dt><dd>24-48 t · $20 gebyr</dd></div>
+        </dl>
+        <p class="muted small">Fullt administrert. $70-$300/mnd avhengig av behov. Valgfri dedikert server for team og familie — $50 engangs oppsett + kostnader.</p>
+        <a class="btn ghost block" href="https://t.me/NexumBjorn" rel="noopener">Be om Professional</a>
+      </article>
+    </div>
+    <p class="muted small center">Priser i USD, hentet rett fra plan-katalogen — samme tall som provisjoneringen validerer mot.</p>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <h2>Slik fungerer det</h2>
+    <p class="section-sub">Fire steg. Null manuelt oppsett.</p>
+    <ol class="steps">
+      <li class="card glass clip"><span class="step-n">1</span><h3>Velg plan og betal</h3><p>Vipps, Klarna eller kort via Stripe i kundeportalen på billing.nxm.nu. Ingen binding.</p></li>
+      <li class="card glass clip"><span class="step-n">2</span><h3>Betaling verifiseres</h3><p>Systemet re-verifiserer fakturaen server-side før noe opprettes. Fail-closed: ingen betaling, ingen agent.</p></li>
+      <li class="card glass clip"><span class="step-n">3</span><h3>Agenten provisioneres</h3><p>Instansen startes i Swarm med eget nett, ressursgarantier og subdomene — fullt automatisert.</p></li>
+      <li class="card glass clip"><span class="step-n">4</span><h3>Logg inn og kjør</h3><p>Du får innloggingsdetaljer. Agenten står på brukernavn.nxm.nu. Start, stopp og forny fra portalen.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="wrap narrow">
+    <h2></h2>
+    <p class="section-sub"></p>
+    <div class="faq">
+      <details class="clip">
+        <summary>Hvor raskt er agenten min klar?</summary>
+        <p>Etter bekreftet betaling starter provisjoneringen automatisk. Betalingen re-verifiseres server-side, agenten opprettes i Swarm, og innloggingsdetaljer leveres — normalt på 2-3 minutter, helt automatisk.</p>
+      </details>
+      <details class="clip">
+        <summary>Kan jeg oppgradere eller nedgradere senere?</summary>
+        <p>Ja. Planene er faste tiers (Small, Medium, Large). Bytte gjøres i kundeportalen; ressursgrensene gjelder ved neste omstart av instansen din.</p>
+      </details>
+      <details class="clip">
+        <summary>Hvilke betalingsmetoder støttes?</summary>
+        <p>Vipps, Klarna, bankkort og PayPal via Stripe — alt håndteres i kundeportalen på billing.nxm.nu.</p>
+      </details>
+      <details class="clip">
+        <summary>Er det binding?</summary>
+        <p>Nei. Du betaler måned for måned og kan avslutte når som helst.</p>
+      </details>
+      <details class="clip">
+        <summary>Hvor kjører agentene?</summary>
+        <p>På vår Docker Swarm-klynge hos Hetzner (Tyskland), bak Cloudflare og Traefik. Lav latens fra hele Nord-Europa.</p>
+      </details>
+      <details class="clip">
+        <summary>Hvor isolert er min agent?</summary>
+        <p>Hver agent kjører i egen container med alle capabilities droppet (cap_drop ALL), pids-grense og eget kryptert overlay-nettverk. Agenter kan ikke nå hverandre — kun Traefik (ingress) og du kan nå din.</p>
+      </details>
+      <details class="clip">
+        <summary>Hvordan betales modellbruk?</summary>
+        <p>Alle planer inkluderer kreditsaldo. Top-ups er faste, forhåndsdefinerte beløp. Agenten din kjører med en dedikert management-nøkkel med makstak — aldri hovednøkkelen.</p>
+      </details>
+      <details class="clip">
+        <summary>Hva skjer hvis jeg ikke fornyer?</summary>
+        <p>Du får varsler før forfall. Uteblir betalingen, suspenderes agenten etter en kort grace-periode — den slettes ikke med en gang. Etter suspensjon flyttes dataene dine til kald-lager, der de bevares i minst 3 måneder offline med mindre du ber oss om å slette dem. Tidligere kunder kan reaktivere agenten sin. Ta kontakt for å redde eller gjenopprette filene dine.</p>
+      </details>
+      <details class="clip">
+        <summary>Hva får jeg med Professional?</summary>
+        <p>Professional er vår administrerte plan for bedrifter, team og profesjonelle brukere. Du får samme ressurser som Large — men med høyere prioritet på ressurser, slik at agenten din beholder sin del selv når en node er travel. Du kan bruke ditt eget domene i stedet for brukernavn.nxm.nu, og for maksimal sikkerhet kan vi begrense tilgangen slik at agenten kun nås via ditt eget private virtuelle nettverk — ingenting eksponeres offentlig i det hele tatt. Du får også tettere og mer personlig support. Trenger du mer, setter vi opp en dedikert server kun for deg — enkelt-tenant, med plass til flere agenter slik at kollegaer, ansatte eller familie også kan ha hver sin agent. Oppsett gjøres innen 24-48 timer. Professional koster fra $70/mnd (opp mot rundt $300/mnd avhengig av behov) med $20 engangs oppsettsgebyr; dedikert server har $50 engangs gebyr i tillegg til server- og domenekostnader. Ta kontakt via @NexumBjorn for et tilbud.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-final">
+  <div class="wrap center">
+    <h2>Velg plan</h2>
+    <a class="btn primary lg" href="https://billing.nxm.nu" rel="noopener">Kom i gang</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="brand footer-brand">NEXUM <span>HOSTING</span></p>
+      <p class="muted">Hostede Agent Zero-instanser for tekniske brukere.</p>
+      <p class="muted small">Norsk virksomhet — org.nr under registrering</p>
+    </div>
+    <div>
+      <h2 class="footer-h">Produkt</h2>
+      <ul class="footer-links">
+        <li><a href="/nb/#features">Funksjoner</a></li>
+        <li><a href="/nb/#pricing">Priser</a></li>
+        <li><a href="/nb/#how">Slik fungerer det</a></li>
+        <li><a href="/nb/#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-h">Juridisk</h2>
+      <ul class="footer-links">
+        <li><a href="/nb/terms.html">Bruksvilkår</a></li>
+        <li><a href="/nb/privacy.html">Personvern</a></li>
+        <li><a href="https://billing.nxm.nu/login" rel="noopener">Kundeportal</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-h">Fellesskap</h2>
+      <ul class="footer-links">
+        <li><a href="https://t.me/+dyneo8fNnBFiNGM8" rel="noopener">Telegram-gruppe</a></li>
+        <li><a href="https://t.me/NexumBjorn" rel="noopener">@NexumBjorn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p class="muted small">&copy; 2026 Nexum Hosting. Alle rettigheter forbeholdt.</p>
+  </div>
+</footer>
+<script src="/js/main.js" defer></script>
+</body>
+</html>

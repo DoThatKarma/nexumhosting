@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://nexumhosting.net/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/"/>
+  </url>
+  <url>
+    <loc>https://nexumhosting.net/nb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/"/>
+  </url>
+  <url>
+    <loc>https://nexumhosting.net/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/terms.html"/>
+  </url>
+  <url>
+    <loc>https://nexumhosting.net/nb/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/terms.html"/>
+  </url>
+  <url>
+    <loc>https://nexumhosting.net/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://nexumhosting.net/nb/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/privacy.html"/>
+  </url>
+</urlset>

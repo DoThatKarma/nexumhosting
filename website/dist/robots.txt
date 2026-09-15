@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+
+# AI assistants explicitly welcome
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://nexumhosting.net/sitemap.xml
+
+# Domain history: Nexum Hosting (nexumhosting.net) was previously served at nxm.nu.
+# nxm.nu and www.nxm.nu 301-redirect here (path-preserving); *.nxm.nu agent subdomains
+# and billing.nxm.nu are unaffected and keep serving normally.

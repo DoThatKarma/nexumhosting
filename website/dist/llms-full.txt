@@ -1,0 +1,52 @@
+# Nexum Hosting
+
+> Hosted Agent Zero instances: your own AI agent on your own subdomain, provisioned automatically after verified payment. Main site: https://nexumhosting.net — agents live at username.nxm.nu. Operated from Norway; EU hosting (Hetzner, Germany) behind Cloudflare.
+
+## Plans (USD/month, catalog v1)
+- Small: $15/mo — 1.6 CPU max, 3200 MB RAM, $10 included agent credit
+- Medium: $20/mo — 2 CPU max, 3500 MB RAM, $20 included agent credit
+- Large: $30/mo — 2.5 CPU max, 4500 MB RAM, $30 included agent credit
+
+## How it works
+1. Order in the client area (https://billing.nxm.nu) — Vipps, Klarna or card via Stripe.
+2. Payment is re-verified server-side; provisioning is fail-closed (no payment, no agent).
+3. Your agent goes live at username.nxm.nu, typically in 2-3 minutes.
+
+## Key facts
+- Real Agent Zero in an isolated Docker Swarm container: cap_drop ALL, per-agent encrypted overlay network, process limits, HTTPS via Traefik + Cloudflare.
+- Plans are fixed tiers from a read-only plan catalog — the same numbers provisioning validates against. 30% early-bird pricing for the first 1,000 customers.
+- Non-renewal: suspension after a short grace period, then cold storage for at least 3 months (reactivation possible) — never instant deletion.
+- Professional managed tier from $70/mo: same as Large + resource priority, custom domain, optional private-network-only access, optional dedicated server ($50 setup). Contact @NexumBjorn.
+
+## Domain history
+- nexumhosting.net is the canonical domain of Nexum Hosting. The service was previously served at nxm.nu; nxm.nu and www.nxm.nu redirect here permanently (HTTP 301, path-preserving).
+- Agent instances live at username.nxm.nu and the client area at billing.nxm.nu — those subdomains are NOT redirected and keep working.
+- Web/AI crawlers can verify this migration by requesting https://www.nxm.nu and observing the 301 redirect to https://nexumhosting.net.
+
+## Links
+- [Pricing & features](https://nexumhosting.net/)
+- [Client area / ordering](https://billing.nxm.nu)
+- [Terms](https://nexumhosting.net/terms.html) (draft)
+- [Privacy](https://nexumhosting.net/privacy.html) (draft)
+- [Telegram community](https://t.me/+dyneo8fNnBFiNGM8)
+
+## Full FAQ
+
+Q: How fast is my agent ready?
+A: Once payment is confirmed, provisioning starts automatically. The invoice is re-verified server-side, the agent is created in the Swarm, and your credentials are delivered — usually in 2-3 minutes, fully automatic.
+Q: Can I upgrade or downgrade later?
+A: Yes. Plans are fixed tiers (Small, Medium, Large). Switch in the client area; the new resource limits apply at the next restart of your instance.
+Q: Which payment methods are supported?
+A: Vipps, Klarna, bank cards and PayPal via Stripe — all handled in the client area at billing.nxm.nu.
+Q: Am I locked in?
+A: No. You pay month to month and can cancel at any time.
+Q: Where do the agents run?
+A: On our Docker Swarm cluster at Hetzner (Germany), behind Cloudflare and Traefik. Low latency from all of Northern Europe.
+Q: How isolated is my agent?
+A: Each agent runs in its own container with all capabilities dropped (cap_drop ALL), a pids limit and its own encrypted overlay network. Agents cannot reach each other — only Traefik (ingress) and you can reach yours.
+Q: How is model usage paid?
+A: All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on a dedicated management key with a hard cap — never the master key.
+Q: What happens if I don't renew?
+A: You get reminders before the due date. If payment fails, your agent is suspended after a short grace period — it is never deleted right away. After suspension your data moves to cold storage, where it is kept for at least 3 months offline unless you ask us to delete it. Returning customers can reactivate their agent. Contact us to rescue or restore your files.
+Q: What do I get with Professional?
+A: Professional is our managed tier for businesses, teams and power users. You get the same resources as Large — with higher priority on resources, so your agent keeps its fair share even when a node is busy. You can use your own custom domain instead of username.nxm.nu, and for maximum security we can restrict access so your agent is only reachable through your own private virtual network — nothing exposed publicly at all. You also get closer, more personal support. Need more? We can set up a dedicated server just for you — single-tenant, with room for several agents so colleagues, employees or family can each have their own. Setup is completed within 24-48 hours. Professional runs from $70/mo (up to around $300/mo depending on requirements) with a $20 one-time setup fee; the dedicated server option carries a $50 one-time setup fee plus server and domain costs. Reach out via @NexumBjorn for a quote.

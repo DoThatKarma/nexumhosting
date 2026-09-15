@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- NEXUM HOSTING WEBSITE BUILD — content 2026-09-15 CEO-approved. Canonical: https://nexumhosting.net (nxm.nu = agent namespace). Built 2026-09-15 13:47 UTC. -->
+<meta name="robots" content="noindex"><title>Nexum Hosting — Dedicated Agent Zero instances on *.nxm.nu</title>
+<meta name="description" content="Hosted Agent Zero agents in isolated Docker Swarm environments. Automated provisioning, per-agent network isolation, pay with Vipps, Klarna or card.">
+<link rel="canonical" href="https://nexumhosting.net/">
+<meta property="og:site_name" content="Nexum Hosting">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nexum Hosting — Dedicated Agent Zero instances on *.nxm.nu">
+<meta property="og:description" content="Hosted Agent Zero agents in isolated Docker Swarm environments. Automated provisioning, per-agent network isolation, pay with Vipps, Klarna or card.">
+<meta property="og:url" content="https://nexumhosting.net/">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="nb" href="/nb/">
+<link rel="alternate" hreflang="x-default" href="/">
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');
+try{var s=localStorage.getItem('nxm-theme');
+var dark=s?(s==='dark'):window.matchMedia('(prefers-color-scheme: dark)').matches;
+if(dark)d.classList.add('dark');}catch(e){}})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Nexum Hosting", "url": "https://nexumhosting.net/", "sameAs": ["https://t.me/+dyneo8fNnBFiNGM8", "https://t.me/NexumBjorn"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How fast is my agent ready?", "acceptedAnswer": {"@type": "Answer", "text": "Once payment is confirmed, provisioning starts automatically. The invoice is re-verified server-side, the agent is created in the Swarm, and your credentials are delivered \u2014 usually in 2-3 minutes, fully automatic."}}, {"@type": "Question", "name": "Can I upgrade or downgrade later?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Plans are fixed tiers (Small, Medium, Large). Switch in the client area; the new resource limits apply at the next restart of your instance."}}, {"@type": "Question", "name": "Which payment methods are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Vipps, Klarna, bank cards and PayPal via Stripe \u2014 all handled in the client area at billing.nxm.nu."}}, {"@type": "Question", "name": "Am I locked in?", "acceptedAnswer": {"@type": "Answer", "text": "No. You pay month to month and can cancel at any time."}}, {"@type": "Question", "name": "Where do the agents run?", "acceptedAnswer": {"@type": "Answer", "text": "On our Docker Swarm cluster at Hetzner (Germany), behind Cloudflare and Traefik. Low latency from all of Northern Europe."}}, {"@type": "Question", "name": "How isolated is my agent?", "acceptedAnswer": {"@type": "Answer", "text": "Each agent runs in its own container with all capabilities dropped (cap_drop ALL), a pids limit and its own encrypted overlay network. Agents cannot reach each other \u2014 only Traefik (ingress) and you can reach yours."}}, {"@type": "Question", "name": "How is model usage paid?", "acceptedAnswer": {"@type": "Answer", "text": "All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on a dedicated management key with a hard cap \u2014 never the master key."}}, {"@type": "Question", "name": "What happens if I don't renew?", "acceptedAnswer": {"@type": "Answer", "text": "You get reminders before the due date. If payment fails, your agent is suspended after a short grace period \u2014 it is never deleted right away. After suspension your data moves to cold storage, where it is kept for at least 3 months offline unless you ask us to delete it. Returning customers can reactivate their agent. Contact us to rescue or restore your files."}}, {"@type": "Question", "name": "What do I get with Professional?", "acceptedAnswer": {"@type": "Answer", "text": "Professional is our managed tier for businesses, teams and power users. You get the same resources as Large \u2014 with higher priority on resources, so your agent keeps its fair share even when a node is busy. You can use your own custom domain instead of username.nxm.nu, and for maximum security we can restrict access so your agent is only reachable through your own private virtual network \u2014 nothing exposed publicly at all. You also get closer, more personal support. Need more? We can set up a dedicated server just for you \u2014 single-tenant, with room for several agents so colleagues, employees or family can each have their own. Setup is completed within 24-48 hours. Professional runs from $70/mo (up to around $300/mo depending on requirements) with a $20 one-time setup fee; the dedicated server option carries a $50 one-time setup fee plus server and domain costs. Reach out via @NexumBjorn for a quote."}}]}, {"@type": "Product", "name": "Hosted Agent Zero instance", "description": "Hosted Agent Zero agents in isolated Docker Swarm environments. Automated provisioning, per-agent network isolation, pay with Vipps, Klarna or card.", "brand": {"@type": "Brand", "name": "Nexum Hosting"}, "offers": [{"@type": "Offer", "name": "Small plan", "price": "15", "priceCurrency": "USD", "description": "1.6 CPU max, 3200 MB RAM, 10 USD included agent credit", "url": "https://nexumhosting.net/#pricing"}, {"@type": "Offer", "name": "Medium plan", "price": "20", "priceCurrency": "USD", "description": "2 CPU max, 3500 MB RAM, 20 USD included agent credit", "url": "https://nexumhosting.net/#pricing"}, {"@type": "Offer", "name": "Large plan", "price": "30", "priceCurrency": "USD", "description": "2.5 CPU max, 4500 MB RAM, 30 USD included agent credit", "url": "https://nexumhosting.net/#pricing"}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="brand" href="/" aria-label="Nexum Hosting">NEXUM <span>HOSTING</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Main menu">
+      <ul class="navlinks" id="navlinks">
+        <li><a href="/#features">Features</a></li>
+        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="lang-toggle" href="/nb/" lang="nb" hreflang="nb" rel="alternate">Norsk</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode"><span class="sun" aria-hidden="true">☀</span><span class="moon" aria-hidden="true">☾</span></button>
+      <a class="btn ghost sm" href="https://billing.nxm.nu/login" rel="noopener">Client area</a>
+      <a class="btn primary sm" href="https://billing.nxm.nu" rel="noopener">Get started</a>
+    </div>
+  </div>
+  <p class="draft-strip" role="note">30% EARLY BIRD price for the first 1,000 customers — lock in these prices before VAT applies.</p>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Nexum Hosting &middot; Agent Zero &middot; *.nxm.nu</p>
+    <h1>Your own Agent Zero. Hosted, isolated, ready in minutes.</h1>
+    <p class="hero-sub">Nexum runs Agent Zero instances on Docker Swarm with per-agent network isolation, encrypted overlay networks and HTTPS on username.nxm.nu — provisioned automatically after verified payment.</p>
+    <div class="cta-row">
+      <a class="btn primary lg" href="#pricing">Choose a plan</a>
+      <a class="btn ghost lg" href="#how">How it works</a>
+    </div>
+    <ul class="badges" role="list">
+      <li>Automated provisioning</li>
+      <li>Per-agent isolation</li>
+      <li>Vipps, Klarna &amp; card</li>
+      <li>Norwegian operator</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <p class="section-sub">One plan covers everything. No hidden fees.</p>
+    <div class="card-grid">
+      <article class="card glass clip"><h3>Dedicated Agent Zero instance</h3><p>Your own container in the Swarm: fixed max limits for CPU, RAM and processes — no noisy neighbours.</p></article>
+      <article class="card glass clip"><h3>Your own nxm.nu address</h3><p>Traefik routes username.nxm.nu to your agent through the Cloudflare tunnel. HTTPS is handled automatically.</p></article>
+      <article class="card glass clip"><h3>Network isolation</h3><p>Every agent gets its own encrypted overlay network. Agents cannot reach each other — only the ingress and you.</p></article>
+      <article class="card glass clip"><h3>Agent credit included</h3><p>All plans include model-usage credit from day one. Top-ups come only in fixed, predefined amounts.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="pricing">
+  <div class="wrap">
+    <h2>Choose your plan</h2>
+    <p class="section-sub">Fixed prices. Month to month. Cancel anytime.</p>
+    <div class="plan-grid">
+      <article class="card plan clip">
+        <h3>Small</h3>
+        <p class="price"><span class="amount">$15</span><span class="per">/mo</span></p>
+        <dl class="spec">
+          <div><dt>CPU (max)</dt><dd>1.6</dd></div>
+          <div><dt>RAM (max)</dt><dd>3200 MB</dd></div>
+          <div><dt>Process limit</dt><dd>360</dd></div>
+          <div><dt>Included credit</dt><dd>$10</dd></div>
+          <div><dt>Mode</dt><dd>Always on</dd></div>
+        </dl>
+        <a class="btn ghost block" href="https://billing.nxm.nu" rel="noopener">Choose Small</a>
+      </article>
+      <article class="card plan clip popular">
+<p class="plan-badge">Most popular</p>        <h3>Medium</h3>
+        <p class="price"><span class="amount">$20</span><span class="per">/mo</span></p>
+        <dl class="spec">
+          <div><dt>CPU (max)</dt><dd>2</dd></div>
+          <div><dt>RAM (max)</dt><dd>3500 MB</dd></div>
+          <div><dt>Process limit</dt><dd>480</dd></div>
+          <div><dt>Included credit</dt><dd>$20</dd></div>
+          <div><dt>Mode</dt><dd>Always on</dd></div>
+        </dl>
+        <a class="btn primary block" href="https://billing.nxm.nu" rel="noopener">Choose Medium</a>
+      </article>
+      <article class="card plan clip">
+        <h3>Large</h3>
+        <p class="price"><span class="amount">$30</span><span class="per">/mo</span></p>
+        <dl class="spec">
+          <div><dt>CPU (max)</dt><dd>2.5</dd></div>
+          <div><dt>RAM (max)</dt><dd>4500 MB</dd></div>
+          <div><dt>Process limit</dt><dd>600</dd></div>
+          <div><dt>Included credit</dt><dd>$30</dd></div>
+          <div><dt>Mode</dt><dd>Always on</dd></div>
+        </dl>
+        <a class="btn ghost block" href="https://billing.nxm.nu" rel="noopener">Choose Large</a>
+      </article>
+      <article class="card plan clip">
+        <p class="plan-badge">Managed service</p>
+        <h3>Professional</h3>
+        <p class="price"><span class="amount">from $70</span><span class="per">/mo</span></p>
+        <dl class="spec">
+          <div><dt>Resources</dt><dd>Same as Large + priority</dd></div>
+          <div><dt>Domain</dt><dd>Custom domain</dd></div>
+          <div><dt>Access</dt><dd>Private network option</dd></div>
+          <div><dt>Setup</dt><dd>24-48 h · $20 fee</dd></div>
+        </dl>
+        <p class="muted small">Fully managed. $70-$300/mo based on your needs. Optional dedicated server for teams and families — $50 one-time setup + costs.</p>
+        <a class="btn ghost block" href="https://t.me/NexumBjorn" rel="noopener">Request Professional</a>
+      </article>
+    </div>
+    <p class="muted small center">Prices in USD, read straight from the plan catalog — the same numbers provisioning validates against.</p>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="section-sub">Four steps. Zero manual setup.</p>
+    <ol class="steps">
+      <li class="card glass clip"><span class="step-n">1</span><h3>Pick a plan and pay</h3><p>Vipps, Klarna or card via Stripe in the client area at billing.nxm.nu. No lock-in.</p></li>
+      <li class="card glass clip"><span class="step-n">2</span><h3>Payment is verified</h3><p>The invoice is re-verified server-side before anything is created. Fail-closed: no payment, no agent.</p></li>
+      <li class="card glass clip"><span class="step-n">3</span><h3>Your agent is provisioned</h3><p>The instance starts in the Swarm with its own network, resource guarantees and subdomain — fully automated.</p></li>
+      <li class="card glass clip"><span class="step-n">4</span><h3>Log in and run</h3><p>You receive your credentials. Your agent lives at username.nxm.nu. Start, stop and renew from the portal.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="wrap narrow">
+    <h2></h2>
+    <p class="section-sub"></p>
+    <div class="faq">
+      <details class="clip">
+        <summary>How fast is my agent ready?</summary>
+        <p>Once payment is confirmed, provisioning starts automatically. The invoice is re-verified server-side, the agent is created in the Swarm, and your credentials are delivered — usually in 2-3 minutes, fully automatic.</p>
+      </details>
+      <details class="clip">
+        <summary>Can I upgrade or downgrade later?</summary>
+        <p>Yes. Plans are fixed tiers (Small, Medium, Large). Switch in the client area; the new resource limits apply at the next restart of your instance.</p>
+      </details>
+      <details class="clip">
+        <summary>Which payment methods are supported?</summary>
+        <p>Vipps, Klarna, bank cards and PayPal via Stripe — all handled in the client area at billing.nxm.nu.</p>
+      </details>
+      <details class="clip">
+        <summary>Am I locked in?</summary>
+        <p>No. You pay month to month and can cancel at any time.</p>
+      </details>
+      <details class="clip">
+        <summary>Where do the agents run?</summary>
+        <p>On our Docker Swarm cluster at Hetzner (Germany), behind Cloudflare and Traefik. Low latency from all of Northern Europe.</p>
+      </details>
+      <details class="clip">
+        <summary>How isolated is my agent?</summary>
+        <p>Each agent runs in its own container with all capabilities dropped (cap_drop ALL), a pids limit and its own encrypted overlay network. Agents cannot reach each other — only Traefik (ingress) and you can reach yours.</p>
+      </details>
+      <details class="clip">
+        <summary>How is model usage paid?</summary>
+        <p>All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on a dedicated management key with a hard cap — never the master key.</p>
+      </details>
+      <details class="clip">
+        <summary>What happens if I don&#39;t renew?</summary>
+        <p>You get reminders before the due date. If payment fails, your agent is suspended after a short grace period — it is never deleted right away. After suspension your data moves to cold storage, where it is kept for at least 3 months offline unless you ask us to delete it. Returning customers can reactivate their agent. Contact us to rescue or restore your files.</p>
+      </details>
+      <details class="clip">
+        <summary>What do I get with Professional?</summary>
+        <p>Professional is our managed tier for businesses, teams and power users. You get the same resources as Large — with higher priority on resources, so your agent keeps its fair share even when a node is busy. You can use your own custom domain instead of username.nxm.nu, and for maximum security we can restrict access so your agent is only reachable through your own private virtual network — nothing exposed publicly at all. You also get closer, more personal support. Need more? We can set up a dedicated server just for you — single-tenant, with room for several agents so colleagues, employees or family can each have their own. Setup is completed within 24-48 hours. Professional runs from $70/mo (up to around $300/mo depending on requirements) with a $20 one-time setup fee; the dedicated server option carries a $50 one-time setup fee plus server and domain costs. Reach out via @NexumBjorn for a quote.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-final">
+  <div class="wrap center">
+    <h2>Choose a plan</h2>
+    <a class="btn primary lg" href="https://billing.nxm.nu" rel="noopener">Get started</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="brand footer-brand">NEXUM <span>HOSTING</span></p>
+      <p class="muted">Hosted Agent Zero instances for technical users.</p>
+      <p class="muted small">Norwegian business — org. number pending</p>
+    </div>
+    <div>
+      <h2 class="footer-h">Product</h2>
+      <ul class="footer-links">
+        <li><a href="/#features">Features</a></li>
+        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-h">Legal</h2>
+      <ul class="footer-links">
+        <li><a href="/terms.html">Terms</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="https://billing.nxm.nu/login" rel="noopener">Client area</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-h">Community</h2>
+      <ul class="footer-links">
+        <li><a href="https://t.me/+dyneo8fNnBFiNGM8" rel="noopener">Telegram group</a></li>
+        <li><a href="https://t.me/NexumBjorn" rel="noopener">@NexumBjorn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p class="muted small">&copy; 2026 Nexum Hosting. All rights reserved.</p>
+  </div>
+</footer>
+<script src="/js/main.js" defer></script>
+</body>
+</html>
