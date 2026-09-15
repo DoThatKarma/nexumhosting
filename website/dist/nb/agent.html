@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- NEXUM HOSTING WEBSITE BUILD — content 2026-09-15 CEO-approved. Canonical: https://nexumhosting.net (nxm.nu = agent namespace). Built 2026-09-15 17:04 UTC. -->
+<!-- NEXUM HOSTING WEBSITE BUILD — content 2026-09-15 CEO-approved. Canonical: https://nexumhosting.net (nxm.nu = agent namespace). Built 2026-09-15 17:21 UTC. -->
 <meta name="robots" content="index, follow"><title>Agenten — se hva den kan | Nexum Hosting</title>
 <meta name="description" content="Møt Nexum-agenten din: en personlig AI-arbeider med ekte Linux-arbeidsflate, tilgjengelig fra nettleseren. Skjermbilder og demoklipp inne.">
 <link rel="canonical" href="https://nexumhosting.net/nb/agent.html">
@@ -32,7 +32,7 @@ if(dark)d.classList.add('dark');}catch(e){}})();
     <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Menu"><span></span><span></span><span></span></button>
     <nav aria-label="Hovedmeny">
       <ul class="navlinks" id="navlinks">
-        <li><a href="/nb/agent.html#features">Funksjoner</a></li>
+        <li><a href="/nb/agent.html#underthehood">Funksjoner</a></li>
         <li><a href="/nb/#pricing">Priser</a></li>
         <li><a href="/nb/agent.html#how">Slik fungerer det</a></li>
         <li><a href="/nb/#faq">FAQ</a></li>
@@ -51,38 +51,42 @@ if(dark)d.classList.add('dark');}catch(e){}})();
 <section class="section" id="meet">
   <div class="wrap narrow">
     <h1>Bli kjent med agenten din</h1>
-    <p class="section-sub">De fleste AI-verktøy er et chatvindu: du spør, det svarer, og alt det gjorde er borte når du lukker fanen. En Nexum-agent er noe annet — en vedvarende AI-arbeider med sin egen private datamaskin i skyen, klar når du er.</p>
-    <p>Du gir den en oppgave, og den faktisk jobber med den: den leser, skriver, kjører kommandoer, kontrollerer egne resultater og fortsetter til jobben er gjort. Alt den bygger — filer, kode, notater, prosjekter — blir liggende i arbeidsområdet ditt mellom øktene, så du og agenten tar videre der dere slapp.</p>
-    <p>Og fordi den kan utvide seg selv med nye verktøy (alltid gjennom en sikkerhetssjekk først), vokser den med deg: jo lenger du bruker den, jo mer kan den — uten at du noensinne rører en server.</p>
-    <p class="more-link"><a href="/nb/#pricing">Se planer og priser &rarr;</a></p>
+    <p class="section-sub" style="font-weight:600; font-size:1.12rem">Et chatvindu glemmer. Agenten din husker.</p>
+    <p>De fleste AI-verktøy er et chatvindu: du spør, det svarer, og alt det gjorde er borte når du lukker fanen. En Nexum-agent er noe annet — en vedvarende AI-arbeider med sin egen private datamaskin i skyen, klar når du er.</p>
+    <p>Du gir den en oppgave, og den faktisk jobber med den: den leser, skriver, kjører kommandoer og dobbeltsjekker sitt eget arbeid underveis. Alt den bygger — filer, kode, notater, prosjekter — blir liggende i arbeidsområdet ditt mellom gangene du logger inn, så lenge planen din er aktiv. Så du og agenten tar videre der dere slapp.</p>
+    <p>Og den kan få nye verktøy underveis — hvert nytt verktøy sjekkes før det kan tas i bruk — så den blir dyktigere jo lenger dere jobber sammen, uten at du noensinne rører en server.</p>
+    <p class="more-link"><a href="/nb/#pricing">Se pakker og priser &rarr;</a></p>
   </div>
 </section>
 
 <section class="section alt" id="usecases">
   <div class="wrap">
     <h2>Hva kan du bruke den til?</h2>
-    <p class="section-sub">Noen eksempler på hva agenten din kan ta av deg.</p>
+    <p class="section-sub">Noen eksempler på hva agenten din kan overta for deg.</p>
     <div class="card-grid">
-      <article class="card glass clip"><h3>Research og oppsummeringer</h3><p>Send den ut for å grave i kilder, artikler og dokumenter. Den returnerer strukturerte oppsummeringer, sammenligninger og svar — med lesingen gjort, ikke bare lenker.</p></article>
-      <article class="card glass clip"><h3>Skriving og redigering</h3><p>Utkast, omskrivinger, oversettelser, toneregulering, korrektur. Fra e-poster og blogginnlegg til rapporter — i din stil, på dine språk.</p></article>
-      <article class="card glass clip"><h3>Koding og teknisk hjelp</h3><p>Skrive skript, bygge små verktøy, feilsøke kode, forklare feilmeldinger, sette opp egne prosjekter. Agenten din jobber i et ekte utviklingsmiljø — det er ikke bare snakk.</p></article>
+      <article class="card glass clip"><h3>Skriving og redigering</h3><p>Utkast, omskrivinger, oversettelser, tone og stil, korrektur. Fra e-poster og blogginnlegg til rapporter — i din stil, på dine språk.</p></article>
       <article class="card glass clip"><h3>Fil- og dokumentarbeid</h3><p>Organisere filer, konvertere formater, hente data ut av PDF-er og regneark, lage oversikter. Last opp én gang — la agenten gjøre det kjedelige.</p></article>
-      <article class="card glass clip"><h3>Nettoppgaver og overvåking</h3><p>Slå opp informasjon på tvers av nettet, følge med på utviklingen i temaer du bryr deg om, lage strukturerte oversikter over det den finner.</p></article>
+      <article class="card glass clip"><h3>Research og oppsummeringer</h3><p>Send den ut for å grave i kilder, artikler og dokumenter. Den returnerer strukturerte oppsummeringer, sammenligninger og svar — med lesingen gjort, ikke bare lenker.</p></article>
       <article class="card glass clip"><h3>Personlig automatisering</h3><p>Gjentakende oppgaver, sjekklister, planlegging, idéutvikling. Lær den opp én gang hvordan du vil ha ting gjort — så er det bare å spørre.</p></article>
+      <article class="card glass clip"><h3>Nettoppgaver og bevakning</h3><p>Slå opp informasjon på tvers av nettet, følge med på utviklingen i temaer du bryr deg om, lage strukturerte oversikter over det den finner.</p></article>
+      <article class="card glass clip"><h3>Koding og teknisk hjelp</h3><p>Skrive skript, bygge små verktøy, feilsøke kode, forklare feilmeldinger, sette opp egne prosjekter. Agenten din jobber i et ekte utviklingsmiljø — den snakker ikke bare om det.</p></article>
     </div>
+    <p class="muted" style="margin-top:1.6rem">En Nexum-agent er et kraftig verktøy — og det kommer med regler. Retningslinjene for bruk holder plattformen trygg for alle, og kontoer som misbrukes stenges.</p>
+    <p class="more-link"><a href="/nb/#pricing">Nysgjerrig på hva en pakke inkluderer? &rarr;</a></p>
   </div>
 </section>
 
 <section class="section" id="underthehood">
   <div class="wrap">
     <h2>Bak kulissene — hva agenten din faktisk får</h2>
-    <p class="section-sub">Kortversjonen ligger på hovedsiden. Her er hele bildet, i vanlig språk.</p>
+    <p class="section-sub">Kortversjonen ligger på hovedsiden. Her er hele bildet, på vanlig norsk.</p>
     <div class="card-grid">
-      <article class="card glass clip"><h3>Et ekte arbeidsområde, ikke et chatvindu</h3><p>Agenten din har sitt eget vedvarende Linux-miljø med filsystem, terminal og nettleser-tilgang. Arbeidet står igjen mellom øktene — filer du laster opp, kode den skriver og prosjekter den bygger er der neste gang du logger inn.</p></article>
-      <article class="card glass clip"><h3>Utvider seg selv — trygt</h3><p>Når agenten mangler et verktøy, kan den skrive det selv eller hente det fra offentlige plugin-samlinger — men ingenting kjøres før det har passert den innebygde sikkerhetssjekken. Du får en kapabel assistent uten å åpne døren for fremmede.</p></article>
-      <article class="card glass clip"><h3>Ditt valg av AI-modeller</h3><p>Nexum ruter forespørslene dine til AI-leverandørene som gir best resultat til rettferdige priser — og bruken din forblir privat: leverandørene finner aldri ut hvem du er. Du er aldri låst til én leverandør.</p></article>
-      <article class="card glass clip"><h3>Isolert av design</h3><p>Hver agent lever i sitt eget strengt isolerte miljø med eget privat kryptert nettverk, harde ressursgrenser og minimale systemrettigheter. Agentene kan ikke se eller nå hverandre — bare du kan nå din.</p></article>
+      <article class="card glass clip"><h3>Et ekte arbeidsområde, ikke et chatvindu</h3><p>Agenten din har sitt eget private arbeidsområde i skyen: egne filer, egne verktøy og innebygd tilgang til nettet. Arbeidet står igjen mellom gangene du logger inn — filer du laster opp, kode den skriver og prosjekter den bygger er der neste gang.</p></article>
+      <article class="card glass clip"><h3>Den lærer nye triks — trygt</h3><p>Når agenten mangler et verktøy, kan den bygge det selv — og nye verktøy sjekkes for sikkerhet før de kan tas i bruk. Du får en assistent som kan mye, uten å åpne døren for fremmede.</p></article>
+      <article class="card glass clip"><h3>Ditt valg av AI-modeller</h3><p>Nexum sender oppgavene dine til AI-leverandørene som gir best resultat til rettferdige priser — og personvernet ditt følger med: navnet og kontaktinfoen din holdes utenfor forespørslene. Du er aldri låst til én leverandør.</p></article>
+      <article class="card glass clip"><h3>Isolert av design</h3><p>Hver agent lever i sitt eget avskjermede miljø: sitt eget private krypterte nettverk, og bare ressursene og systemtilgangen den faktisk trenger. Agenter kan ikke se eller nå hverandre — bare du kan nå din.</p></article>
     </div>
+    <p class="more-link"><a href="/nb/#pricing">Lå dette bra så langt? Se pakker og priser &rarr;</a></p>
   </div>
 </section>
 
@@ -99,10 +103,21 @@ if(dark)d.classList.add('dark');}catch(e){}})();
     <h2>Hvert steg, forklart</h2>
     <p class="section-sub">Fire steg. Null manuelt oppsett.</p>
     <div class="card-grid">
-      <article class="card glass clip"><h3><span class="step-n">1</span> Velg plan og betal</h3><p>Velg Small, Medium eller Large i kundeområdet og betal slik du vil. Planen setter agentens ressursbudsjett — du kan oppgradere eller si opp når som helst.</p></article>
-      <article class="card glass clip"><h3><span class="step-n">2</span> Betaling verifiseres</h3><p>Før noe blir opprettet, verifiseres betalingen på nytt serverside, uavhengig av butikksystemet. Denne fail-closed-kontrollen er grunnen til at du aldri betaler for en agent som aldri dukker opp.</p></article>
-      <article class="card glass clip"><h3><span class="step-n">3</span> Agenten provisioneres</h3><p>Agenten din blir opprettet automatisk i sitt eget isolerte miljø med planens ressurser, eget privat nettverk og egen adresse. Ingen supportsak, ingen venting på et menneske.</p></article>
-      <article class="card glass clip"><h3><span class="step-n">4</span> Logg inn og kjør</h3><p>Du mottar innloggingen din og agentens personlige adresse. Åpne den i en hvilken som helst nettleser og kom i gang. Start, stopp og forny alt selv fra portalen — du har alltid kontrollen.</p></article>
+      <article class="card glass clip"><h3><span class="step-n">1</span> Velg plan og betal</h3><p>Velg Small, Medium eller Large i kundeområdet og betal med Vipps, Klarna eller kort. Planen setter agentens ressursbudsjett — du kan oppgradere eller si opp når som helst.</p></article>
+      <article class="card glass clip"><h3><span class="step-n">2</span> Betaling verifiseres</h3><p>Før agenten din opprettes, dobbeltsjekker vårt eget system betalingen automatisk — ikke bare i nettbutikken. Den ekstra kontrollen er grunnen til at du aldri betaler for en agent som aldri dukker opp.</p></article>
+      <article class="card glass clip"><h3><span class="step-n">3</span> Agenten provisioneres</h3><p>Agenten din opprettes automatisk med planens ressurser, sitt eget private nettverk og sin egen adresse. Ingen saker, ingen kø — opprettelsen starter i det øyeblikket betalingen går gjennom.</p></article>
+      <article class="card glass clip"><h3><span class="step-n">4</span> Logg inn og kjør</h3><p>Du får innloggingen din og agentens personlige adresse. Åpne den i hvilken som helst nettleser og kom i gang. Start, stopp og forny alt selv fra portalen.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="start">
+  <div class="wrap" style="text-align:center">
+    <h2>Klar til å bli kjent med agenten din?</h2>
+    <p class="section-sub">Velg Small, Medium eller Large — fra $15/mnd, 30 % early bird for de første 1 000 kundene. Måned for måned, si opp når du vil.</p>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn primary lg" href="https://billing.nxm.nu">Velg plan</a>
+      <a class="btn ghost lg" href="/nb/#pricing">Se pakker og priser</a>
     </div>
     <p class="more-link"><a href="/nb/#faq">Flere spørsmål? Sjekk FAQ-en &rarr;</a></p>
   </div>
@@ -112,12 +127,12 @@ if(dark)d.classList.add('dark');}catch(e){}})();
   <div class="wrap footer-grid">
     <div>
       <p class="brand footer-brand">NEXUM <span>HOSTING</span></p>
-      <p class="muted">Hostede Agent Zero-instanser for tekniske brukere.</p>
+      <p class="muted">Hostede AI-agenter, klare på minutter.</p>
 <p class="muted small">Norsk virksomhet</p>    </div>
     <div>
       <h2 class="footer-h">Produkt</h2>
       <ul class="footer-links">
-        <li><a href="/nb/agent.html#features">Funksjoner</a></li>
+        <li><a href="/nb/agent.html#underthehood">Funksjoner</a></li>
         <li><a href="/nb/#pricing">Priser</a></li>
         <li><a href="/nb/agent.html#how">Slik fungerer det</a></li>
         <li><a href="/nb/#faq">FAQ</a></li>

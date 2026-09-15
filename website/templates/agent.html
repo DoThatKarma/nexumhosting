@@ -3,7 +3,8 @@
 <section class="section" id="meet">
   <div class="wrap narrow">
     <h1>{{ t.agent.hero_title }}</h1>
-    <p class="section-sub">{{ t.agent.hero_lead1 }}</p>
+    <p class="section-sub" style="font-weight:600; font-size:1.12rem">{{ t.agent.hero_tagline }}</p>
+    <p>{{ t.agent.hero_lead1 }}</p>
     <p>{{ t.agent.hero_lead2 }}</p>
     <p>{{ t.agent.hero_lead3 }}</p>
     <p class="more-link"><a href="{{ prefix }}/#pricing">{{ t.agent.see_plans }} &rarr;</a></p>
@@ -19,6 +20,8 @@
       <article class="card glass clip"><h3>{{ u.title }}</h3><p>{{ u.body }}</p></article>
       {% endfor %}
     </div>
+    <p class="muted" style="margin-top:1.6rem">{{ t.agent.fair_use_line }}</p>
+    <p class="more-link"><a href="{{ prefix }}/#pricing">{{ t.agent.mid_cta_1 }} &rarr;</a></p>
   </div>
 </section>
 
@@ -32,6 +35,7 @@
       <article class="card glass clip"><h3>{{ t.agent.d3_title }}</h3><p>{{ t.agent.d3_body }}</p></article>
       <article class="card glass clip"><h3>{{ t.agent.d4_title }}</h3><p>{{ t.agent.d4_body }}</p></article>
     </div>
+    <p class="more-link"><a href="{{ prefix }}/#pricing">{{ t.agent.mid_cta_2 }} &rarr;</a></p>
   </div>
 </section>
 
@@ -74,6 +78,17 @@
       <article class="card glass clip"><h3><span class="step-n">2</span> {{ t.how.s2_title }}</h3><p>{{ t.agent.dh2_body }}</p></article>
       <article class="card glass clip"><h3><span class="step-n">3</span> {{ t.how.s3_title }}</h3><p>{{ t.agent.dh3_body }}</p></article>
       <article class="card glass clip"><h3><span class="step-n">4</span> {{ t.how.s4_title }}</h3><p>{{ t.agent.dh4_body }}</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="start">
+  <div class="wrap" style="text-align:center">
+    <h2>{{ t.agent.cta_title }}</h2>
+    <p class="section-sub">{{ t.agent.cta_body }}</p>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn primary lg" href="{{ t.links.billing }}">{{ t.agent.cta_primary }}</a>
+      <a class="btn ghost lg" href="{{ prefix }}/#pricing">{{ t.agent.see_plans }}</a>
     </div>
     <p class="more-link"><a href="{{ prefix }}/#faq">{{ t.agent.more_questions }} &rarr;</a></p>
   </div>

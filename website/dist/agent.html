@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- NEXUM HOSTING WEBSITE BUILD — content 2026-09-15 CEO-approved. Canonical: https://nexumhosting.net (nxm.nu = agent namespace). Built 2026-09-15 17:04 UTC. -->
+<!-- NEXUM HOSTING WEBSITE BUILD — content 2026-09-15 CEO-approved. Canonical: https://nexumhosting.net (nxm.nu = agent namespace). Built 2026-09-15 17:21 UTC. -->
 <meta name="robots" content="index, follow"><title>The Agent — see what it can do | Nexum Hosting</title>
 <meta name="description" content="Meet your Nexum agent: a personal AI worker with a real Linux workspace, reachable from your browser. Screenshots and demo clips inside.">
 <link rel="canonical" href="https://nexumhosting.net/agent.html">
@@ -32,7 +32,7 @@ if(dark)d.classList.add('dark');}catch(e){}})();
     <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Menu"><span></span><span></span><span></span></button>
     <nav aria-label="Main menu">
       <ul class="navlinks" id="navlinks">
-        <li><a href="/agent.html#features">Features</a></li>
+        <li><a href="/agent.html#underthehood">Features</a></li>
         <li><a href="/#pricing">Pricing</a></li>
         <li><a href="/agent.html#how">How it works</a></li>
         <li><a href="/#faq">FAQ</a></li>
@@ -51,9 +51,10 @@ if(dark)d.classList.add('dark');}catch(e){}})();
 <section class="section" id="meet">
   <div class="wrap narrow">
     <h1>Meet your agent</h1>
-    <p class="section-sub">Most AI tools are a chat window: you ask, it answers, and everything it did is gone when you close the tab. A Nexum agent is something else — a persistent AI worker with its own private computer in the cloud, ready whenever you are.</p>
-    <p>You give it a task and it actually works on it: it reads, writes, runs commands, checks its own results and keeps going until the job is done. Everything it builds — files, code, notes, projects — stays in your workspace between sessions, so you and your agent pick up where you left off.</p>
-    <p>And because it can extend itself with new tools (always through a security scan first), it grows with you: the longer you use it, the more it can do — without you ever touching a server.</p>
+    <p class="section-sub" style="font-weight:600; font-size:1.12rem">A chat window forgets. Your agent remembers.</p>
+    <p>Most AI tools are a chat window: you ask, it answers, and everything it did is gone when you close the tab. A Nexum agent is something else — a persistent AI worker with its own private computer in the cloud, ready whenever you are.</p>
+    <p>You give it a task and it actually works on it: it reads, writes, runs commands and checks its own results along the way. Everything it builds — files, code, notes, projects — stays in your workspace between sessions, for as long as your plan is active. So you and your agent pick up where you left off.</p>
+    <p>And it can pick up new tools along the way — every new tool is screened before it can run — so it gets more capable the longer you work together, without you ever touching a server.</p>
     <p class="more-link"><a href="/#pricing">See plans and prices &rarr;</a></p>
   </div>
 </section>
@@ -63,13 +64,15 @@ if(dark)d.classList.add('dark');}catch(e){}})();
     <h2>What can you use it for?</h2>
     <p class="section-sub">A few examples of what your agent can take off your hands.</p>
     <div class="card-grid">
-      <article class="card glass clip"><h3>Research and summaries</h3><p>Send it digging through sources, articles and documents. It returns structured summaries, comparisons and answers — with the reading done, not just links.</p></article>
       <article class="card glass clip"><h3>Writing and editing</h3><p>Drafts, rewrites, translations, tone adjustments, proofreading. From emails and blog posts to reports — in your style, in your languages.</p></article>
-      <article class="card glass clip"><h3>Coding and tech help</h3><p>Write scripts, build small tools, debug code, explain errors, set up your own projects. Your agent works in a real development environment, not just talks about it.</p></article>
       <article class="card glass clip"><h3>File and document work</h3><p>Organise files, convert formats, extract data from PDFs and spreadsheets, build overviews. Upload once — let the agent handle the busywork.</p></article>
-      <article class="card glass clip"><h3>Web tasks and monitoring</h3><p>Look up information across the web, follow developments on topics you care about, prepare structured overviews of what it finds.</p></article>
+      <article class="card glass clip"><h3>Research and summaries</h3><p>Send it digging through sources, articles and documents. It returns structured summaries, comparisons and answers — with the reading done, not just links.</p></article>
       <article class="card glass clip"><h3>Personal automation</h3><p>Recurring tasks, checklists, planning, idea development. Teach it once how you like things done — then just ask.</p></article>
+      <article class="card glass clip"><h3>Web tasks and monitoring</h3><p>Look up information across the web, follow developments on topics you care about, prepare structured overviews of what it finds.</p></article>
+      <article class="card glass clip"><h3>Coding and tech help</h3><p>Write scripts, build small tools, debug code, explain errors, set up your own projects. Your agent works in a real development environment, not just talks about it.</p></article>
     </div>
+    <p class="muted" style="margin-top:1.6rem">A Nexum agent is a powerful tool — and it comes with rules. Our acceptable-use guidelines keep the platform safe for everyone, and accounts that abuse it are shut down.</p>
+    <p class="more-link"><a href="/#pricing">Curious what a plan includes? &rarr;</a></p>
   </div>
 </section>
 
@@ -78,11 +81,12 @@ if(dark)d.classList.add('dark');}catch(e){}})();
     <h2>Under the hood — what your agent really gets</h2>
     <p class="section-sub">The short version lives on the home page. Here is the full picture, in plain language.</p>
     <div class="card-grid">
-      <article class="card glass clip"><h3>A real workspace, not a chat window</h3><p>Your agent has its own persistent Linux environment with a file system, terminal and browser access. Work continues between sessions — files you upload, code it writes and projects it builds are still there next time you log in.</p></article>
-      <article class="card glass clip"><h3>Self-extending, safely</h3><p>When your agent lacks a tool, it can write one itself or fetch one from public plugin collections — but nothing runs before it has passed the built-in security scan. You get a capable assistant without opening the door to strangers.</p></article>
-      <article class="card glass clip"><h3>Your choice of AI models</h3><p>Nexum routes your requests to the AI providers that give the best results at fair prices — and your usage stays private: providers never learn who you are. You are never locked to a single vendor.</p></article>
-      <article class="card glass clip"><h3>Isolated by design</h3><p>Every agent lives in its own strictly isolated environment with its own private encrypted network, hard resource limits and minimal system privileges. Agents cannot see or reach each other — only you can reach yours.</p></article>
+      <article class="card glass clip"><h3>A real workspace, not a chat window</h3><p>Your agent has its own private workspace in the cloud: its own files, its own tools and built-in web access. Work continues between sessions — files you upload, code it writes and projects it builds are still there next time you log in.</p></article>
+      <article class="card glass clip"><h3>It grows new skills — safely</h3><p>When your agent lacks a tool, it can build one itself — and new tools are screened for safety before they can run. You get a capable assistant without opening the door to strangers.</p></article>
+      <article class="card glass clip"><h3>Your choice of AI models</h3><p>Nexum sends your tasks to the AI providers that give the best results at fair prices — and your privacy travels with you: your name and contact details stay out of the requests. You are never locked to a single vendor.</p></article>
+      <article class="card glass clip"><h3>Isolated by design</h3><p>Every agent lives in its own sealed-off environment: its own private encrypted network, and only the resources and system access it actually needs. Agents cannot see or reach each other — only you can reach yours.</p></article>
     </div>
+    <p class="more-link"><a href="/#pricing">Sounds good so far? See plans and prices &rarr;</a></p>
   </div>
 </section>
 
@@ -99,10 +103,21 @@ if(dark)d.classList.add('dark');}catch(e){}})();
     <h2>Each step, explained</h2>
     <p class="section-sub">Four steps. Zero manual setup.</p>
     <div class="card-grid">
-      <article class="card glass clip"><h3><span class="step-n">1</span> Pick a plan and pay</h3><p>Choose Small, Medium or Large in the client area and pay the way you like. The plan sets your agent&#39;s resource budget — you can upgrade or cancel whenever you want.</p></article>
-      <article class="card glass clip"><h3><span class="step-n">2</span> Payment is verified</h3><p>Before anything is created, the payment is verified again server-side, independent of the shop system. This fail-closed check is why you never pay for an agent that never appears.</p></article>
-      <article class="card glass clip"><h3><span class="step-n">3</span> Your agent is provisioned</h3><p>Your agent is created automatically in its own isolated environment with your plan&#39;s resources, its own private network and its own address. No support ticket, no waiting for a human.</p></article>
-      <article class="card glass clip"><h3><span class="step-n">4</span> Log in and run</h3><p>You receive your login and your agent&#39;s personal address. Open it in any browser and start working. Start, stop and renew everything yourself from the portal — you are always in control.</p></article>
+      <article class="card glass clip"><h3><span class="step-n">1</span> Pick a plan and pay</h3><p>Choose Small, Medium or Large in the client area and pay by Vipps, Klarna or card. The plan sets your agent&#39;s resource budget — you can upgrade or cancel whenever you want.</p></article>
+      <article class="card glass clip"><h3><span class="step-n">2</span> Payment is verified</h3><p>Before your agent is created, our own system double-checks your payment automatically — not just in the shop. That extra check is why you never pay for an agent that never shows up.</p></article>
+      <article class="card glass clip"><h3><span class="step-n">3</span> Your agent is provisioned</h3><p>Your agent is created automatically with your plan&#39;s resources, its own private network and its own address. No tickets, no queues — creation starts the moment your payment clears.</p></article>
+      <article class="card glass clip"><h3><span class="step-n">4</span> Log in and run</h3><p>You receive your login and your agent&#39;s personal address. Open it in any browser and start working. Start, stop and renew everything yourself from the portal.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="start">
+  <div class="wrap" style="text-align:center">
+    <h2>Ready to meet your agent?</h2>
+    <p class="section-sub">Pick Small, Medium or Large — from $15/month, 30% early-bird for the first 1,000 customers. Month to month, cancel anytime.</p>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn primary lg" href="https://billing.nxm.nu">Choose your plan</a>
+      <a class="btn ghost lg" href="/#pricing">See plans and prices</a>
     </div>
     <p class="more-link"><a href="/#faq">More questions? Check the FAQ &rarr;</a></p>
   </div>
@@ -112,12 +127,12 @@ if(dark)d.classList.add('dark');}catch(e){}})();
   <div class="wrap footer-grid">
     <div>
       <p class="brand footer-brand">NEXUM <span>HOSTING</span></p>
-      <p class="muted">Hosted Agent Zero instances for technical users.</p>
+      <p class="muted">Hosted AI agents, ready in minutes.</p>
 <p class="muted small">Norwegian business</p>    </div>
     <div>
       <h2 class="footer-h">Product</h2>
       <ul class="footer-links">
-        <li><a href="/agent.html#features">Features</a></li>
+        <li><a href="/agent.html#underthehood">Features</a></li>
         <li><a href="/#pricing">Pricing</a></li>
         <li><a href="/agent.html#how">How it works</a></li>
         <li><a href="/#faq">FAQ</a></li>

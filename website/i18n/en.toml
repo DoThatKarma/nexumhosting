@@ -22,10 +22,17 @@ telegram_group = "https://t.me/+dyneo8fNnBFiNGM8"
 telegram_dm = "https://t.me/NexumBjorn"
 
 [agent]
+fair_use_line = "A Nexum agent is a powerful tool — and it comes with rules. Our acceptable-use guidelines keep the platform safe for everyone, and accounts that abuse it are shut down."
+mid_cta_1 = "Curious what a plan includes?"
+mid_cta_2 = "Sounds good so far? See plans and prices"
+cta_title = "Ready to meet your agent?"
+cta_body = "Pick Small, Medium or Large — from $15/month, 30% early-bird for the first 1,000 customers. Month to month, cancel anytime."
+cta_primary = "Choose your plan"
 hero_title = "Meet your agent"
 hero_lead1 = "Most AI tools are a chat window: you ask, it answers, and everything it did is gone when you close the tab. A Nexum agent is something else — a persistent AI worker with its own private computer in the cloud, ready whenever you are."
-hero_lead2 = "You give it a task and it actually works on it: it reads, writes, runs commands, checks its own results and keeps going until the job is done. Everything it builds — files, code, notes, projects — stays in your workspace between sessions, so you and your agent pick up where you left off."
-hero_lead3 = "And because it can extend itself with new tools (always through a security scan first), it grows with you: the longer you use it, the more it can do — without you ever touching a server."
+hero_lead2 = "You give it a task and it actually works on it: it reads, writes, runs commands and checks its own results along the way. Everything it builds — files, code, notes, projects — stays in your workspace between sessions, for as long as your plan is active. So you and your agent pick up where you left off."
+hero_lead3 = "And it can pick up new tools along the way — every new tool is screened before it can run — so it gets more capable the longer you work together, without you ever touching a server."
+hero_tagline = "A chat window forgets. Your agent remembers."
 see_plans = "See plans and prices"
 more_questions = "More questions? Check the FAQ"
 more_features = "More about what the agent can do"
@@ -33,54 +40,54 @@ more_how = "A deeper look at how it works"
 detail_title = "Under the hood — what your agent really gets"
 detail_intro = "The short version lives on the home page. Here is the full picture, in plain language."
 d1_title = "A real workspace, not a chat window"
-d1_body = "Your agent has its own persistent Linux environment with a file system, terminal and browser access. Work continues between sessions — files you upload, code it writes and projects it builds are still there next time you log in."
-d2_title = "Self-extending, safely"
-d2_body = "When your agent lacks a tool, it can write one itself or fetch one from public plugin collections — but nothing runs before it has passed the built-in security scan. You get a capable assistant without opening the door to strangers."
+d1_body = "Your agent has its own private workspace in the cloud: its own files, its own tools and built-in web access. Work continues between sessions — files you upload, code it writes and projects it builds are still there next time you log in."
+d2_title = "It grows new skills — safely"
+d2_body = "When your agent lacks a tool, it can build one itself — and new tools are screened for safety before they can run. You get a capable assistant without opening the door to strangers."
 d3_title = "Your choice of AI models"
-d3_body = "Nexum routes your requests to the AI providers that give the best results at fair prices — and your usage stays private: providers never learn who you are. You are never locked to a single vendor."
+d3_body = "Nexum sends your tasks to the AI providers that give the best results at fair prices — and your privacy travels with you: your name and contact details stay out of the requests. You are never locked to a single vendor."
 d4_title = "Isolated by design"
-d4_body = "Every agent lives in its own strictly isolated environment with its own private encrypted network, hard resource limits and minimal system privileges. Agents cannot see or reach each other — only you can reach yours."
+d4_body = "Every agent lives in its own sealed-off environment: its own private encrypted network, and only the resources and system access it actually needs. Agents cannot see or reach each other — only you can reach yours."
 
 dhow_title = "Each step, explained"
-dh1_body = "Choose Small, Medium or Large in the client area and pay the way you like. The plan sets your agent's resource budget — you can upgrade or cancel whenever you want."
-dh2_body = "Before anything is created, the payment is verified again server-side, independent of the shop system. This fail-closed check is why you never pay for an agent that never appears."
-dh3_body = "Your agent is created automatically in its own isolated environment with your plan's resources, its own private network and its own address. No support ticket, no waiting for a human."
-dh4_body = "You receive your login and your agent's personal address. Open it in any browser and start working. Start, stop and renew everything yourself from the portal — you are always in control."
+dh1_body = "Choose Small, Medium or Large in the client area and pay by Vipps, Klarna or card. The plan sets your agent's resource budget — you can upgrade or cancel whenever you want."
+dh2_body = "Before your agent is created, our own system double-checks your payment automatically — not just in the shop. That extra check is why you never pay for an agent that never shows up."
+dh3_body = "Your agent is created automatically with your plan's resources, its own private network and its own address. No tickets, no queues — creation starts the moment your payment clears."
+dh4_body = "You receive your login and your agent's personal address. Open it in any browser and start working. Start, stop and renew everything yourself from the portal."
 
 usecases_title = "What can you use it for?"
 usecases_subtitle = "A few examples of what your agent can take off your hands."
-
-[[agent.usecases]]
-title = "Research and summaries"
-body = "Send it digging through sources, articles and documents. It returns structured summaries, comparisons and answers — with the reading done, not just links."
 
 [[agent.usecases]]
 title = "Writing and editing"
 body = "Drafts, rewrites, translations, tone adjustments, proofreading. From emails and blog posts to reports — in your style, in your languages."
 
 [[agent.usecases]]
-title = "Coding and tech help"
-body = "Write scripts, build small tools, debug code, explain errors, set up your own projects. Your agent works in a real development environment, not just talks about it."
-
-[[agent.usecases]]
 title = "File and document work"
 body = "Organise files, convert formats, extract data from PDFs and spreadsheets, build overviews. Upload once — let the agent handle the busywork."
 
 [[agent.usecases]]
-title = "Web tasks and monitoring"
-body = "Look up information across the web, follow developments on topics you care about, prepare structured overviews of what it finds."
+title = "Research and summaries"
+body = "Send it digging through sources, articles and documents. It returns structured summaries, comparisons and answers — with the reading done, not just links."
 
 [[agent.usecases]]
 title = "Personal automation"
 body = "Recurring tasks, checklists, planning, idea development. Teach it once how you like things done — then just ask."
 
 media_title = "See it in action"
-media_subtitle = "Screenshots and short clips of a real Nexum agent at work."
-media_coming = "Screenshots and demo clips are on their way — check back soon."
+media_subtitle = "A peek at a real Nexum agent at work."
+media_coming = "Real screenshots and demo clips are being prepared right now — check back soon."
 # Screenshots: add one [[agent.screenshots]] block per image (src, alt, caption). Files go in /img/.
 screenshots = []
 # YouTube clips: paste the video ID (the part after watch?v=), one block per clip.
 videos = []
+
+[[agent.usecases]]
+title = "Web tasks and monitoring"
+body = "Look up information across the web, follow developments on topics you care about, prepare structured overviews of what it finds."
+
+[[agent.usecases]]
+title = "Coding and tech help"
+body = "Write scripts, build small tools, debug code, explain errors, set up your own projects. Your agent works in a real development environment, not just talks about it."
 
 [nav]
 features = "Features"
@@ -192,7 +199,7 @@ q = "What do I get with Professional?"
 id = "pro-faq"
 a = "Professional is our custom tier for businesses, teams and power users. You get the same resources as Large — with higher priority on resources, so your agent keeps its fair share even when a node is busy. You can use your own custom domain instead of username.nxm.nu, and for maximum security we can restrict access so your agent is only reachable through your own private virtual network — nothing exposed publicly at all. You also get closer, more personal support. Need more? We can set up a dedicated server just for you — single-tenant, with room for several agents so team members or users with high needs can each have their own. Setup is completed within 24-48 hours. Professional runs from $70/mo (up to around $300/mo depending on requirements) with a $20 setup fee; the dedicated server option carries a $50 setup fee plus server and domain costs. Interested? Email bjorn@nxai.no or message @NexumBjorn on Telegram (t.me/NexumBjorn) for a quote."
 [footer]
-tagline = "Hosted Agent Zero instances for technical users."
+tagline = "Hosted AI agents, ready in minutes."
 product = "Product"
 legal = "Legal"
 terms = "Terms"
