@@ -100,7 +100,7 @@ draft_note = "30 % EARLY BIRD-pris for de første 1 000 kundene — sikre deg pr
 
 [hero]
 title = "Din egen Agent. Hostet, isolert, klar på minutter."
-subtitle = "Tilgjengelig direkte i nettleseren, på ditt eget tilpassede subdomene. Kjører i isolerte containere med krypterte per-agent-nettverk. Bruk den med TLS (HTTPS) på dittomene.nxm.nu — provisionert automatisk etter betaling."
+subtitle = "Tilgjengelig direkte i nettleseren, på ditt eget tilpassede subdomene. Kjører i isolerte containere med krypterte per-agent-nettverk. Bruk den med TLS (HTTPS) på dittdomene.nxm.nu — provisionert automatisk etter betaling."
 cta_secondary = "Slik fungerer det"
 badge_1 = "Automatisk provisjonering"
 badge_2 = "Per-agent isolasjon"
