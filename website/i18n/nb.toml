@@ -77,9 +77,7 @@ pro_r3v = "Privat nettverk (valgfritt)"
 pro_r4 = "Oppsett"
 pro_r4v = "24-48 t · $20 gebyr"
 pro_note = "Tilpasset oppsett. $70-$300/mnd avhengig av behov. Valgfri dedikert server for team eller brukere med høye behov — $50 oppsettgebyr + kostnader."
-pro_cta = "Be om Professional"
-pro_contact = "Be om tilbud via @NexumBjorn"
-pro_section_title = "Professional — for team og brukere med høye behov"
+pro_cta = "Les mer"
 pro_details = "Professional er en tilpasset plan for bedrifter, team og brukere med høye behov. Du får samme ressurser som Large — men med høyere prioritet, slik at agenten din beholder sin del selv når en node er travel. Du kan bruke ditt eget domene i stedet for brukernavn.nxm.nu, og valgfritt begrense tilgangen slik at agenten kun nås via ditt eget private virtuelle nettverk — ingenting eksponeres offentlig. Trenger du mer, setter vi opp en dedikert server kun for deg — enkelt-tenant, med plass til flere agenter slik at teammedlemmer eller brukere med høye behov kan ha hver sin agent. Oppsett gjøres innen 24-48 timer. Fra $70/mnd (opp mot rundt $300/mnd avhengig av behov) med $20 oppsettgebyr; dedikert server har $50 oppsettgebyr i tillegg til server- og domenekostnader. Si fra hva du trenger, så skreddersyr vi det."
 
 [how]
@@ -128,6 +126,7 @@ a = "Du får varsler før forfall. Uteblir betalingen, suspenderes agenten etter
 
 [[faq.qa]]
 q = "Hva får jeg med Professional?"
+id = "pro-faq"
 a = "Professional er vår tilpassede plan for bedrifter, team og profesjonelle brukere. Du får samme ressurser som Large — men med høyere prioritet på ressurser, slik at agenten din beholder sin del selv når en node er travel. Du kan bruke ditt eget domene i stedet for brukernavn.nxm.nu, og for maksimal sikkerhet kan vi begrense tilgangen slik at agenten kun nås via ditt eget private virtuelle nettverk — ingenting eksponeres offentlig i det hele tatt. Du får også tettere og mer personlig support. Trenger du mer, setter vi opp en dedikert server kun for deg — enkelt-tenant, med plass til flere agenter slik at teammedlemmer eller brukere med høye behov også kan ha hver sin agent. Oppsett gjøres innen 24-48 timer. Professional koster fra $70/mnd (opp mot rundt $300/mnd avhengig av behov) med $20 oppsettgebyr; dedikert server har $50 oppsettgebyr i tillegg til server- og domenekostnader. Ta kontakt via @NexumBjorn for et tilbud."
 
 [footer]
