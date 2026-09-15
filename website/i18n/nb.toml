@@ -39,58 +39,73 @@ more_features = "Mer om hva agenten kan"
 more_how = "Se nærmere på hvordan det fungerer"
 detail_title = "Bak kulissene — hva agenten din faktisk får"
 detail_intro = "Kortversjonen ligger på hovedsiden. Her er hele bildet — inkludert det som virkelig skiller en Nexum-agent fra en chatbot."
-group_power_title = "Rå kraft"
-group_growth_title = "Den vokser med deg"
-group_trust_title = "Personvern og trygghet"
-screenshots = [
-  { src = "/img/agent-ui.png", alt = "Skjermbilde av en Nexum-agent i arbeid i sitt webgrensesnitt", caption = "Agenten planlegger, kjører kommandoer og installerer det den trenger — på egen hånd." },
-  { src = "/img/markdown-editor.gif", alt = "Animert klipp: agenten og brukeren skriver i samme markdown-dokument", caption = "Skriv sammen, i sanntid. Be agenten lage et utkast i det åpne dokumentet og se teksten dukke opp, tegn for tegn — mens du selv skriver videre i en annen seksjon. Planer, huskelister og notater blir felles arbeid, ikke noe som forsvinner i chatten." },
-  { src = "/img/plugin-hub-browse.png", alt = "Skjermbilde av plugin-huben med fellesskapsplugins", caption = "Et helt økosystem å vokse med. Utforsk over 100 plugins fra fellesskapet og gi agenten nye evner — fra dokumenthåndtering til integrasjoner — når du trenger dem." },
-  { src = "/img/host-browser.gif", alt = "Animert klipp: agenten bruker verktøy på maskinen til brukeren", caption = "Jobber med din egen maskin også. Når du tillater det, kan agenten nå verktøy der du er — slik at arbeidet ikke må stoppe ved nettleservinduet." },
-  { src = "/img/time-travel.png", alt = "Skjermbilde som viser versjonshistorikk og angring av agentarbeid", caption = "Tidsmaskin for alt den gjør. Se hva som endret seg, sammenlign versjoner, se på et tidligere punkt og rull tilbake når du vil — agentarbeid kan alltid gjenopprettes." }
-]
 resources_note = "Trenger agenten ekstra mye råkraft — for eksempel 3D-arbeid i Blender eller andre tunge kreative prosjekter — er Professional-planen laget nettopp for det."
+dhow_title = "Hvert steg, forklart"
+dh1_body = "Velg Small, Medium eller Large i kundeområdet og betal med Vipps, Klarna eller kort. Planen setter agentens ressursbudsjett — du kan oppgradere eller si opp når som helst."
+dh2_body = "Før agenten din opprettes, dobbeltsjekker vårt eget system betalingen automatisk. Den ekstra kontrollen er grunnen til at du aldri betaler for en agent som aldri dukker opp."
+dh3_body = "Agenten din opprettes automatisk med planens ressurser, sitt eget private nettverk og sin egen adresse. Ingen saker, ingen kø — opprettelsen starter i det øyeblikket betalingen går gjennom."
+dh4_body = "Du får innloggingen din og agentens personlige adresse. Åpne den i hvilken som helst nettleser og kom i gang. Start, stopp og forny alt selv fra portalen."
+usecases_title = "Hva kan du bruke den til?"
+usecases_subtitle = "Noen eksempler på hva agenten din kan overta for deg."
+media_title = "Se den i aksjon"
+media_subtitle = "Demoklipp av en ekte Nexum-agent i arbeid."
+videos = []
 
+# Each theme is one [[agent.details]] block. Optional image keys (img_src, img_alt, img_caption) put a screenshot/gif directly under its theme — add them later to give a theme its image.
 [[agent.details]]
 title = "En ekte Linux-maskin — ikke et chatvindu"
 body = "Agenten din får sitt eget private Linux-miljø i skyen: terminal, filsystem og fullverdig nettleser. Den kan utvikle, teste og kjøre kode og applikasjoner — ikke bare snakke om det. Skriv et skript, kjør det, se resultatet, rett feilen og kjør igjen. Alt arbeidet står igjen mellom øktene dine."
+img_src = "/img/agent-ui.png"
+img_alt = "Skjermbilde av en Nexum-agent i arbeid i sitt webgrensesnitt"
+img_caption = "Agenten planlegger, kjører kommandoer og installerer det den trenger — på egen hånd."
+
+[[agent.details]]
+title = "Jobb i ekte dokumenter — og skriv sammen med den"
+body = "Agenten jobber side om side med deg i ekte dokumenter — tekster, regneark og presentasjoner — i stedet for at arbeidet forsvinner i chatten. Be den lage et utkast i det åpne dokumentet og se teksten dukke opp, tegn for tegn — mens du selv skriver videre i en annen seksjon. Dine redigeringer og agentens er likeverdige operasjoner i samme dokument. Planer, huskelister, møtereferater, overleveringer — alt som fortjener å leve som et dokument, ikke som chathistorikk. Og den bruker nettleseren sin som verktøy: lese sider, fylle ut skjemaer og hente strukturert informasjon ut av nettsider."
+img_src = "/img/markdown-editor.gif"
+img_alt = "Animert klipp: agenten og brukeren skriver i samme markdown-dokument"
+img_caption = "Cowork i dokumenter: agenten skriver i samme dokument som du har åpent — dens endringer og dine er likeverdige."
+
+[[agent.details]]
+title = "Jobber med din egen maskin også"
+body = "Agenten din er ikke låst inne i et nettleservindu. Når du tillater det, kan den nå verktøy på din egen maskin — slik at en oppgave som starter i skyen kan fullføres på datamaskinen din. Du bestemmer hva den får røre, og du kan trekke tilbake tillatelsen når du vil."
+img_src = "/img/host-browser.gif"
+img_alt = "Animert klipp: agenten bruker verktøy på maskinen til brukeren"
+img_caption = "Utvid til din egen maskin: når du tillater det, kan agenten nå verktøyene der du er."
 
 [[agent.details]]
 title = "Start fra dine egne GitHub-prosjekter"
 body = "Starter du et nytt prosjekt, kan du velge et offentlig GitHub-repo — eller koble til ditt private GitHub med din egen innlogging — så klones det inn i prosjektmappen din, klart til å jobbe med. Finn et åpen kildekode-prosjekt du vil endre på, og lag din egen tilpassede versjon. Repoets lisens gjelder når du endrer og deler — agenten kan hjelpe deg å sjekke hva den tillater. Bli din egen programvareutvikler!"
 
 [[agent.details]]
-title = "Jobb i ekte dokumenter og på nettet"
-body = "Agenten jobber side om side med deg i ekte dokumenter — tekster, regneark og presentasjoner — i stedet for å miste arbeidet i chatten. Og den bruker nettleseren sin som verktøy: lese sider, fylle ut skjemaer og hente strukturert informasjon ut av nettsider."
-
-[[agent.details]]
-title = "Flere agenter som jobber sammen"
-body = "Store oppgaver deles opp: agenten din kan delegere deloppgaver — research, koding, analyse — til egne hjelpe-agenter og samle resultatene når de er ferdige. Du styrer hoved-agenten; arbeidet skjer i parallell."
+title = "Den bygger sine egne verktøy — trygt"
+body = "Når agenten mangler et verktøy, kan den bygge det selv — eller utforske en hub med over 100 fellesskapsplugins og legge til nye evner: dokumenthåndtering, integrasjoner og mye mer. Nye verktøy gjennomgår en sikkerhetskontroll og må godkjennes før de kan tas i bruk. Du får en assistent som vokser med behovene dine, uten å åpne døren for fremmede."
+img_src = "/img/plugin-hub-browse.png"
+img_alt = "Skjermbilde av plugin-huben med fellesskapsplugins"
+img_caption = "Plugin-huben: utforsk over 100 fellesskapsplugins og legg til nye evner når du trenger dem."
 
 [[agent.details]]
 title = "Den blir smartere jo mer du bruker den"
 body = "Agenten husker det som betyr noe. Etter hvert som dere jobber sammen, komprimeres det lange og uvesentlige — det viktige blir igjen. Jo mer du bruker den, jo mer robust og dyktig blir den på akkurat det du gjør. Og du kan trygt leke og eksperimentere: for nysgjerrige er det bare å prøve seg fram — det er slik man oppdager hva den faktisk klarer."
 
 [[agent.details]]
-title = "Den bygger sine egne verktøy — trygt"
-body = "Når agenten mangler et verktøy, kan den bygge det selv — og nye verktøy sjekkes for sikkerhet før de kan tas i bruk. Du får en assistent som kan mye, uten å åpne døren for fremmede."
+title = "Tidsmaskin for alt den gjør"
+body = "Arbeidet agenten gjør kan alltid gjenopprettes. Se nøyaktig hva som endret seg, sammenlign versjoner, se på et tidligere punkt og rull tilbake når du vil. En oppgave som gikk galt er aldri tapt arbeid — det er noen få klikk tilbake i tiden. Det gjør det trygt å eksperimentere: la agenten prøve noe, vel vitende om at du alltid kan gå tilbake til det som fungerte."
+img_src = "/img/time-travel.png"
+img_alt = "Skjermbilde som viser versjonshistorikk og angring av agentarbeid"
+img_caption = "Versjonshistorikk: se hva som endret seg, sammenlign og rull tilbake når du vil."
 
 [[agent.details]]
 title = "Ditt valg av AI-modeller — med pseudonymitet"
 body = "Nexum sender oppgavene dine til AI-leverandørene som gir best resultat til rettferdige priser. Personvernet ditt er en del av designet: vi sender kun det oppgaven din trenger — navnet og kontaktinfoen din følger ikke med, leverandørene møter bare et pseudonym. Det gjør det vanskeligere å spore deg som person, og du er aldri låst til én leverandør."
 
 [[agent.details]]
+title = "Flere agenter som jobber sammen"
+body = "Store oppgaver deles opp: agenten din kan delegere deloppgaver — research, koding, analyse — til egne hjelpe-agenter og samle resultatene når de er ferdige. Du styrer hoved-agenten; arbeidet skjer i parallell."
+
+[[agent.details]]
 title = "Isolert av design"
 body = "Din agent kjører i et eget avskjermet miljø med kun de ressursene den trenger. Den er atskilt fra andre kunders agenter, og du bestemmer hvem som har tilgang."
-
-dhow_title = "Hvert steg, forklart"
-dh1_body = "Velg Small, Medium eller Large i kundeområdet og betal med Vipps, Klarna eller kort. Planen setter agentens ressursbudsjett — du kan oppgradere eller si opp når som helst."
-dh2_body = "Før agenten din opprettes, dobbeltsjekker vårt eget system betalingen automatisk. Den ekstra kontrollen er grunnen til at du aldri betaler for en agent som aldri dukker opp."
-dh3_body = "Agenten din opprettes automatisk med planens ressurser, sitt eget private nettverk og sin egen adresse. Ingen saker, ingen kø — opprettelsen starter i det øyeblikket betalingen går gjennom."
-dh4_body = "Du får innloggingen din og agentens personlige adresse. Åpne den i hvilken som helst nettleser og kom i gang. Start, stopp og forny alt selv fra portalen."
-
-usecases_title = "Hva kan du bruke den til?"
-usecases_subtitle = "Noen eksempler på hva agenten din kan overta for deg."
 
 [[agent.usecases]]
 title = "Skriving og redigering"
@@ -116,13 +131,6 @@ body = "Slå opp informasjon på tvers av nettet, følge med på utviklingen i t
 title = "Koding og egne programmer"
 body = "Skrive skript, bygge små verktøy, feilsøke kode — og klone inn GitHub-prosjekter du vil gjøre til dine egne. Agenten din jobber i et ekte utviklingsmiljø og kan bygge tilpassede programmer for hva du måtte ønske."
 
-media_title = "Se den i aksjon"
-media_subtitle = "Et blikk på en ekte Nexum-agent i arbeid."
-media_coming = "Ekte skjermbilder og demoklipp bygges akkurat nå — kom tilbake snart."
-# Skjermbilder: legg til én [[agent.screenshots]]-blokk per bilde (src, alt, caption). Filene legges i /img/.
-# YouTube-klipp: lim inn video-ID (delen etter watch?v=), én blokk per klipp.
-videos = []
-
 [nav]
 features = "Funksjoner"
 pricing = "Priser"
@@ -141,6 +149,7 @@ badge_2 = "Per-agent isolasjon"
 badge_3 = "Vipps, Klarna & kort"
 badge_4 = "Norsk operatør"
 
+cta_primary = "Velg en plan"
 [what]
 title = "Hva du får"
 subtitle = "Én plan dekker alt. Ingen skjulte gebyrer."

@@ -3,39 +3,34 @@
 <section class="section" id="meet">
   <div class="wrap narrow">
     <h1>{{ t.agent.hero_title }}</h1>
-    <p class="section-sub" style="font-weight:600; font-size:1.12rem">{{ t.agent.hero_tagline }}</p>
+    <p class="section-sub hero-tag">{{ t.agent.hero_tagline }}</p>
     <p>{{ t.agent.hero_lead1 }}</p>
-    <p class="muted">{{ t.agent.hero_lead2 }}</p>
-    <p class="muted">{{ t.agent.hero_lead3 }}</p>
+    <p>{{ t.agent.hero_lead2 }}</p>
+    <p>{{ t.agent.hero_lead3 }}</p>
     <p class="more-link"><a href="{{ prefix }}/#pricing">{{ t.agent.see_plans }} &rarr;</a></p>
   </div>
 </section>
 
-<section class="section alt" id="media">
+<section class="section alt" id="underthehood">
   <div class="wrap">
-    <h2>{{ t.agent.media_title }}</h2>
-    <p class="section-sub">{{ t.agent.media_subtitle }}</p>
-    {% if t.agent.screenshots %}
-    {% for s in t.agent.screenshots %}
-    <figure class="shot-frame">
-      <img src="{{ s.src }}" alt="{{ s.alt }}" loading="lazy">
-      <figcaption>{{ s.caption }}</figcaption>
-    </figure>
-    {% endfor %}
-    {% endif %}
-    {% if t.agent.videos %}
-    <div class="video-grid">
-      {% for v in t.agent.videos %}
-      <div class="video-embed">
-        <iframe src="https://www.youtube-nocookie.com/embed/{{ v.id }}" title="{{ v.title }}" loading="lazy" allowfullscreen></iframe>
-        <p>{{ v.title }}</p>
-      </div>
+    <h2>{{ t.agent.detail_title }}</h2>
+    <p class="section-sub">{{ t.agent.detail_intro }}</p>
+    <div class="article-flow">
+      {% for d in t.agent.details %}
+      <article class="theme-block">
+        <h3>{{ d.title }}</h3>
+        <p>{{ d.body }}</p>
+        {% if d.img_src %}
+        <figure class="shot-frame">
+          <img src="{{ d.img_src }}" alt="{{ d.img_alt }}" loading="lazy">
+          <figcaption>{{ d.img_caption }}</figcaption>
+        </figure>
+        {% endif %}
+      </article>
       {% endfor %}
     </div>
-    {% endif %}
-    {% if not t.agent.screenshots and not t.agent.videos %}
-    <p class="muted">{{ t.agent.media_coming }}</p>
-    {% endif %}
+    {% if t.agent.resources_note %}<p class="muted">{{ t.agent.resources_note }}</p>{% endif %}
+    <p class="more-link"><a href="{{ prefix }}/#pricing">{{ t.agent.mid_cta_2 }} &rarr;</a></p>
   </div>
 </section>
 
@@ -53,34 +48,24 @@
   </div>
 </section>
 
-<section class="section" id="underthehood">
+{% if t.agent.videos %}
+<section class="section alt" id="media">
   <div class="wrap">
-    <h2>{{ t.agent.detail_title }}</h2>
-    <p class="section-sub">{{ t.agent.detail_intro }}</p>
-    <h3 class="group-title">{{ t.agent.group_power_title }}</h3>
-    <div class="card-grid">
-      {% for d in t.agent.details[:4] %}
-      <article class="card glass clip"><h3>{{ d.title }}</h3><p>{{ d.body }}</p></article>
+    <h2>{{ t.agent.media_title }}</h2>
+    <p class="section-sub">{{ t.agent.media_subtitle }}</p>
+    <div class="video-grid">
+      {% for v in t.agent.videos %}
+      <div class="video-embed">
+        <iframe src="https://www.youtube-nocookie.com/embed/{{ v.id }}" title="{{ v.title }}" loading="lazy" allowfullscreen></iframe>
+        <p>{{ v.title }}</p>
+      </div>
       {% endfor %}
     </div>
-    <h3 class="group-title">{{ t.agent.group_growth_title }}</h3>
-    <div class="card-grid">
-      {% for d in t.agent.details[4:6] %}
-      <article class="card glass clip"><h3>{{ d.title }}</h3><p>{{ d.body }}</p></article>
-      {% endfor %}
-    </div>
-    <h3 class="group-title">{{ t.agent.group_trust_title }}</h3>
-    <div class="card-grid">
-      {% for d in t.agent.details[6:8] %}
-      <article class="card glass clip"><h3>{{ d.title }}</h3><p>{{ d.body }}</p></article>
-      {% endfor %}
-    </div>
-    {% if t.agent.resources_note %}<p class="muted" style="margin-top:1.2rem">{{ t.agent.resources_note }}</p>{% endif %}
-    <p class="more-link"><a href="{{ prefix }}/#pricing">{{ t.agent.mid_cta_2 }} &rarr;</a></p>
   </div>
 </section>
+{% endif %}
 
-<section class="section alt" id="how">
+<section class="section" id="how">
   <div class="wrap">
     <h2>{{ t.agent.dhow_title }}</h2>
     <p class="section-sub">{{ t.how.subtitle }}</p>
@@ -93,10 +78,10 @@
   </div>
 </section>
 
-<section class="section" id="start">
-  <div class="wrap" style="text-align:center">
+<section class="section alt" id="start">
+  <div class="wrap center">
     <h2>{{ t.agent.cta_title }}</h2>
-    <p class="section-sub">{{ t.agent.cta_body }}</p>
+    <p class="section-sub center-sub">{{ t.agent.cta_body }}</p>
     <div class="cta-row" style="justify-content:center">
       <a class="btn primary lg" href="{{ t.links.billing }}">{{ t.agent.cta_primary }}</a>
       <a class="btn ghost lg" href="{{ prefix }}/#pricing">{{ t.agent.see_plans }}</a>

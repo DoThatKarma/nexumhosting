@@ -39,41 +39,65 @@ more_features = "More about what the agent can do"
 more_how = "A deeper look at how it works"
 detail_title = "Under the hood — what your agent really gets"
 detail_intro = "The short version lives on the home page. Here is the full picture — including what truly sets a Nexum agent apart from a chatbot."
-group_power_title = "Raw power"
-group_growth_title = "It grows with you"
-group_trust_title = "Privacy and peace of mind"
-screenshots = [
-  { src = "/img/agent-ui.png", alt = "Screenshot of a Nexum agent working in its web interface", caption = "The agent plans, runs commands and installs what it needs — on its own." },
-  { src = "/img/markdown-editor.gif", alt = "Animated clip: the agent and the user writing in the same markdown document", caption = "Write together, live. Ask the agent to draft a plan in the open document and watch the text appear, character by character — while you keep typing in another section. Plans, TODOs and notes become shared work, not chat scrollback." },
-  { src = "/img/plugin-hub-browse.png", alt = "Screenshot of the plugin hub with community plugins", caption = "A whole ecosystem to grow with. Browse 100+ community plugins and add new abilities to your agent — from document handling to integrations — whenever you need them." },
-  { src = "/img/host-browser.gif", alt = "Animated clip: the agent using tools on the machine of its user", caption = "Works with your own computer too. When you allow it, the agent can reach tools where you are — so its work does not have to stop at the browser window." },
-  { src = "/img/time-travel.png", alt = "Screenshot showing version history and rollback of agent work", caption = "Time travel for everything it does. See what changed, compare versions, inspect an earlier state and roll back when you want — agent work stays recoverable." }
-]
 resources_note = "If your agent needs extra raw power — say, 3D work in Blender or other heavy creative projects — the Professional plan is built exactly for that."
+dhow_title = "Each step, explained"
+dh1_body = "Pick Small, Medium or Large in the customer portal and pay with Vipps, Klarna or card. Your plan sets the agent's resource budget — upgrade or cancel anytime."
+dh2_body = "Before your agent is created, our own system double-checks the payment automatically. That extra check is why you will never pay for an agent that never shows up."
+dh3_body = "Your agent is created automatically with your plan's resources, its own private network and its own address. No tickets, no queues — provisioning starts the moment your payment clears."
+dh4_body = "You receive your login and the agent's personal address. Open it in any browser and go. Start, stop and renew everything yourself from the portal."
+usecases_title = "What can you use it for?"
+usecases_subtitle = "A few examples of what your agent can take off your hands."
+media_title = "See it in action"
+media_subtitle = "Demo clips of a real Nexum agent at work."
+videos = []
 
+# Each theme is one [[agent.details]] block. Optional image keys (img_src, img_alt, img_caption) put a screenshot/gif directly under its theme — add them later to give a theme its image.
 [[agent.details]]
 title = "A real Linux machine — not a chat window"
 body = "Your agent gets its own private Linux environment in the cloud: a terminal, a file system and a full web browser. It can develop, test and run code and applications — not just talk about it. Write a script, run it, see the result, fix the bug and run it again. All of that work stays in place between your sessions."
+img_src = "/img/agent-ui.png"
+img_alt = "Screenshot of a Nexum agent working in its web interface"
+img_caption = "The agent plans, runs commands and installs what it needs — on its own."
+
+[[agent.details]]
+title = "Works in real documents — and writes with you"
+body = "The agent works alongside you in real documents — texts, spreadsheets and presentations — instead of losing work in chat. Ask it to draft a plan in the open document and watch the text appear, character by character, while you keep typing in another section. Your edits and the agent's are equal operations on the same document. Plans, TODOs, meeting notes, handoffs — anything that deserves to live as a document, not chat scrollback. And it uses its browser as a tool: reading pages, filling in forms and pulling structured information out of websites."
+img_src = "/img/markdown-editor.gif"
+img_alt = "Animated clip: the agent and the user writing in the same markdown document"
+img_caption = "Cowork on documents: the agent writes in the same document you have open — its edits and yours are equal."
+
+[[agent.details]]
+title = "Works with your own computer too"
+body = "Your agent is not locked inside a browser window. When you allow it, it can reach tools on your own machine — so a task that starts in the cloud can finish on your desktop. You decide what it may touch, and you can withdraw the permission whenever you want."
+img_src = "/img/host-browser.gif"
+img_alt = "Animated clip: the agent using tools on the machine of its user"
+img_caption = "Extend onto your own machine: when you allow it, the agent can reach the tools where you are."
 
 [[agent.details]]
 title = "Start from your own GitHub projects"
 body = "When you start a new project, you can pick a public GitHub repository — or connect your private GitHub with your own login — and it is cloned into your project folder, ready to work on. Find an open-source project you want to change and make your own custom version. The repository's license applies when you change and share — your agent can help you check what it allows. Be your own software developer!"
 
 [[agent.details]]
+title = "It builds its own tools — safely"
+body = "When your agent is missing a tool, it can build one itself — or browse a hub of 100+ community plugins and add new abilities: document handling, integrations and much more. New tools go through a safety check and must be approved before they can be used. You get an assistant that grows with your needs, without opening the door to strangers."
+img_src = "/img/plugin-hub-browse.png"
+img_alt = "Screenshot of the plugin hub with community plugins"
+img_caption = "The plugin hub: browse 100+ community plugins and add new abilities whenever you need them."
+
+[[agent.details]]
 title = "It gets smarter the more you use it"
 body = "Your agent remembers what matters. As you work together, the long and unimportant gets compressed over time — what is important stays. The more you use it, the more robust and capable it becomes at exactly what you do. And feel free to play and experiment: if you are curious, just try things out — that is how you discover what it can really do."
 
 [[agent.details]]
-title = "Works in real documents and on the web"
-body = "The agent works alongside you in real documents — texts, spreadsheets and presentations — instead of losing work in chat. And it uses its browser as a tool: reading pages, filling in forms and pulling structured information out of websites."
+title = "Time travel for everything it does"
+body = "Work your agent does is recoverable by design. See exactly what changed, compare versions, inspect an earlier state and roll back whenever you want. A task that went wrong is never lost work — it is a few clicks back in time. That makes it safe to experiment: let the agent try something, knowing you can always return to what worked."
+img_src = "/img/time-travel.png"
+img_alt = "Screenshot showing version history and rollback of agent work"
+img_caption = "Version history: see what changed, compare and roll back whenever you want."
 
 [[agent.details]]
 title = "Your choice of AI models — with pseudonymity"
 body = "Nexum routes your tasks to the AI providers that give the best results at fair prices. Your privacy is part of the design: we send only what your task needs — your name and contact details do not follow along, providers only meet a pseudonym. That makes it harder to trace you as a person, and you are never locked to a single provider."
-
-[[agent.details]]
-title = "It builds its own tools — safely"
-body = "When your agent is missing a tool, it can build one — and new tools are checked for safety before they can be used. You get an assistant that can do a lot, without opening the door to strangers."
 
 [[agent.details]]
 title = "Multiple agents working together"
@@ -82,15 +106,6 @@ body = "Big tasks get split up: your agent can delegate subtasks — research, c
 [[agent.details]]
 title = "Isolated by design"
 body = "Your agent runs in its own shielded environment with only the resources it needs. It is separated from other customers' agents, and you decide who has access."
-
-dhow_title = "Each step, explained"
-dh1_body = "Pick Small, Medium or Large in the customer portal and pay with Vipps, Klarna or card. Your plan sets the agent's resource budget — upgrade or cancel anytime."
-dh2_body = "Before your agent is created, our own system double-checks the payment automatically. That extra check is why you will never pay for an agent that never shows up."
-dh3_body = "Your agent is created automatically with your plan's resources, its own private network and its own address. No tickets, no queues — provisioning starts the moment your payment clears."
-dh4_body = "You receive your login and the agent's personal address. Open it in any browser and go. Start, stop and renew everything yourself from the portal."
-
-usecases_title = "What can you use it for?"
-usecases_subtitle = "A few examples of what your agent can take off your hands."
 
 [[agent.usecases]]
 title = "Writing and editing"
@@ -115,13 +130,6 @@ body = "Look up information across the web, follow developments in topics you ca
 [[agent.usecases]]
 title = "Coding and your own programs"
 body = "Write scripts, build small tools, debug code — and clone in GitHub projects you want to make your own. Your agent works in a real development environment and can build custom programs for whatever you need."
-
-media_title = "See it in action"
-media_subtitle = "A look at a real Nexum agent at work."
-media_coming = "Real screenshots and demo clips are being built right now — check back soon."
-# Screenshots: add one [[agent.screenshots]] block per image (src, alt, caption). Files go in /img/.
-# YouTube clips: paste the video ID (the part after watch?v=), one block per clip.
-videos = []
 
 [nav]
 features = "Features"

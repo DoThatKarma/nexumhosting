@@ -361,3 +361,11 @@ html.dark .theme-toggle .moon { display: none; }
 .legal-list li::marker {
   color: var(--accent, #7c8cf8);
 }
+
+/* ---- agent page: article flow ---- */
+.article-flow { max-width: 780px; }
+.theme-block { margin-bottom: 2.6rem; }
+.theme-block h3 { margin-bottom: 0.6rem; }
+.theme-block .shot-frame { max-width: 100%; margin-top: 1.1rem; }
+.hero-tag { font-weight: 600; font-size: 1.12rem; }
+.center-sub { margin-left: auto; margin-right: auto; }
