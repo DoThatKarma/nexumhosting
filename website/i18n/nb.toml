@@ -42,6 +42,33 @@ dh2_body = "Før noe blir opprettet, verifiseres betalingen på nytt serverside,
 dh3_body = "Agenten din blir opprettet automatisk i sitt eget isolerte miljø med planens ressurser, eget privat nettverk og egen adresse. Ingen supportsak, ingen venting på et menneske."
 dh4_body = "Du mottar innloggingen din og agentens personlige adresse. Åpne den i en hvilken som helst nettleser og kom i gang. Start, stopp og forny alt selv fra portalen — du har alltid kontrollen."
 
+usecases_title = "Hva kan du bruke den til?"
+usecases_subtitle = "Noen eksempler på hva agenten din kan ta av deg."
+
+[[agent.usecases]]
+title = "Research og oppsummeringer"
+body = "Send den ut for å grave i kilder, artikler og dokumenter. Den returnerer strukturerte oppsummeringer, sammenligninger og svar — med lesingen gjort, ikke bare lenker."
+
+[[agent.usecases]]
+title = "Skriving og redigering"
+body = "Utkast, omskrivinger, oversettelser, toneregulering, korrektur. Fra e-poster og blogginnlegg til rapporter — i din stil, på dine språk."
+
+[[agent.usecases]]
+title = "Koding og teknisk hjelp"
+body = "Skrive skript, bygge små verktøy, feilsøke kode, forklare feilmeldinger, sette opp egne prosjekter. Agenten din jobber i et ekte utviklingsmiljø — det er ikke bare snakk."
+
+[[agent.usecases]]
+title = "Fil- og dokumentarbeid"
+body = "Organisere filer, konvertere formater, hente data ut av PDF-er og regneark, lage oversikter. Last opp én gang — la agenten gjøre det kjedelige."
+
+[[agent.usecases]]
+title = "Nettoppgaver og overvåking"
+body = "Slå opp informasjon på tvers av nettet, følge med på utviklingen i temaer du bryr deg om, lage strukturerte oversikter over det den finner."
+
+[[agent.usecases]]
+title = "Personlig automatisering"
+body = "Gjentakende oppgaver, sjekklister, planlegging, idéutvikling. Lær den opp én gang hvordan du vil ha ting gjort — så er det bare å spørre."
+
 media_title = "Se den i aksjon"
 media_subtitle = "Skjermbilder og korte klipp av en ekte Nexum-agent i arbeid."
 media_coming = "Skjermbilder og demoklipp er på vei — sjekk igjen snart."

@@ -42,6 +42,33 @@ dh2_body = "Before anything is created, the payment is verified again server-sid
 dh3_body = "Your agent is created automatically in its own isolated environment with your plan's resources, its own private network and its own address. No support ticket, no waiting for a human."
 dh4_body = "You receive your login and your agent's personal address. Open it in any browser and start working. Start, stop and renew everything yourself from the portal — you are always in control."
 
+usecases_title = "What can you use it for?"
+usecases_subtitle = "A few examples of what your agent can take off your hands."
+
+[[agent.usecases]]
+title = "Research and summaries"
+body = "Send it digging through sources, articles and documents. It returns structured summaries, comparisons and answers — with the reading done, not just links."
+
+[[agent.usecases]]
+title = "Writing and editing"
+body = "Drafts, rewrites, translations, tone adjustments, proofreading. From emails and blog posts to reports — in your style, in your languages."
+
+[[agent.usecases]]
+title = "Coding and tech help"
+body = "Write scripts, build small tools, debug code, explain errors, set up your own projects. Your agent works in a real development environment, not just talks about it."
+
+[[agent.usecases]]
+title = "File and document work"
+body = "Organise files, convert formats, extract data from PDFs and spreadsheets, build overviews. Upload once — let the agent handle the busywork."
+
+[[agent.usecases]]
+title = "Web tasks and monitoring"
+body = "Look up information across the web, follow developments on topics you care about, prepare structured overviews of what it finds."
+
+[[agent.usecases]]
+title = "Personal automation"
+body = "Recurring tasks, checklists, planning, idea development. Teach it once how you like things done — then just ask."
+
 media_title = "See it in action"
 media_subtitle = "Screenshots and short clips of a real Nexum agent at work."
 media_coming = "Screenshots and demo clips are on their way — check back soon."

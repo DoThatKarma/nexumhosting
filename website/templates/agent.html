@@ -27,6 +27,18 @@
   </div>
 </section>
 
+<section class="section alt" id="usecases">
+  <div class="wrap">
+    <h2>{{ t.agent.usecases_title }}</h2>
+    <p class="section-sub">{{ t.agent.usecases_subtitle }}</p>
+    <div class="card-grid">
+      {% for u in t.agent.usecases %}
+      <article class="card glass clip"><h3>{{ u.title }}</h3><p>{{ u.body }}</p></article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
 <section class="section alt" id="media">
   <div class="wrap">
     <h2>{{ t.agent.media_title }}</h2>
