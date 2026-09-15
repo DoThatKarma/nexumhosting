@@ -77,8 +77,9 @@ pro_r3v = "Private network option"
 pro_r4 = "Setup"
 pro_r4v = "24-48 h · $20 fee"
 pro_note = "Custom setup. $70-$300/mo based on your needs. Optional dedicated server for teams or users with high needs — $50 setup fee + costs."
-pro_cta = "Read more"
+pro_cta = "Request Professional"
 pro_contact = "Request a quote via @NexumBjorn"
+pro_section_title = "Professional — for teams and users with high needs"
 pro_details = "Professional is a custom tier for businesses, teams and users with high needs. You get the same resources as Large — with higher priority, so your agent keeps its fair share even when a node is busy. Use your own custom domain instead of username.nxm.nu, and optionally restrict access so your agent is only reachable through your own private virtual network — nothing exposed publicly. Need more? We can set up a dedicated server just for you — single-tenant, with room for several agents so team members or users with high needs can each have their own. Setup is completed within 24-48 hours. From $70/mo (up to around $300/mo depending on requirements) with a $20 setup fee; the dedicated server option carries a $50 setup fee plus server and domain costs. Tell us what you need and we will tailor it."
 
 [how]
