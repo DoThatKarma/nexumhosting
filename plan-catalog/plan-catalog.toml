@@ -52,7 +52,7 @@ price_monthly = 20.0
 burst_cpus = "2"
 memory = "3500M"
 pids = 480
-nc_balance = 20
+nc_balance = 15
 on_demand = false
 
 [plans.stor]
@@ -62,5 +62,5 @@ price_monthly = 30.0
 burst_cpus = "2.5"
 memory = "4500M"
 pids = 600
-nc_balance = 30
+nc_balance = 25
 on_demand = false

@@ -4,8 +4,8 @@
 
 ## Plans (USD/month, catalog v1)
 - Small: $15/mo — 1.6 CPU max, 3200 MB RAM, $10 included agent credit
-- Medium: $20/mo — 2 CPU max, 3500 MB RAM, $20 included agent credit
-- Large: $30/mo — 2.5 CPU max, 4500 MB RAM, $30 included agent credit
+- Medium: $20/mo — 2 CPU max, 3500 MB RAM, $15 included agent credit
+- Large: $30/mo — 2.5 CPU max, 4500 MB RAM, $25 included agent credit
 
 ## How it works
 1. Order in the client area (https://billing.nxm.nu) — Vipps, Klarna or card via Stripe.
@@ -45,7 +45,7 @@ A: In our own secure data centre in Europe (Germany). Low latency from all of No
 Q: How isolated is my agent?
 A: Each agent runs in a strictly isolated environment with minimal system privileges, hard process limits and its own private encrypted network. Agents cannot reach each other — only you can reach your own agent.
 Q: How is model usage paid?
-A: All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on a dedicated management key with a hard cap — never the master key.
+A: All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on its own dedicated API key, with a monthly credit limit — refills are possible whenever you need.
 Q: What happens if I don't renew?
 A: You get reminders before the due date. If payment fails, your agent is suspended after a short grace period — it is never deleted right away. After suspension your data moves to cold storage, where it is kept for at least 3 months offline unless you ask us to delete it. Returning customers can reactivate their agent. Contact us to rescue or restore your files.
 Q: What do I get with Professional?
