@@ -60,6 +60,18 @@ img_alt = "Screenshot of a Nexum agent working in its web interface"
 img_caption = "The agent plans, runs commands and installs what it needs — on its own."
 
 [[agent.details]]
+title = "Dark mode or light mode — your choice"
+body = "The interface follows you, not the other way around. Switch between dark and light themes whenever you like — your chats, files and settings stay exactly the same. Drag the slider below to see the same view in both themes."
+cmp_dark_src = "/img/agent-ui-dark.png"
+cmp_dark_alt = "The agent interface in dark mode"
+cmp_light_src = "/img/agent-ui-light.png"
+cmp_light_alt = "The agent interface in light mode"
+cmp_dark_label = "Dark"
+cmp_light_label = "Light"
+cmp_aria = "Compare dark and light mode"
+cmp_caption = "The same interface in both themes — drag the slider to compare."
+
+[[agent.details]]
 title = "Works in real documents — and writes with you"
 body = "The agent works alongside you in real documents — texts, spreadsheets and presentations — instead of losing work in chat. Ask it to draft a plan in the open document and watch the text appear, character by character, while you keep typing in another section. Your edits and the agent's are equal operations on the same document. Plans, TODOs, meeting notes, handoffs — anything that deserves to live as a document, not chat scrollback. And it uses its browser as a tool: reading pages, filling in forms and pulling structured information out of websites."
 img_src = "/img/markdown-editor.gif"

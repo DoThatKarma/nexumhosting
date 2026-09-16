@@ -369,3 +369,85 @@ html.dark .theme-toggle .moon { display: none; }
 .theme-block .shot-frame { max-width: 100%; margin-top: 1.1rem; }
 .hero-tag { font-weight: 600; font-size: 1.12rem; }
 .center-sub { margin-left: auto; margin-right: auto; }
+
+/* Compare slider (dark/light mode screenshots) */
+.cmp-wrap { margin: 1.1rem 0 0; }
+.cmp-wrap figcaption {
+  padding: 0.75rem 1.1rem;
+  font-size: 0.9rem;
+  color: var(--text-2, #9aa3b2);
+  border-top: 1px solid var(--border, rgba(255,255,255,0.12));
+}
+.cmp-frame {
+  --cmp: 50%;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border, rgba(255,255,255,0.12));
+  border-radius: var(--radius, 14px);
+  background: rgba(255,255,255,0.03);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+  aspect-ratio: 1920 / 1200;
+  user-select: none;
+}
+.cmp-frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+.cmp-frame img.cmp-a { clip-path: inset(0 0 0 var(--cmp)); }
+.cmp-badge {
+  position: absolute;
+  bottom: 0.7rem;
+  left: 0.8rem;
+  z-index: 2;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(0,0,0,0.55);
+  border: 1px solid rgba(255,255,255,0.25);
+  pointer-events: none;
+}
+.cmp-badge.right { left: auto; right: 0.8rem; }
+.cmp-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--cmp);
+  width: 2px;
+  z-index: 2;
+  background: #fff;
+  box-shadow: 0 0 12px rgba(0,0,0,0.5);
+  pointer-events: none;
+}
+.cmp-line::after {
+  content: "c0 b6";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0.15rem 0.5rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  white-space: nowrap;
+  color: #000;
+  background: #fff;
+  border-radius: 999px;
+}
+.cmp-frame input[type="range"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  z-index: 3;
+}

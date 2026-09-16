@@ -20,7 +20,19 @@
       <article class="theme-block">
         <h3>{{ d.title }}</h3>
         <p>{{ d.body }}</p>
-        {% if d.img_src %}
+        {% if d.cmp_light_src %}
+        <figure class="cmp-wrap">
+          <div class="cmp-frame">
+            <img src="{{ d.cmp_dark_src }}" alt="{{ d.cmp_dark_alt }}" loading="lazy">
+            <img class="cmp-a" src="{{ d.cmp_light_src }}" alt="{{ d.cmp_light_alt }}" loading="lazy">
+            <span class="cmp-badge">{{ d.cmp_dark_label }}</span>
+            <span class="cmp-badge right">{{ d.cmp_light_label }}</span>
+            <span class="cmp-line"></span>
+            <input type="range" min="0" max="100" value="50" aria-label="{{ d.cmp_aria }}">
+          </div>
+          <figcaption>{{ d.cmp_caption }}</figcaption>
+        </figure>
+        {% elif d.img_src %}
         <figure class="shot-frame">
           <img src="{{ d.img_src }}" alt="{{ d.img_alt }}" loading="lazy">
           <figcaption>{{ d.img_caption }}</figcaption>

@@ -71,3 +71,24 @@
     initLightbox();
   }
 })();
+
+
+// Compare slider: drag (or use arrow keys) to reveal light mode over dark mode
+(function () {
+  "use strict";
+  function initCompare() {
+    document.querySelectorAll(".cmp-frame").forEach(function (frame) {
+      var input = frame.querySelector('input[type="range"]');
+      if (!input || frame.dataset.cmpInit) return;
+      frame.dataset.cmpInit = "1";
+      input.addEventListener("input", function () {
+        frame.style.setProperty("--cmp", input.value + "%");
+      });
+    });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initCompare);
+  } else {
+    initCompare();
+  }
+})();

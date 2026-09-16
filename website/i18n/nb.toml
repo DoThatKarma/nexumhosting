@@ -60,6 +60,18 @@ img_alt = "Skjermbilde av en Nexum-agent i arbeid i sitt webgrensesnitt"
 img_caption = "Agenten planlegger, kjører kommandoer og installerer det den trenger — på egen hånd."
 
 [[agent.details]]
+title = "Mørk modus eller lys modus — du velger"
+body = "Grensesnittet følger deg, ikke omvendt. Bytt mellom mørkt og lyst tema når du vil — chatene, filene og innstillingene dine forblir nøyaktig like. Dra i slideren under for å se samme visning i begge temaene."
+cmp_dark_src = "/img/agent-ui-dark.png"
+cmp_dark_alt = "Agentgrensesnittet i mørk modus"
+cmp_light_src = "/img/agent-ui-light.png"
+cmp_light_alt = "Agentgrensesnittet i lys modus"
+cmp_dark_label = "Mørk"
+cmp_light_label = "Lys"
+cmp_aria = "Sammenlign mørk og lys modus"
+cmp_caption = "Samme grensesnitt i begge temaer — dra i slideren for å sammenligne."
+
+[[agent.details]]
 title = "Jobb i ekte dokumenter — og skriv sammen med den"
 body = "Agenten jobber side om side med deg i ekte dokumenter — tekster, regneark og presentasjoner — i stedet for at arbeidet forsvinner i chatten. Be den lage et utkast i det åpne dokumentet og se teksten dukke opp, tegn for tegn — mens du selv skriver videre i en annen seksjon. Dine redigeringer og agentens er likeverdige operasjoner i samme dokument. Planer, huskelister, møtereferater, overleveringer — alt som fortjener å leve som et dokument, ikke som chathistorikk. Og den bruker nettleseren sin som verktøy: lese sider, fylle ut skjemaer og hente strukturert informasjon ut av nettsider."
 img_src = "/img/markdown-editor.gif"
