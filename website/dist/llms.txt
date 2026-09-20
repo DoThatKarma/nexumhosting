@@ -3,9 +3,9 @@
 > Hosted Agent Zero instances: your own AI agent on your own subdomain, provisioned automatically after verified payment. Main site: https://nexumhosting.net — agents live at username.nxm.nu. Operated from Norway; EU hosting in Germany.
 
 ## Plans (USD/month, catalog v1)
-- Small: $15/mo — 1.6 CPU max, 3200 MB RAM, $10 included agent credit
-- Medium: $20/mo — 2 CPU max, 3500 MB RAM, $15 included agent credit
-- Large: $30/mo — 2.5 CPU max, 4500 MB RAM, $25 included agent credit
+- Small: $16/mo — 1.6 CPU max, 3200 MB RAM, $10 included agent credit
+- Medium: $21/mo — 2 CPU max, 3500 MB RAM, $15 included agent credit
+- Large: $32/mo — 2.5 CPU max, 4500 MB RAM, $25 included agent credit
 
 ## How it works
 1. Order in the client area (https://billing.nxm.nu) — Vipps, Klarna or card via Stripe.

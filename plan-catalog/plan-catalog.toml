@@ -27,7 +27,7 @@ on_demand = false
 [plans.liten]
 id = "NX-LITEN"
 name = "Small"
-price_monthly = 15.0
+price_monthly = 16.0
 burst_cpus = "1.6"
 memory = "3200M"
 pids = 360
@@ -48,7 +48,7 @@ idle_stop_hours = 2
 [plans.mellom]
 id = "NX-MELLOM"
 name = "Medium"
-price_monthly = 20.0
+price_monthly = 21.0
 burst_cpus = "2"
 memory = "3500M"
 pids = 480
@@ -58,7 +58,7 @@ on_demand = false
 [plans.stor]
 id = "NX-STOR"
 name = "Large"
-price_monthly = 30.0
+price_monthly = 32.0
 burst_cpus = "2.5"
 memory = "4500M"
 pids = 600
