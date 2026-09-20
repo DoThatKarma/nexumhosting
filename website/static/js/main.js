@@ -92,11 +92,11 @@
     initCompare();
   }
 })();
-// Ambient words: a few capability words at a time, each on its own timer,
-// fading in/out at different places - part of the background layer,
+// Ambient words: a few capability words at a time, calm and meditative.
+// Each slot has its own slow rhythm; start offsets keep slots out of sync
+// so words never swap at the same time. Part of the background layer,
 // behind all content. JS-generated so crawlers never see it.
-// Two styles (solid / outlined) with per-theme colors - visible in both
-// light and dark mode.
+// Two styles (solid / outlined) visible in both light and dark mode.
 (function () {
   var pools = {
     b: ["vector-based", "tools", "skills", "linux", "plugins", "git", "memory", "code", "agent"],
@@ -104,14 +104,14 @@
     d: ["kali", "root environment", "shell", "terminal", "bash", "sandbox", "encrypted", "isolation", "sudo", "cron"]
   };
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-  var N = document.documentElement.clientWidth < 760 ? 3 : 4;
+  if (document.documentElement.clientWidth < 760) return; // desktop only
+  var N = 4;
 
   var layer = document.createElement("div");
   layer.className = "aw-layer";
   layer.setAttribute("aria-hidden", "true");
 
-  // Slot i gets its own screen zone so words spread across the page:
+  // Slot i keeps its own screen zone so words spread across the page:
   // 0 top-left, 1 top-right, 2 bottom-left, 3 bottom-right (jittered).
   function zonePos(i, est, vw, vh) {
     var fx = (i % 2 === 0 ? 0.10 : 0.55) + Math.random() * 0.16;
@@ -121,11 +121,15 @@
     return { x: x, y: y };
   }
 
+  // One word lifecycle: gentle 2.6s fade-in, long 6.5-9.5s hold, 2.6s
+  // fade-out, then a quiet 1.5-4.5s rest. Total ~11-17s per slot cycle.
+  // Drift is deliberately tiny: ~24px over 16s (about 1.5px/s) - barely
+  // perceptible, never seasick-inducing.
   function cycle(el, i) {
     var vw = document.documentElement.clientWidth;
     var vh = document.documentElement.clientHeight;
     if (vw < 760 || vh < 400) {
-      setTimeout(function () { cycle(el, i); }, 3000);
+      setTimeout(function () { cycle(el, i); }, 8000);
       return;
     }
     var dark = document.documentElement.classList.contains("dark");
@@ -136,23 +140,23 @@
     el.className = "aw-word " + (outline ? "aw-outline" : "aw-solid");
     el.textContent = word;
     var fs = (outline ? 1.2 : 0.9) + Math.random() * (outline ? 1.3 : 0.8);
-    var rot = (Math.random() * 10 - 5).toFixed(1);
+    var rot = (Math.random() * 8 - 4).toFixed(1);
     var est = word.length * fs * 11 + 40;
     var pos = zonePos(i, est, vw, vh);
     el.style.fontSize = fs.toFixed(2) + "rem";
     el.style.left = pos.x.toFixed(0) + "px";
     el.style.top = pos.y.toFixed(0) + "px";
     el.style.transition = "none";
-    el.style.transform = "translateY(16px) rotate(" + rot + "deg)";
+    el.style.transform = "translateY(12px) rotate(" + rot + "deg)";
     el.style.opacity = "0";
     void el.offsetWidth;
-    el.style.transition = "opacity 1.1s ease, transform 6s linear";
+    el.style.transition = "opacity 2.6s ease, transform 16s linear";
     el.style.opacity = "var(--aw-op)";
-    el.style.transform = "translateY(-14px) rotate(" + rot + "deg)";
-    var hold = 2600 + Math.random() * 1400;
-    setTimeout(function () { el.style.opacity = "0"; }, 1000 + hold);
-    // Independent timer per slot: gap 1.3-3.1s before its next word.
-    setTimeout(function () { cycle(el, i); }, 1000 + hold + 1300 + Math.random() * 1800);
+    el.style.transform = "translateY(-12px) rotate(" + rot + "deg)";
+    var hold = 6500 + Math.random() * 3000;
+    var rest = 1500 + Math.random() * 3000;
+    setTimeout(function () { el.style.opacity = "0"; }, hold);
+    setTimeout(function () { cycle(el, i); }, hold + 2600 + rest);
   }
 
   function mount() {
@@ -162,7 +166,9 @@
       el.className = "aw-word";
       layer.appendChild(el);
       (function (idx, node) {
-        setTimeout(function () { cycle(node, idx); }, idx * 1400 + Math.random() * 1200);
+        // Slots start well apart (0-2s, 4-6s, 8-10s, 12-14s) and cycle at
+        // different randomized lengths, so they stay out of sync.
+        setTimeout(function () { cycle(node, idx); }, idx * 4000 + Math.random() * 2000);
       })(i, el);
     }
   }
