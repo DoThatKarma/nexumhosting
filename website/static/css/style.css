@@ -451,11 +451,10 @@ html.dark .theme-toggle .moon { display: none; }
   cursor: ew-resize;
   z-index: 3;
 }
-
-
-
-/* ---- ambient word: ONE floating background word at a time (JS-generated).
-   Part of the background layer: fixed, behind all content. */
+/* ---- ambient words: a few floating background words at a time (JS-generated).
+   Part of the background layer: fixed, behind all content.
+   Two styles: aw-solid (tinted fill) and aw-outline (transparent fill +
+   stroke outline) - both visible in light AND dark mode. */
 .aw-layer {
   position: fixed;
   inset: 0;
@@ -469,17 +468,25 @@ html.dark .theme-toggle .moon { display: none; }
   letter-spacing: 0.08em;
   white-space: nowrap;
   opacity: 0;
-  color: var(--accent-text);
-  --aw-op: 0.10;
   will-change: opacity, transform;
 }
-html.dark .aw-word {
-  color: var(--accent);
-  --aw-op: 0.13;
+.aw-solid {
+  --aw-op: 0.17;
+  color: var(--accent-text);
 }
-.aw-word.aw-d { display: none; }
-html.dark .aw-word.aw-l { display: none; }
-html.dark .aw-word.aw-d { display: block; }
+.aw-outline {
+  --aw-op: 1;
+  color: rgba(15, 118, 110, 0.05);
+  -webkit-text-stroke: 1px rgba(15, 118, 110, 0.42);
+}
+html.dark .aw-solid {
+  --aw-op: 0.18;
+  color: var(--accent);
+}
+html.dark .aw-outline {
+  color: rgba(20, 184, 166, 0.05);
+  -webkit-text-stroke: 1px rgba(20, 184, 166, 0.45);
+}
 @media (prefers-reduced-motion: reduce) {
   .aw-layer { display: none; }
 }
