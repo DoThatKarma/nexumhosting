@@ -92,39 +92,55 @@
     initCompare();
   }
 })();
-// Ambient words: a few capability words at a time, calm and meditative.
-// Each slot has its own slow rhythm; start offsets keep slots out of sync
-// so words never swap at the same time. Part of the background layer,
-// behind all content. JS-generated so crawlers never see it.
-// Two styles (solid / outlined) visible in both light and dark mode.
+// Ambient words: six small, faded capability phrases at a time - calm and
+// meditative, each on its own slow rhythm with staggered starts so words
+// never swap at the same time. Part of the background layer, behind all
+// content. JS-generated so crawlers never see it. Single color per theme:
+// dark teal in light mode, neon teal in dark mode. A shared "recently
+// shown" list prevents the same word appearing twice at the same time.
 (function () {
-  var pools = {
-    b: ["vector-based", "tools", "skills", "linux", "plugins", "git", "memory", "code", "agent"],
-    l: ["custom plugins", "orchestrator", "subordinates", "python", "github", "markdown", "research", "automation", "docs", "plan", "write", "learn", "api", "backup"],
-    d: ["kali", "root environment", "shell", "terminal", "bash", "sandbox", "encrypted", "isolation", "sudo", "cron"]
-  };
+  var words = [
+    "develop your dreams", "real linux", "your own machine",
+    "write together", "cowork", "build tools", "self-built tools",
+    "get smarter", "vector memory", "time travel", "branch reality",
+    "roll back anytime", "hundreds of models", "pick any model",
+    "watch it code", "clone repos", "call subordinates", "orchestrate",
+    "explore ideas", "automate", "always learning", "grow together",
+    "plan it", "remember"
+  ];
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   if (document.documentElement.clientWidth < 760) return; // desktop only
-  var N = 4;
+  var N = 6;
 
   var layer = document.createElement("div");
   layer.className = "aw-layer";
   layer.setAttribute("aria-hidden", "true");
 
-  // Slot i keeps its own screen zone so words spread across the page:
-  // 0 top-left, 1 top-right, 2 bottom-left, 3 bottom-right (jittered).
+  var recent = []; // words currently visible or just shown - never repeat
+
+  function pick() {
+    var w = words[Math.floor(Math.random() * words.length)];
+    for (var i = 0; i < 14; i++) {
+      w = words[Math.floor(Math.random() * words.length)];
+      if (recent.indexOf(w) === -1) break;
+    }
+    recent.push(w);
+    if (recent.length > N + 2) recent.shift();
+    return w;
+  }
+
+  // Slot i keeps its own jittered screen zone so words spread across the
+  // page: 6 zones = left/right x top/middle/lower thirds.
   function zonePos(i, est, vw, vh) {
-    var fx = (i % 2 === 0 ? 0.10 : 0.55) + Math.random() * 0.16;
-    var fy = (i < 2 ? 0.14 : 0.52) + Math.random() * 0.16;
-    var x = Math.max(12, Math.min(fx * vw, vw - est - 12));
-    var y = Math.max(14, Math.min(fy * vh, vh - 60));
+    var fx = (i % 2 === 0 ? 0.06 : 0.55) + Math.random() * (i % 2 === 0 ? 0.16 : 0.20);
+    var fy = [0.08, 0.36, 0.64][Math.floor(i / 2)] + Math.random() * 0.12;
+    var x = Math.max(10, Math.min(fx * vw, vw - est - 10));
+    var y = Math.max(12, Math.min(fy * vh, vh - 50));
     return { x: x, y: y };
   }
 
-  // One word lifecycle: gentle 2.6s fade-in, long 6.5-9.5s hold, 2.6s
-  // fade-out, then a quiet 1.5-4.5s rest. Total ~11-17s per slot cycle.
-  // Drift is deliberately tiny: ~24px over 16s (about 1.5px/s) - barely
-  // perceptible, never seasick-inducing.
+  // One word lifecycle: gentle 2.6s fade-in, 6.5-9.5s hold, 2.6s fade-out,
+  // quiet 1.5-4.5s rest. Tiny drift ~24px over 16s (~1.5px/s).
   function cycle(el, i) {
     var vw = document.documentElement.clientWidth;
     var vh = document.documentElement.clientHeight;
@@ -132,15 +148,11 @@
       setTimeout(function () { cycle(el, i); }, 8000);
       return;
     }
-    var dark = document.documentElement.classList.contains("dark");
-    var poolKey = Math.random() < 0.42 ? "b" : (dark ? "d" : "l");
-    var list = pools[poolKey];
-    var word = list[Math.floor(Math.random() * list.length)];
-    var outline = Math.random() < 0.5;
-    el.className = "aw-word " + (outline ? "aw-outline" : "aw-solid");
+    var word = pick();
+    el.className = "aw-word";
     el.textContent = word;
-    var fs = (outline ? 1.2 : 0.9) + Math.random() * (outline ? 1.3 : 0.8);
-    var rot = (Math.random() * 8 - 4).toFixed(1);
+    var fs = 0.72 + Math.random() * 0.33;
+    var rot = (Math.random() * 6 - 3).toFixed(1);
     var est = word.length * fs * 11 + 40;
     var pos = zonePos(i, est, vw, vh);
     el.style.fontSize = fs.toFixed(2) + "rem";
@@ -166,9 +178,8 @@
       el.className = "aw-word";
       layer.appendChild(el);
       (function (idx, node) {
-        // Slots start well apart (0-2s, 4-6s, 8-10s, 12-14s) and cycle at
-        // different randomized lengths, so they stay out of sync.
-        setTimeout(function () { cycle(node, idx); }, idx * 4000 + Math.random() * 2000);
+        // Staggered starts (0-2s, 3-5s, 6-8s, ...) keep slots out of sync.
+        setTimeout(function () { cycle(node, idx); }, idx * 3000 + Math.random() * 2000);
       })(i, el);
     }
   }
