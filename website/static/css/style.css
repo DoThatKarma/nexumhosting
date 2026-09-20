@@ -451,3 +451,35 @@ html.dark .theme-toggle .moon { display: none; }
   cursor: ew-resize;
   z-index: 3;
 }
+
+
+
+/* ---- ambient word: ONE floating background word at a time (JS-generated).
+   Part of the background layer: fixed, behind all content. */
+.aw-layer {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.aw-word {
+  position: absolute;
+  font-family: var(--mono);
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  opacity: 0;
+  color: var(--accent-text);
+  --aw-op: 0.10;
+  will-change: opacity, transform;
+}
+html.dark .aw-word {
+  color: var(--accent);
+  --aw-op: 0.13;
+}
+.aw-word.aw-d { display: none; }
+html.dark .aw-word.aw-l { display: none; }
+html.dark .aw-word.aw-d { display: block; }
+@media (prefers-reduced-motion: reduce) {
+  .aw-layer { display: none; }
+}

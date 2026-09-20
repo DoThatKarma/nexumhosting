@@ -92,3 +92,58 @@
     initCompare();
   }
 })();
+
+
+
+// Ambient word: ONE capability word at a time, fading gently in and out at
+// random positions - part of the background layer, behind all content.
+// Generated in JS so crawlers never see it. Pools: b = both themes,
+// l = light-only, d = dark-only (theme switch is pure CSS via html.dark).
+(function () {
+  var pools = {
+    b: ["vector-based", "tools", "skills", "linux", "plugins", "git", "memory", "code", "agent"],
+    l: ["custom plugins", "orchestrator", "subordinates", "python", "github", "markdown", "research", "automation", "docs", "plan", "write", "learn", "api", "backup"],
+    d: ["kali", "root environment", "shell", "terminal", "bash", "sandbox", "encrypted", "isolation", "sudo", "cron"]
+  };
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var layer = document.createElement("div");
+  layer.className = "aw-layer";
+  layer.setAttribute("aria-hidden", "true");
+  var el = document.createElement("span");
+  el.className = "aw-word";
+  layer.appendChild(el);
+  function mount() { document.body.prepend(layer); }
+  function cycle() {
+    var vw = document.documentElement.clientWidth;
+    var vh = document.documentElement.clientHeight;
+    if (vw < 760 || vh < 400) { setTimeout(cycle, 4000); return; }
+    var dark = document.documentElement.classList.contains("dark");
+    var pool = Math.random() < 0.42 ? "b" : (dark ? "d" : "l");
+    var list = pools[pool];
+    var word = list[Math.floor(Math.random() * list.length)];
+    el.textContent = word;
+    el.className = "aw-word aw-" + pool;
+    var fs = 0.9 + Math.random() * 1.2;
+    var rot = (Math.random() * 10 - 5).toFixed(1);
+    var est = word.length * fs * 11 + 40;
+    var x = 12 + Math.random() * Math.max(40, vw - est - 24);
+    var y = 14 + Math.random() * Math.max(40, vh - fs * 22 - 28);
+    el.style.fontSize = fs.toFixed(2) + "rem";
+    el.style.left = Math.min(x, vw - 60).toFixed(0) + "px";
+    el.style.top = Math.min(y, vh - 50).toFixed(0) + "px";
+    el.style.transition = "none";
+    el.style.transform = "translateY(16px) rotate(" + rot + "deg)";
+    el.style.opacity = "0";
+    void el.offsetWidth;
+    el.style.transition = "opacity 1.4s ease, transform 6.5s linear";
+    el.style.opacity = "var(--aw-op)";
+    el.style.transform = "translateY(-14px) rotate(" + rot + "deg)";
+    setTimeout(function () { el.style.opacity = "0"; }, 4300);
+    setTimeout(cycle, 6300 + Math.random() * 1400);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () { mount(); cycle(); });
+  } else {
+    mount(); cycle();
+  }
+})();
