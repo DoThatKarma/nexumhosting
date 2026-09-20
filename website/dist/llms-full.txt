@@ -45,7 +45,7 @@ A: In our own secure data centre in Europe (Germany). Low latency from all of No
 Q: How isolated is my agent?
 A: Each agent runs in a strictly isolated environment with minimal system privileges, hard process limits and its own private encrypted network. Agents cannot reach each other — only you can reach your own agent.
 Q: How is model usage paid?
-A: All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on its own dedicated API key, with a monthly credit limit — refills are possible whenever you need.
+A: All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on its own dedicated API key, with a monthly credit limit — refills are possible whenever you need. Smart model choice stretches it further: the agent can pair a strong model for planning with efficient models for routine steps, so your credit lasts longer.
 Q: What happens if I don't renew?
 A: You get reminders before the due date. If payment fails, your agent is suspended after a short grace period — it is never deleted right away. After suspension your data moves to cold storage, where it is kept for at least 3 months offline unless you ask us to delete it. Returning customers can reactivate their agent. Contact us to rescue or restore your files.
 Q: What do I get with Professional?
