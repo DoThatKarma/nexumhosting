@@ -100,6 +100,7 @@
 // shown" list prevents the same word appearing twice at the same time.
 (function () {
   var words = [
+    "Nexum Hosting", "nexumhosting.net",
     "develop your dreams", "real linux", "your own machine",
     "write together", "cowork", "build tools", "self-built tools",
     "get smarter", "vector memory", "time travel", "branch reality",
