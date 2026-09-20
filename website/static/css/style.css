@@ -457,8 +457,10 @@ html.dark .theme-toggle .moon { display: none; }
    Ambient capability words scattered behind the content.
    .kw-b shows in both themes, .kw-l only in light, .kw-d only in dark. */
 .kw-field {
-  position: fixed;
-  inset: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
   z-index: -1;
   overflow: hidden;
   pointer-events: none;

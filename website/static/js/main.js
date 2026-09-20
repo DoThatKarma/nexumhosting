@@ -95,26 +95,36 @@
 
 
 // Decorative background keywords: scattered capability words behind the
-// page content. Generated here (not in HTML) so crawlers never see it.
+// page content, spread across the WHOLE document height (not the viewport).
+// Generated here (not in HTML) so crawlers never see it.
 // Pools: .kw-b in both themes, .kw-l light-only, .kw-d dark-only -
 // theme switching is pure CSS via html.dark.
 (function () {
-  function initKeywords() {
-    if (document.getElementById("kw-field")) return;
-    var pools = {
-      b: ["vector-based", "tools", "skills", "linux", "plugins", "git", "memory", "code", "self-built tools", "agent"],
-      l: ["custom plugins", "orchestrator", "subordinates", "python", "github", "markdown", "research", "automation", "docs", "plan", "write", "learn", "api", "backup"],
-      d: ["kali", "root environment", "shell", "terminal", "bash", "sandbox", "encrypted", "isolation", "sudo", "cron"]
-    };
-    var vw = window.innerWidth, vh = window.innerHeight;
-    var cell = 200, rowH = 150;
+  var pools = {
+    b: ["vector-based", "tools", "skills", "linux", "plugins", "git", "memory", "code", "self-built tools", "agent"],
+    l: ["custom plugins", "orchestrator", "subordinates", "python", "github", "markdown", "research", "automation", "docs", "plan", "write", "learn", "api", "backup"],
+    d: ["kali", "root environment", "shell", "terminal", "bash", "sandbox", "encrypted", "isolation", "sudo", "cron"]
+  };
+  var lastH = 0;
+
+  function build() {
+    var old = document.getElementById("kw-field");
+    if (old) old.remove();
+    var doc = document.documentElement;
+    var vw = doc.clientWidth;
+    var vh = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+    lastH = vh;
+    var mobile = vw < 720;
+    var cell = 200, rowH = mobile ? 170 : 150;
     var cols = Math.max(2, Math.ceil(vw / cell));
     var rows = Math.max(2, Math.ceil(vh / rowH));
-    var fill = vw < 720 ? 0.3 : 0.42;
-    var budget = Math.max(8, Math.min(42, Math.round(cols * rows * fill)));
+    var fill = mobile ? 0.30 : 0.42;
+    var cap = mobile ? 90 : 130;
+    var budget = Math.max(8, Math.min(cap, Math.round(cols * rows * fill)));
     var field = document.createElement("div");
     field.id = "kw-field";
     field.setAttribute("aria-hidden", "true");
+    field.style.height = vh + "px";
     var recent = [];
     var placed = 0;
     function pick(pool) {
@@ -150,18 +160,21 @@
     }
     document.body.prepend(field);
   }
+
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initKeywords);
+    document.addEventListener("DOMContentLoaded", build);
   } else {
-    initKeywords();
+    build();
   }
+  // Images loading can grow the page: rebuild once when the document gets taller.
+  window.addEventListener("load", function () {
+    var doc = document.documentElement;
+    var vh = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+    if (Math.abs(vh - lastH) > 80) build();
+  });
   var rt;
   window.addEventListener("resize", function () {
     clearTimeout(rt);
-    rt = setTimeout(function () {
-      var f = document.getElementById("kw-field");
-      if (f) f.remove();
-      initKeywords();
-    }, 250);
+    rt = setTimeout(build, 250);
   });
 })();
