@@ -92,3 +92,76 @@
     initCompare();
   }
 })();
+
+
+// Decorative background keywords: scattered capability words behind the
+// page content. Generated here (not in HTML) so crawlers never see it.
+// Pools: .kw-b in both themes, .kw-l light-only, .kw-d dark-only -
+// theme switching is pure CSS via html.dark.
+(function () {
+  function initKeywords() {
+    if (document.getElementById("kw-field")) return;
+    var pools = {
+      b: ["vector-based", "tools", "skills", "linux", "plugins", "git", "memory", "code", "self-built tools", "agent"],
+      l: ["custom plugins", "orchestrator", "subordinates", "python", "github", "markdown", "research", "automation", "docs", "plan", "write", "learn", "api", "backup"],
+      d: ["kali", "root environment", "shell", "terminal", "bash", "sandbox", "encrypted", "isolation", "sudo", "cron"]
+    };
+    var vw = window.innerWidth, vh = window.innerHeight;
+    var cell = 200, rowH = 150;
+    var cols = Math.max(2, Math.ceil(vw / cell));
+    var rows = Math.max(2, Math.ceil(vh / rowH));
+    var fill = vw < 720 ? 0.3 : 0.42;
+    var budget = Math.max(8, Math.min(42, Math.round(cols * rows * fill)));
+    var field = document.createElement("div");
+    field.id = "kw-field";
+    field.setAttribute("aria-hidden", "true");
+    var recent = [];
+    var placed = 0;
+    function pick(pool) {
+      var list = pools[pool];
+      var w = list[Math.floor(Math.random() * list.length)];
+      for (var i = 0; i < 12; i++) {
+        w = list[Math.floor(Math.random() * list.length)];
+        if (recent.indexOf(w) === -1) break;
+      }
+      recent.push(w);
+      if (recent.length > 6) recent.shift();
+      return w;
+    }
+    outer:
+    for (var r = 0; r < rows; r++) {
+      for (var c = 0; c < cols; c++) {
+        if (placed >= budget) break outer;
+        if (Math.random() > fill) continue;
+        var roll = Math.random();
+        var pool = roll < 0.42 ? "b" : (roll < 0.72 ? "l" : "d");
+        var span = document.createElement("span");
+        span.className = "kw-" + pool;
+        span.textContent = pick(pool);
+        var x = (c + 0.05 + Math.random() * 0.85) * cell;
+        var y = (r + 0.08 + Math.random() * 0.82) * rowH;
+        span.style.left = Math.max(8, Math.min(x, vw - 90)) + "px";
+        span.style.top = Math.max(8, Math.min(y, vh - 40)) + "px";
+        span.style.fontSize = (0.6 + Math.random() * 0.5).toFixed(2) + "rem";
+        span.style.transform = "rotate(" + (Math.random() * 18 - 9).toFixed(1) + "deg)";
+        field.appendChild(span);
+        placed++;
+      }
+    }
+    document.body.prepend(field);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initKeywords);
+  } else {
+    initKeywords();
+  }
+  var rt;
+  window.addEventListener("resize", function () {
+    clearTimeout(rt);
+    rt = setTimeout(function () {
+      var f = document.getElementById("kw-field");
+      if (f) f.remove();
+      initKeywords();
+    }, 250);
+  });
+})();
