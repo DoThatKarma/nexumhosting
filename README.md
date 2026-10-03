@@ -14,6 +14,12 @@ The built site is committed under `website/dist/` so Cloudflare Pages deploys it
 
 ## Editing content
 
+> **WARNING (2026-10-04):** `website/dist/` is the live source of truth right now. It contains
+> manual edits that are NOT in `templates/`/`i18n/` (CTA deep links + cookie notice from the
+> CEO round 2026-10-04, plus earlier manual dist fixes such as the "STILL UNDER DEVELOPMENT!"
+> strip). Running `python3 build.py` regenerates `dist/` from the stale sources and silently
+> reverts all of those changes. Do NOT rebuild until sources are reconciled with `dist/`.
+
 Sources: `website/templates/`, `website/i18n/`, `website/static/`, pricing in `plan-catalog/plan-catalog.toml`.
 After editing, rebuild and commit both sources and `dist/`:
 
