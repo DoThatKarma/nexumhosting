@@ -480,3 +480,43 @@ html.dark .aw-word {
 @media (prefers-reduced-motion: reduce) {
   .aw-layer { display: none; }
 }
+
+/* Cookie notice: small, non-intrusive bar at the bottom of the page. */
+.cookie-bar {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  z-index: 60;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 10px 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  font-size: 0.88rem;
+}
+.cookie-bar[hidden] { display: none; }
+.cookie-text { margin: 0; color: var(--text-2); }
+.cookie-actions { display: flex; gap: 8px; align-items: center; margin: 0; white-space: nowrap; }
+.cookie-link { color: var(--accent-text); text-decoration: underline; }
+.cookie-btn {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font: inherit;
+  cursor: pointer;
+}
+.cookie-btn.primary { background: var(--accent); color: #04211f; border-color: var(--accent); font-weight: 600; }
+.cookie-btn:hover { filter: brightness(1.05); }
+html.dark .cookie-btn.primary { color: #050508; }

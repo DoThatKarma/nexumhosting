@@ -53,7 +53,8 @@ if(dark)d.classList.add('dark');}catch(e){}})();
     <p class="draft-banner" role="note">DRAFT — not legally binding. Final text will be prepared with a lawyer before sales start.</p>
       <h1>Privacy</h1>
       <p>Privacy is not a feature we add afterwards — it is how we run the company. Here, in plain language, is what we do and do not do with your data.</p>
-      <ul class="legal-list">
+      <p><strong>Local settings:</strong> we store only functional preferences in your browser's local storage &mdash; your light/dark theme choice (<code>nxm-theme</code>) and whether you've dismissed this notice (<code>nxm-cookie-consent</code>). No tracking cookies are set.</p>
+<ul class="legal-list">
 <li><strong>We do not collect or sell customer data.</strong> — We do not build profiles and we do not sell anything on. The only data we handle is what it takes to run your account and your billing.</li><li><strong>Your data stays in Europe.</strong> — Your agent runs on servers in secure European datacenters, governed by some of the strictest privacy laws in the world.</li><li><strong>Norwegian privacy standards.</strong> — We follow Norwegian privacy standards and treat privacy as a core value — it shapes how we build, not just what we write here.</li><li><strong>Open source and encryption.</strong> — We are firm believers in open source and encrypted applications — the less you have to take on faith, the better.</li><li><strong>Where we are heading.</strong> — We are working toward full, verifiable encryption from model to agent, so you do not have to take our word for it. This is a goal we are building toward — not a feature we offer today.</li>      </ul>
     <p class="muted small">Questions about this content? Reach us through the client area.</p>
   </div>
@@ -94,6 +95,10 @@ if(dark)d.classList.add('dark');}catch(e){}})();
     <p class="muted small">&copy; 2025&ndash;2026 Nexum Hosting. All rights reserved. Norwegian business.</p>
   </div>
 </footer>
+<aside class="cookie-bar" id="cookie-bar" hidden>
+  <p class="cookie-text">We don&rsquo;t use tracking cookies &mdash; your browser only stores small local settings on this site (your theme choice and this notice).</p>
+  <p class="cookie-actions"><a class="cookie-link" href="/privacy.html">Privacy</a><button class="cookie-btn" type="button" data-cookie-choice="declined">Decline</button><button class="cookie-btn primary" type="button" data-cookie-choice="accepted">OK</button></p>
+</aside>
 <script src="/js/main.js" defer></script>
 </body>
 </html>

@@ -191,3 +191,22 @@
     mount();
   }
 })();
+
+// Cookie notice: show once until the visitor accepts or declines.
+// The site sets no tracking cookies; only local settings (theme, this notice).
+(function () {
+  "use strict";
+  var KEY = "nxm-cookie-consent";
+  var bar = document.getElementById("cookie-bar");
+  if (!bar) return;
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (saved) return;
+  bar.hidden = false;
+  bar.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-cookie-choice]") : null;
+    if (!btn) return;
+    try { localStorage.setItem(KEY, btn.getAttribute("data-cookie-choice")); } catch (e2) {}
+    bar.hidden = true;
+  });
+})();
