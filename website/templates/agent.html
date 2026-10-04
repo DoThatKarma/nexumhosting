@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
-<section class="section" id="meet">
+<section class="section" id="meetyouragent">
   <div class="wrap narrow">
     <h1>{{ t.agent.hero_title }}</h1>
     <p class="section-sub hero-tag">{{ t.agent.hero_tagline }}</p>
@@ -9,10 +9,11 @@
     <p>{{ t.agent.hero_lead3 }}</p>
     <p>{{ t.agent.hero_lead4 }}</p>
     <p>{{ t.agent.hero_lead5 }}</p>
-    <blockquote class="pull-quote">
-      <p>{{ t.agent.quote_text }}</p>
-      <p class="quote-note">{{ t.agent.quote_note }}</p>
-    </blockquote>
+    <aside class="lexicon-card glass clip">
+      <p class="lex-head"><span class="lex-word">{{ t.agent.quote_headword }}</span><span class="lex-ipa">{{ t.agent.quote_ipa }}</span><span class="lex-pos">{{ t.agent.quote_pos }}</span></p>
+      <p class="lex-def">{{ t.agent.quote_text }}</p>
+      <p class="lex-note">{{ t.agent.quote_note }}</p>
+    </aside>
     <p class="more-link"><a href="{{ prefix }}/#pricing">{{ t.agent.see_plans }} &rarr;</a></p>
   </div>
 </section>

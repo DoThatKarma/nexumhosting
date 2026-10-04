@@ -521,7 +521,12 @@ html.dark .aw-word {
 .cookie-btn:hover { filter: brightness(1.05); }
 html.dark .cookie-btn.primary { color: #050508; }
 
-/* Pull quote — agent page */
-.pull-quote { margin: 2.4rem 0 0; padding: 0.2rem 0 0.2rem 1.3rem; border-left: 3px solid var(--accent-dim); }
-.pull-quote p { margin: 0; color: var(--text-2); font-style: italic; }
-.pull-quote .quote-note { margin-top: 0.55rem; color: var(--text-muted); font-style: normal; font-size: 0.95rem; }
+/* Lexicon card — agent page word-origin box */
+.lexicon-card { margin: 2.4rem 0 0; padding: 1.4rem 1.6rem; border-color: var(--accent-dim); }
+.lex-head { display: flex; align-items: baseline; gap: 0.65rem; flex-wrap: wrap; margin: 0 0 0.85rem; }
+.lex-word { font-family: var(--font-head); font-weight: 700; font-size: 1.55rem; color: var(--accent-text); }
+html.dark .lex-word { color: var(--accent); }
+.lex-ipa { color: var(--text-muted); font-size: 0.95rem; }
+.lex-pos { color: var(--text-muted); font-style: italic; font-size: 0.95rem; }
+.lex-def { margin: 0; }
+.lex-note { margin: 0.95rem 0 0; padding-top: 0.9rem; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.9rem; }
