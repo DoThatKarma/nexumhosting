@@ -18,6 +18,11 @@ lang_switch = "English"
 [links]
 billing = "https://billing.nxm.nu"
 billing_login = "https://billing.nxm.nu/login"
+billing_product = "https://billing.nxm.nu/products/agent-zero"
+checkout_small = "https://billing.nxm.nu/products/agent-zero/small-agent-zero/checkout"
+checkout_medium = "https://billing.nxm.nu/products/agent-zero/medium-agent-zero/checkout"
+checkout_large = "https://billing.nxm.nu/products/agent-zero/large-agent-zero/checkout"
+pricing_anchor = "https://nexumhosting.net/nb/#pricing"
 telegram_group = "https://t.me/+dyneo8fNnBFiNGM8"
 telegram_dm = "https://t.me/NexumBjorn"
 
@@ -26,13 +31,13 @@ fair_use_line = "En Nexum-agent er et kraftig verktøy — med klare grenser. Br
 mid_cta_1 = "Nysgjerrig på hva en pakke inkluderer?"
 mid_cta_2 = "Lå dette bra så langt? Se pakker og priser"
 cta_title = "Klar til å bli kjent med agenten din?"
-cta_body = "Velg Small, Medium eller Large — fra $15/mnd, 30 % early bird for de første 1 000 kundene. Måned for måned, si opp når du vil."
+cta_body = "Velg Small, Medium eller Large — fra $16/mnd, 30 % early bird for de første 1 000 kundene. Måned for måned, si opp når du vil."
 cta_primary = "Velg din plan"
 hero_title = "Bli kjent med agenten din"
-hero_tagline = "Et chatvindu glemmer. Agenten din husker."
-hero_lead1 = "De fleste AI-verktøy er et chatvindu: du spør, det svarer, og alt det gjorde er borte når du lukker fanen. En Nexum-agent er noe annet — en vedvarende AI-arbeider med sin egen Linux-maskin i skyen, klar når du er."
-hero_lead2 = "Du gir den en oppgave, og den faktisk jobber med den: den leser, skriver, surfer på nettet, kjører kommandoer og dobbeltsjekker sitt eget arbeid underveis. Alt den bygger — filer, kode, notater, prosjekter — blir liggende mellom gangene du logger inn, så lenge planen din er aktiv."
-hero_lead3 = "Og den kan få nye verktøy underveis — nye verktøy gjennomgår en sikkerhetskontroll og må godkjennes før de tas i bruk — så den blir dyktigere jo lenger dere jobber sammen, uten at du noensinne rører en server."
+hero_tagline = "Et chatvindu glemmer. Agenten din utvikler seg."
+hero_lead1 = "De fleste chatboter er bare det — en chatbot. En agent er noe annet! Den utvikler seg jo mer du bruker den, og blir smartere og smartere jo mer du jobber med et prosjekt — ved å konsolidere minne og bruke vektorbasert minne. Agenten er sin egen datamaskin, med en ekte Linux-installasjon som kjører, tilgjengelig direkte i nettleseren. Den lærer av deg, og du lærer av den. Utvikle dere sammen — start reisen din i dag. Velkommen til Nexum."
+hero_lead2 = "Gi den en oppgave, og se hvordan den kjører kommandoer, installerer repos, søker på nettet etter løsninger og gjør alt oppgaven krever. Alt den bygger, lærer og husker kan sikkerhetskopieres lokalt og nås når som helst."
+hero_lead3 = "Underveis kan den få nye verktøy — hvert enkelt gjennomgår en sikkerhetskontroll og må godkjennes før det tas i bruk — så den blir stadig dyktigere jo lenger dere jobber sammen, uten at du noensinne rører en server."
 see_plans = "Se pakker og priser"
 more_questions = "Flere spørsmål? Sjekk FAQ-en"
 more_features = "Mer om hva agenten kan"
@@ -48,7 +53,7 @@ dh4_body = "Du får innloggingen din og agentens personlige adresse. Åpne den i
 usecases_title = "Hva kan du bruke den til?"
 usecases_subtitle = "Noen eksempler på hva agenten din kan overta for deg."
 media_title = "Se den i aksjon"
-media_subtitle = "Demoklipp av en ekte Nexum-agent i arbeid."
+media_subtitle = "Demoklipp av agenten din i arbeid."
 videos = []
 
 # Each theme is one [[agent.details]] block. Optional image keys (img_src, img_alt, img_caption) put a screenshot/gif directly under its theme — add them later to give a theme its image.
@@ -101,6 +106,10 @@ title = "Den blir smartere jo mer du bruker den"
 body = "Agenten husker det som betyr noe. Etter hvert som dere jobber sammen, komprimeres det lange og uvesentlige — det viktige blir igjen. Jo mer du bruker den, jo mer robust og dyktig blir den på akkurat det du gjør. Og du kan trygt leke og eksperimentere: for nysgjerrige er det bare å prøve seg fram — det er slik man oppdager hva den faktisk klarer."
 
 [[agent.details]]
+title = "Gren samtalen fra ethvert punkt"
+body = "Når du vil kan du dele samtalen: velg et tidligere punkt i chatten og trykk på knappen under meldingen — en ny gren av samtalen vokser derfra. Utforsk en annen idé uten å miste den originale, og behold begge."
+
+[[agent.details]]
 title = "Tidsmaskin for alt den gjør"
 body = "Arbeidet agenten gjør kan alltid gjenopprettes. Se nøyaktig hva som endret seg, sammenlign versjoner, se på et tidligere punkt og rull tilbake når du vil. En oppgave som gikk galt er aldri tapt arbeid — det er noen få klikk tilbake i tiden. Det gjør det trygt å eksperimentere: la agenten prøve noe, vel vitende om at du alltid kan gå tilbake til det som fungerte."
 img_src = "/img/time-travel.png"
@@ -108,8 +117,8 @@ img_alt = "Skjermbilde som viser versjonshistorikk og angring av agentarbeid"
 img_caption = "Versjonshistorikk: se hva som endret seg, sammenlign og rull tilbake når du vil."
 
 [[agent.details]]
-title = "Ditt valg av AI-modeller — med pseudonymitet"
-body = "Nexum sender oppgavene dine til AI-leverandørene som gir best resultat til rettferdige priser. Personvernet ditt er en del av designet: vi sender kun det oppgaven din trenger — navnet og kontaktinfoen din følger ikke med, leverandørene møter bare et pseudonym. Det gjør det vanskeligere å spore deg som person, og du er aldri låst til én leverandør."
+title = "Velg mellom hundrevis av AI-modeller — med pseudonymitet"
+body = "Agenten din kan velge mellom hundrevis av modeller — fra sivkre arbeidshester til de kraftigste frontmodellene — og du finner de som passer best til det du gjør. Den er multi-modell av design: en sterk modell kan ta seg av resonnering og planlegging, mens effektive modeller håndterer minnekonsolidering, verktøykall og kjøring av kommandoer. Arbeidsdelingen sparer en god del tokens sammenlignet med å kjøre alt på én dyr modell — uten å gi fra deg noen kapabilitet. Personvern er fortsatt en del av designet: vi sender kun det oppgaven trenger — navnet og kontaktopplysningene dine følger ikke med, leverandørene møter bare et pseudonym. Det gjør det vanskeligere å spore deg som person, og du er aldri låst til én leverandør."
 
 [[agent.details]]
 title = "Flere agenter som jobber sammen"
@@ -242,7 +251,7 @@ a = "Hver agent kjører i et strengt isolert miljø med minimale systemrettighet
 
 [[faq.qa]]
 q = "Hvordan betales modellbruk?"
-a = "Alle planer inkluderer kreditsaldo. Top-ups er faste, forhåndsdefinerte beløp. Agenten din kjører på sin egen dedikerte API-nøkkel, med en månedlig kredittgrense — du kan fylle på med mer når du trenger det."
+a = "Alle planer inkluderer kreditsaldo. Top-ups er faste, forhåndsdefinerte beløp. Agenten din kjører på sin egen dedikerte API-nøkkel, med en månedlig kredittgrense — du kan fylle på med mer når du trenger det. Smart modellvalg gjør at kreditten varer lenger: agenten kan kombinere en sterk modell for planlegging med effektive modeller for rutinesteg."
 
 [[faq.qa]]
 q = "Hva skjer hvis jeg ikke fornyer?"
@@ -267,10 +276,11 @@ telegram_dm_label = "@NexumBjorn"
 [legal]
 draft_banner = "UTKAST — ikke juridisk bindende. Endelig tekst utarbeides med jurist før salgsstart."
 terms_h = "Bruksvilkår"
-terms_intro = "Nexum Hosting gir deg en personlig AI-agent i skyen, fra 15 dollar i måneden. Disse vilkårene forklarer hva du kan forvente av oss — og hva vi forventer av deg. Vi skriver dem i vanlig språk og lover aldri mer enn vi kan holde. Ved å bruke tjenesten godtar du vilkårene nedenfor."
+terms_intro = "Nexum Hosting gir deg en personlig AI-agent i skyen, fra 16 dollar i måneden. Disse vilkårene forklarer hva du kan forvente av oss — og hva vi forventer av deg. Vi skriver dem i vanlig språk og lover aldri mer enn vi kan holde. Ved å bruke tjenesten godtar du vilkårene nedenfor."
 privacy_h = "Personvern"
 privacy_intro = "Personvern er ikke noe vi legger til i etterkant — det er måten vi driver selskapet på. Her forklarer vi i vanlig språk hva vi gjør, og ikke gjør, med dataene dine."
 contact = "Spørsmål om dette innholdet? Nå oss gjennom kundeområdet."
+storage_note = "<p><strong>Lokale innstillinger:</strong> vi lagrer kun funksjonelle preferanser i nettleserens local storage — temavalget ditt (<code>nxm-theme</code>) og om du har lukket dette varselet (<code>nxm-cookie-consent</code>). Ingen sporings-cookies setes.</p>"
 
 [[legal.terms_items]]
 title = "Tenk gjennom hva du deler."
@@ -321,3 +331,9 @@ body = "Vi jobber med å kunne tilby full, verifiserbar kryptering fra modell ti
 skip = "Hopp til innhold"
 nav_label = "Hovedmeny"
 theme_toggle = "Bytt mellom lys og mørk modus"
+
+[cookie]
+notice = "Vi bruker ikke sporings-cookies — nettleseren din lagrer bare små lokale innstillinger på dette nettstedet (temavalget ditt og dette varselet)."
+link_label = "Personvern"
+accept = "OK"
+decline = "Avslå"

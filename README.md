@@ -14,11 +14,8 @@ The built site is committed under `website/dist/` so Cloudflare Pages deploys it
 
 ## Editing content
 
-> **WARNING (2026-10-04):** `website/dist/` is the live source of truth right now. It contains
-> manual edits that are NOT in `templates/`/`i18n/` (CTA deep links + cookie notice from the
-> CEO round 2026-10-04, plus earlier manual dist fixes such as the "STILL UNDER DEVELOPMENT!"
-> strip). Running `python3 build.py` regenerates `dist/` from the stale sources and silently
-> reverts all of those changes. Do NOT rebuild until sources are reconciled with `dist/`.
+> **STATUS (2026-10-04):** `website/dist/` is deployed as committed and the Jinja sources (`templates/`, `i18n/`, `static/`, `build.py`) are fully reconciled with it again — `python3 build.py` is safe to run.
+> Rule: edit sources → rebuild → commit both. Hand-edits to `dist/` (2026-09-23, 2026-10-04) were ported back into the sources. Per-plan checkout deep links come from `[links]` `checkout_*` keys in `i18n/*.toml`, enforced fail-closed by `enrich_checkout` in `build.py`.
 
 Sources: `website/templates/`, `website/i18n/`, `website/static/`, pricing in `plan-catalog/plan-catalog.toml`.
 After editing, rebuild and commit both sources and `dist/`:

@@ -5,7 +5,8 @@
 
 [meta]
 agent_title = "The Agent — see what it can do | Nexum Hosting"
-agent_description = "Meet your Nexum agent: a personal AI worker with a real Linux workspace, reachable from your browser. Screenshots and demo clips inside."
+agent_description = "Meet your Agent: a personal AI worker with a real Linux workspace, reachable from your browser. Screenshots and demo clips inside."
+agent_og_description = "Meet Agent Zero: a personal AI worker with a real Linux workspace, reachable from your browser. Screenshots and demo clips inside."
 site_name = "Nexum Hosting"
 home_title = "Nexum Hosting — Dedicated Agent Zero instances on *.nxm.nu"
 home_description = "Your own hosted AI agent in a fully isolated environment. Automated provisioning, private networking, pay with Vipps, Klarna or card."
@@ -18,27 +19,32 @@ lang_switch = "Norsk"
 [links]
 billing = "https://billing.nxm.nu"
 billing_login = "https://billing.nxm.nu/login"
+billing_product = "https://billing.nxm.nu/products/agent-zero"
+checkout_small = "https://billing.nxm.nu/products/agent-zero/small-agent-zero/checkout"
+checkout_medium = "https://billing.nxm.nu/products/agent-zero/medium-agent-zero/checkout"
+checkout_large = "https://billing.nxm.nu/products/agent-zero/large-agent-zero/checkout"
+pricing_anchor = "https://nexumhosting.net/#pricing"
 telegram_group = "https://t.me/+dyneo8fNnBFiNGM8"
 telegram_dm = "https://t.me/NexumBjorn"
 
 [agent]
-fair_use_line = "A Nexum agent is a powerful tool — with clear limits. Use it for your own, lawful tasks: no attacks on systems you do not own, no spam or bulk sending, no crypto mining. The details are in the terms of use — accounts that break them are closed."
+fair_use_line = "Agent Zero is a powerful tool — with clear limits. Use it for your own, lawful tasks: no attacks on systems you do not own, no spam or bulk sending, no crypto mining. The details are in the terms of use — accounts that break them are closed."
 mid_cta_1 = "Curious what a plan includes?"
 mid_cta_2 = "Liked what you saw so far? See plans and pricing"
 cta_title = "Ready to meet your agent?"
-cta_body = "Pick Small, Medium or Large — from $15/mo, 30% early bird for the first 1,000 customers. Month to month, cancel anytime."
+cta_body = "Pick Small, Medium or Large — from $16/mo, 30% early bird for the first 1,000 customers. Month to month, cancel anytime."
 cta_primary = "Choose your plan"
 hero_title = "Meet your agent"
-hero_tagline = "A chat window forgets. Your agent remembers."
-hero_lead1 = "Most AI tools are a chat window: you ask, it answers, and everything it did is gone when you close the tab. A Nexum agent is something else — a persistent AI worker with its own Linux machine in the cloud, ready when you are."
-hero_lead2 = "You give it a task, and it actually works on it: reading, writing, browsing the web, running commands and double-checking its own work along the way. Everything it builds — files, code, notes, projects — stays in your workspace between sessions, for as long as your plan is active."
-hero_lead3 = "And it can gain new tools as it goes — new tools go through a safety check and must be approved before use — so it gets better the longer you work together, without you ever touching a server."
+hero_tagline = "A chat window forgets. Your agent develops."
+hero_lead1 = "Most chatbots are just that — a chatbot. An agent is something different! It develops the more you use it, and gets smarter and smarter the more you work on a project — by consolidating memory and using vector-based memory. The agent is its own computer, with a real Linux installation running, accessible directly in your browser. It learns from you, and you learn from it. Develop together — start your journey today. Welcome to Nexum."
+hero_lead2 = "Give it a task, and watch how it runs commands, installs repos, searches the internet for solutions and does whatever the task needs. Everything it builds, learns and remembers can be backed up locally and accessed at any time."
+hero_lead3 = "Along the way it can gain new tools — each one goes through a safety check and must be approved before use — so it keeps getting better the longer you work together, without you ever touching a server."
 see_plans = "See plans and pricing"
 more_questions = "More questions? Check the FAQ"
 more_features = "More about what the agent can do"
 more_how = "A deeper look at how it works"
 detail_title = "Under the hood — what your agent really gets"
-detail_intro = "The short version lives on the home page. Here is the full picture — including what truly sets a Nexum agent apart from a chatbot."
+detail_intro = "The short version lives on the home page. Here is the full picture — including what truly sets an agent apart from a chatbot."
 resources_note = "If your agent needs extra raw power — say, 3D work in Blender or other heavy creative projects — the Professional plan is built exactly for that."
 dhow_title = "Each step, explained"
 dh1_body = "Pick Small, Medium or Large in the customer portal and pay with Vipps, Klarna or card. Your plan sets the agent's resource budget — upgrade or cancel anytime."
@@ -48,7 +54,7 @@ dh4_body = "You receive your login and the agent's personal address. Open it in 
 usecases_title = "What can you use it for?"
 usecases_subtitle = "A few examples of what your agent can take off your hands."
 media_title = "See it in action"
-media_subtitle = "Demo clips of a real Nexum agent at work."
+media_subtitle = "Demo clips of a real agent at work."
 videos = []
 
 # Each theme is one [[agent.details]] block. Optional image keys (img_src, img_alt, img_caption) put a screenshot/gif directly under its theme — add them later to give a theme its image.
@@ -56,7 +62,7 @@ videos = []
 title = "A real Linux machine — not a chat window"
 body = "Your agent gets its own private Linux environment in the cloud: a terminal, a file system and a full web browser. It can develop, test and run code and applications — not just talk about it. Write a script, run it, see the result, fix the bug and run it again. All of that work stays in place between your sessions."
 img_src = "/img/agent-ui.png"
-img_alt = "Screenshot of a Nexum agent working in its web interface"
+img_alt = "Screenshot of agent zero working in its web interface"
 img_caption = "The agent plans, runs commands and installs what it needs — on its own."
 
 [[agent.details]]
@@ -101,6 +107,10 @@ title = "It gets smarter the more you use it"
 body = "Your agent remembers what matters. As you work together, the long and unimportant gets compressed over time — what is important stays. The more you use it, the more robust and capable it becomes at exactly what you do. And feel free to play and experiment: if you are curious, just try things out — that is how you discover what it can really do."
 
 [[agent.details]]
+title = "Branch a conversation from any point"
+body = "Whenever you want, you can split the conversation: pick any earlier point in the chat and press a button under the message — a new branch of the conversation grows from there. Explore a different idea without losing the original, and keep both."
+
+[[agent.details]]
 title = "Time travel for everything it does"
 body = "Work your agent does is recoverable by design. See exactly what changed, compare versions, inspect an earlier state and roll back whenever you want. A task that went wrong is never lost work — it is a few clicks back in time. That makes it safe to experiment: let the agent try something, knowing you can always return to what worked."
 img_src = "/img/time-travel.png"
@@ -108,8 +118,8 @@ img_alt = "Screenshot showing version history and rollback of agent work"
 img_caption = "Version history: see what changed, compare and roll back whenever you want."
 
 [[agent.details]]
-title = "Your choice of AI models — with pseudonymity"
-body = "Nexum routes your tasks to the AI providers that give the best results at fair prices. Your privacy is part of the design: we send only what your task needs — your name and contact details do not follow along, providers only meet a pseudonym. That makes it harder to trace you as a person, and you are never locked to a single provider."
+title = "Choose from hundreds of AI models — with pseudonymity"
+body = "Hundreds of models are at your agent's fingertips — from thrifty workhorses to frontier powerhouses — and you pick the ones that suit what you are working on. Your agent is multi-model by design: a strong model can handle reasoning and planning, while efficient models take care of memory consolidation, tool calls and running commands. Splitting the work this way saves a good amount of tokens compared with running everything on one expensive model — without giving up any capability. Your privacy stays part of the design: we send only what your task needs — your name and contact details do not follow along, providers only meet a pseudonym. That makes it harder to trace you as a person, and you are never locked to a single provider."
 
 [[agent.details]]
 title = "Multiple agents working together"
@@ -150,7 +160,7 @@ how = "How it works"
 faq = "FAQ"
 login = "Client area"
 cta = "Get started"
-draft_note = "30% EARLY BIRD price for the first 1,000 customers — lock in these prices before VAT applies."
+draft_note = "STILL UNDER DEVELOPMENT! LAUNCHING SOON! 30% EARLY BIRD price for the first 1,000 customers — lock in these prices before VAT applies."
 
 [hero]
 title = "Your own Agent. Hosted, isolated, ready in minutes."
@@ -159,7 +169,7 @@ cta_primary = "Choose a plan"
 cta_secondary = "How it works"
 badge_1 = "Automated provisioning"
 badge_2 = "Per-agent isolation"
-badge_3 = "Vipps, Klarna & card"
+badge_3 = "Klarna & card"
 badge_4 = "Norwegian operator"
 
 [what]
@@ -242,7 +252,7 @@ a = "Each agent runs in a strictly isolated environment with minimal system priv
 
 [[faq.qa]]
 q = "How is model usage paid?"
-a = "All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on its own dedicated API key, with a monthly credit limit — refills are possible whenever you need."
+a = "All plans include credit balance. Top-ups come in fixed, predefined amounts. Your agent runs on its own dedicated API key, with a monthly credit limit — refills are possible whenever you need. Smart model choice stretches it further: the agent can pair a strong model for planning with efficient models for routine steps, so your credit lasts longer."
 
 [[faq.qa]]
 q = "What happens if I don't renew?"
@@ -267,10 +277,11 @@ telegram_dm_label = "@NexumBjorn"
 [legal]
 draft_banner = "DRAFT — not legally binding. Final text will be prepared with a lawyer before sales start."
 terms_h = "Terms of Use"
-terms_intro = "Nexum Hosting gives you a personal AI agent in the cloud, from $15 a month. These terms set out what you can expect from us and what we expect from you — in plain language, promising only what we can deliver. By using the service, you accept the terms below."
+terms_intro = "Nexum Hosting gives you a personal AI agent in the cloud, from $16 a month. These terms set out what you can expect from us and what we expect from you — in plain language, promising only what we can deliver. By using the service, you accept the terms below."
 privacy_h = "Privacy"
 privacy_intro = "Privacy is not a feature we add afterwards — it is how we run the company. Here, in plain language, is what we do and do not do with your data."
 contact = "Questions about this content? Reach us through the client area."
+storage_note = "<p><strong>Local settings:</strong> we store only functional preferences in your browser's local storage — your light/dark theme choice (<code>nxm-theme</code>) and whether you've dismissed this notice (<code>nxm-cookie-consent</code>). No tracking cookies are set.</p>"
 
 [[legal.terms_items]]
 title = "Think before you share."
@@ -321,3 +332,9 @@ body = "We are working toward full, verifiable encryption from model to agent, s
 skip = "Skip to content"
 nav_label = "Main menu"
 theme_toggle = "Toggle light and dark mode"
+
+[cookie]
+notice = "We don’t use tracking cookies — your browser only stores small local settings on this site (your theme choice and this notice)."
+link_label = "Privacy"
+accept = "OK"
+decline = "Decline"

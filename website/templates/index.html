@@ -6,7 +6,7 @@
     <h1>{{ t.hero.title }}</h1>
     <p class="hero-sub">{{ t.hero.subtitle }}</p>
     <div class="cta-row">
-      <a class="btn primary lg" href="#pricing">{{ t.hero.cta_primary }}</a>
+      <a class="btn primary lg" href="{{ t.links.pricing_anchor }}">{{ t.hero.cta_primary }}</a>
       <a class="btn ghost lg" href="{{ prefix }}/agent.html">{{ t.hero.cta_secondary }}</a>
     </div>
     <ul class="badges" role="list">
@@ -49,7 +49,7 @@
           <div><dt>{{ t.pricing.credit }}</dt><dd>${{ p.credit }}</dd></div>
           <div><dt>{{ t.pricing.mode }}</dt><dd>{% if p.on_demand %}{{ t.pricing.od_note.format(h=p.idle_stop_hours) }}{% else %}{{ t.pricing.always_on }}{% endif %}</dd></div>
         </dl>
-        <a class="btn{% if p.popular %} primary{% else %} ghost{% endif %} block" href="{{ t.links.billing }}" rel="noopener">{{ t.pricing.choose.format(plan=p.display_name) }}</a>
+        <a class="btn{% if p.popular %} primary{% else %} ghost{% endif %} block" href="{{ p.checkout_url }}" rel="noopener">{{ t.pricing.choose.format(plan=p.display_name) }}</a>
       </article>
       {% endfor %}
       <article class="card plan clip">
@@ -102,7 +102,7 @@
 <section class="section cta-final">
   <div class="wrap center">
     <h2>{{ t.hero.cta_primary }}</h2>
-    <a class="btn primary lg" href="{{ t.links.billing }}" rel="noopener">{{ t.nav.cta }}</a>
+    <a class="btn primary lg" href="{{ t.links.billing_product }}" rel="noopener">{{ t.nav.cta }}</a>
   </div>
 </section>
 {% endblock %}

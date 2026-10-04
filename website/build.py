@@ -112,8 +112,23 @@ def load_i18n(lang):
         return ns(tomllib.load(fh))
 
 
+def enrich_checkout(plans, t):
+    # Attach per-plan checkout deep links from i18n [links]; fail closed on gaps.
+    mapping = {
+        "liten": getattr(t.links, "checkout_small", None),
+        "mellom": getattr(t.links, "checkout_medium", None),
+        "stor": getattr(t.links, "checkout_large", None),
+    }
+    for row in plans:
+        url = mapping.get(row["key"])
+        if not url:
+            sys.exit(f"build FAILED: no checkout URL for displayed plan {row['key']} — add [links] checkout_* keys")
+        row["checkout_url"] = url
+
+
 def main():
     catalog_meta, plans = load_catalog()
+    enrich_checkout(plans, load_i18n("en"))
     env = jinja2.Environment(
         loader=jinja2.FileSystemLoader(ROOT / "templates"),
         autoescape=True,
@@ -138,6 +153,7 @@ def main():
             ld = json_ld_for(page, t, plans, SITE_BASE)
             title = getattr(t.meta, f"{kind}_title")
             description = getattr(t.meta, f"{kind}_description")
+            og_description = getattr(t.meta, f"{kind}_og_description", None) or description
             page_home = "" if page == "index" else f"{page}.html"
             ctx = {
                 "t": t,
@@ -146,6 +162,7 @@ def main():
                 "page_home": page_home,
                 "title": title,
                 "description": description,
+                "og_description": og_description,
                 "alternates": [(alt_lang, alt_url)],
                 "xdefault": en_url,   # English root = default per CEO decision 2026-09-07
                 "lang_alt_url": alt_url,
@@ -155,6 +172,7 @@ def main():
                 "json_ld": ld,
                 "build_stamp": stamp,
                 "plans": plans if page == "index" else None,
+                "page_id": page,
             }
             rel = self_url.lstrip("/")
             out = DIST / rel / "index.html" if page == "index" else DIST / rel
