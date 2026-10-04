@@ -9,10 +9,10 @@ agent_description = "Møt Nexum-agenten din: en personlig AI-arbeider med ekte L
 site_name = "Nexum Hosting"
 home_title = "Nexum Hosting — Dedikerte Agent Zero-instanser på *.nxm.nu"
 home_description = "Din egen hostede AI-agent i et fullt isolert miljø. Automatisk provisjonering, privat nettverksisolasjon, betal med Vipps, Klarna eller kort."
-terms_title = "Bruksvilkår — Nexum Hosting (utkast)"
-terms_description = "Bruksvilkår for Nexum Hosting. Utkast — ikke juridisk bindende."
-privacy_title = "Personvern — Nexum Hosting (utkast)"
-privacy_description = "Personvernerklæring for Nexum Hosting. Utkast — ikke juridisk bindende."
+terms_title = "Bruksvilkår — Nexum Hosting"
+terms_description = "Bruksvilkårene for Nexum Hosting — i vanlig språk."
+privacy_title = "Personvern — Nexum Hosting"
+privacy_description = "Personvernerklæringen til Nexum Hosting — i vanlig språk."
 lang_switch = "English"
 
 [links]
@@ -52,8 +52,8 @@ see_plans = "Se pakker og priser"
 more_questions = "Flere spørsmål? Sjekk FAQ-en"
 more_features = "Mer om hva agenten kan"
 more_how = "Se nærmere på hvordan det fungerer"
-detail_title = "Bak kulissene — hva agenten din faktisk får"
-detail_intro = "Kortversjonen ligger på hovedsiden. Her er hele bildet — inkludert det som virkelig skiller en Nexum-agent fra en chatbot."
+detail_title = "Agent Zeros nevrale nettverk"
+detail_intro = "Her er det store bildet. Inkludert det som virkelig skiller en agent fra en chatbot."
 resources_note = "Trenger agenten ekstra mye råkraft — for eksempel 3D-arbeid i Blender eller andre tunge kreative prosjekter — er Professional-planen laget nettopp for det."
 dhow_title = "Hvert steg, forklart"
 dh1_body = "Velg Small, Medium eller Large i kundeområdet og betal med Vipps, Klarna eller kort. Planen setter agentens ressursbudsjett — du kan oppgradere eller si opp når som helst."
@@ -68,8 +68,9 @@ videos = []
 
 # Each theme is one [[agent.details]] block. Optional image keys (img_src, img_alt, img_caption) put a screenshot/gif directly under its theme — add them later to give a theme its image.
 [[agent.details]]
-title = "En ekte Linux-maskin — ikke et chatvindu"
-body = "Agenten din får sitt eget private Linux-miljø i skyen: terminal, filsystem og fullverdig nettleser. Den kan utvikle, teste og kjøre kode og applikasjoner — ikke bare snakke om det. Skriv et skript, kjør det, se resultatet, rett feilen og kjør igjen. Alt arbeidet står igjen mellom øktene dine."
+title = "En ekte maskin — ikke et chatvindu"
+body = "Agenten din får sitt eget private Linux-datamiljø i skyen: et webgrensesnitt, en terminal, et filsystem og fullverdig nettleser. Den kan utvikle, teste, kjøre og pushe kode og applikasjoner — ikke bare snakke om det. Skriv et skript, kjør det, se resultatet, rett feilen og kjør igjen. Last ned ferdige applikasjoner enkelt — eller bruk skyleverandører som Google til å lagre filene dine! Nevnte jeg det? Du kan selvsagt koble til e-post, sosiale medier og mer."
+body2 = "Agent Zero er god nok til å være support-bot for bedriften din — og samtidig enkel nok til å hjelpe deg med å lære deg å bruke en datamaskin!"
 img_src = "/img/agent-ui.png"
 img_alt = "Skjermbilde av en Nexum-agent i arbeid i sitt webgrensesnitt"
 img_caption = "Agenten planlegger, kjører kommandoer og installerer det den trenger — på egen hånd."
@@ -105,11 +106,15 @@ title = "Start fra dine egne GitHub-prosjekter"
 body = "Starter du et nytt prosjekt, kan du velge et offentlig GitHub-repo — eller koble til ditt private GitHub med din egen innlogging — så klones det inn i prosjektmappen din, klart til å jobbe med. Finn et åpen kildekode-prosjekt du vil endre på, og lag din egen tilpassede versjon. Repoets lisens gjelder når du endrer og deler — agenten kan hjelpe deg å sjekke hva den tillater. Bli din egen programvareutvikler!"
 
 [[agent.details]]
-title = "Den bygger sine egne verktøy — trygt"
-body = "Når agenten mangler et verktøy, kan den bygge det selv — eller utforske en hub med over 100 fellesskapsplugins og legge til nye evner: dokumenthåndtering, integrasjoner og mye mer. Nye verktøy gjennomgår en sikkerhetskontroll og må godkjennes før de kan tas i bruk. Du får en assistent som vokser med behovene dine, uten å åpne døren for fremmede."
+title = "Bygger sine egne verktøy og ferdigheter"
+body = "Når agenten mangler et verktøy, bygger den det selv — eller utforsker hundrevis av fellesskapsplugins og legger til nye, fantastiske evner, som «NeuralMind» for vedvarende kodebaseminne, eller «Parallel Swarm» for å kjøre flere agenter parallelt med fan-out/fan-in-utførelse der agentene deler funn underveis. «AutoResearch» er en autonom eksperimentsløyfe for kodeoptimalisering: den genererer hypoteser, redigerer kode, kjører benchmarks, evaluerer resultatene og itererer til konvergens! Så er det Dreaming, dokumenthåndtering, integrasjoner og mye mer — og dette er bare noen av verktøyene som finnes. Du kan enkelt ta i bruk verktøy på enhver agent ved å be Agent Zero gjøre det kompatibelt. Plugins går gjennom en sikkerhetskontroll som utfører full sikkerhetsskann av både nye og gamle plugins! Du får en assistent som vokser med behovene dine — uten å åpne døren for fremmede."
 img_src = "/img/plugin-hub-browse.png"
 img_alt = "Skjermbilde av plugin-huben med fellesskapsplugins"
 img_caption = "Plugin-huben: utforsk over 100 fellesskapsplugins og legg til nye evner når du trenger dem."
+
+[[agent.details]]
+title = "Multimodal agent"
+body = "Agent Zero bruker flere modeller for å bli både mer kosteffektiv og raskere. Du velger én hovedmodell for resonnering — «storthjernen» som organiserer alt — og en mindre, raskere bruksmodell (utility-modellen) som håndterer verktøykall, minnekonsolidering, websøk og mer. Det sparer mye API-kreditt! Har resonnerings- og bruksmodellene dine ingen bildeforståelse — og du vil ikke bytte verdi mot visjon — kan du forhåndsstyre en egen visjonsmodell som trer inn når en oppgave trenger syn. Dette multimodale rammeverket er det som gjør Agent Zero virkelig unikt — og revolusjonerende!"
 
 [[agent.details]]
 title = "Den blir smartere jo mer du bruker den"
@@ -117,7 +122,7 @@ body = "Agenten husker det som betyr noe. Etter hvert som dere jobber sammen, ko
 
 [[agent.details]]
 title = "Gren samtalen fra ethvert punkt"
-body = "Når du vil kan du dele samtalen: velg et tidligere punkt i chatten og trykk på knappen under meldingen — en ny gren av samtalen vokser derfra. Utforsk en annen idé uten å miste den originale, og behold begge."
+body = "Når du vil kan du dele samtalen: velg et tidligere punkt i chatten og trykk på knappen under meldingen — en ny gren av samtalen vokser derfra. Utforsk en annen idé om hva AI kan være — og behold både minnene, historikken og pengene dine selv."
 
 [[agent.details]]
 title = "Tidsmaskin for alt den gjør"
@@ -284,7 +289,6 @@ telegram_group_label = "Telegram-gruppe"
 telegram_dm_label = "@NexumBjorn"
 
 [legal]
-draft_banner = "UTKAST — ikke juridisk bindende. Endelig tekst utarbeides med jurist før salgsstart."
 terms_h = "Bruksvilkår"
 terms_intro = "Nexum Hosting gir deg en personlig AI-agent i skyen, fra 16 dollar i måneden. Disse vilkårene forklarer hva du kan forvente av oss — og hva vi forventer av deg. Vi skriver dem i vanlig språk og lover aldri mer enn vi kan holde. Ved å bruke tjenesten godtar du vilkårene nedenfor."
 privacy_h = "Personvern"
@@ -316,6 +320,14 @@ body = "Vi tilbyr tjenesten på en ærlig måte og regner med det samme fra deg.
 title = "Ta egne sikkerhetskopier."
 body = "Vi gjør det vi kan for å ta vare på dataene dine, men lave priser betyr at vi ikke har råd til å sikkerhetskopiere like ofte som vi skulle ønske. Ta derfor regelmessige egne kopier av viktig kode og filer."
 
+[[legal.terms_items]]
+title = "Hold innloggingen din personlig."
+body = "Kontoen og passordet er ditt alene. Å dele tilgang gjør det vanskeligere for oss å holde agenten din trygg — og du ansvarlig for det som skjer gjennom kontoen din."
+
+[[legal.terms_items]]
+title = "Gi agenten bare tilgangen den trenger."
+body = "Koble til bare verktøyene, repoene og kontoene en oppgave krever. Det er den enkleste måten å holde kontroll på — og den smarteste måten å jobbe med agenten på."
+
 [[legal.privacy_items]]
 title = "Vi samler ikke inn eller selger kundedata."
 body = "Vi lager ingen profiler og selger ingenting videre. Det eneste vi behandler er det som skal til for å drifte kontoen din og betalingen."
@@ -335,6 +347,14 @@ body = "Vi tror sterkt på åpen kildekode og krypterte applikasjoner. Jo mindre
 [[legal.privacy_items]]
 title = "Veien videre."
 body = "Vi jobber med å kunne tilby full, verifiserbar kryptering fra modell til agent — slik at du ikke må ta vårt ord for det. Dette er et mål vi jobber mot, ikke en funksjon vi kan tilby i dag."
+
+[[legal.privacy_items]]
+title = "Del så lite som mulig."
+body = "Agenten trenger bare det oppgaven krever. Jo mindre du deler, jo mindre er det å beskytte — slik er det designet."
+
+[[legal.privacy_items]]
+title = "Se over det du kobler til."
+body = "Når du kobler til e-post, sosiale medier eller andre kontoer, bruk et øyeblikk på å se hvilken tilgang du gir — og fjern det du ikke lenger bruker."
 
 
 [misc]

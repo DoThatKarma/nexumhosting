@@ -27,6 +27,7 @@
       <article class="theme-block">
         <h3>{{ d.title }}</h3>
         <p>{{ d.body }}</p>
+        {% if d.body2 %}<p>{{ d.body2 }}</p>{% endif %}
         {% if d.cmp_light_src %}
         <figure class="cmp-wrap">
           <div class="cmp-frame">

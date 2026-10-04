@@ -10,10 +10,10 @@ agent_og_description = "Meet Agent Zero: a personal AI worker with a real Linux 
 site_name = "Nexum Hosting"
 home_title = "Nexum Hosting — Dedicated Agent Zero instances on *.nxm.nu"
 home_description = "Your own hosted AI agent in a fully isolated environment. Automated provisioning, private networking, pay with Vipps, Klarna or card."
-terms_title = "Terms of Service — Nexum Hosting (draft)"
-terms_description = "Terms of service for Nexum Hosting. Draft — not legally binding."
-privacy_title = "Privacy — Nexum Hosting (draft)"
-privacy_description = "Privacy statement for Nexum Hosting. Draft — not legally binding."
+terms_title = "Terms of Service — Nexum Hosting"
+terms_description = "The Terms of Use for Nexum Hosting — in plain language."
+privacy_title = "Privacy — Nexum Hosting"
+privacy_description = "The privacy policy of Nexum Hosting — in plain language."
 lang_switch = "Norsk"
 
 [links]
@@ -53,8 +53,8 @@ see_plans = "See plans and pricing"
 more_questions = "More questions? Check the FAQ"
 more_features = "More about what the agent can do"
 more_how = "A deeper look at how it works"
-detail_title = "Under the hood — what your agent really gets"
-detail_intro = "The short version lives on the home page. Here is the full picture — including what truly sets an agent apart from a chatbot."
+detail_title = "Agent Zero's Neural network"
+detail_intro = "Here is the bigger picture. Including what truly sets an agent apart from a chatbot."
 resources_note = "If your agent needs extra raw power — say, 3D work in Blender or other heavy creative projects — the Professional plan is built exactly for that."
 dhow_title = "Each step, explained"
 dh1_body = "Pick Small, Medium or Large in the customer portal and pay with Vipps, Klarna or card. Your plan sets the agent's resource budget — upgrade or cancel anytime."
@@ -69,8 +69,9 @@ videos = []
 
 # Each theme is one [[agent.details]] block. Optional image keys (img_src, img_alt, img_caption) put a screenshot/gif directly under its theme — add them later to give a theme its image.
 [[agent.details]]
-title = "A real Linux machine — not a chat window"
-body = "Your agent gets its own private Linux environment in the cloud: a terminal, a file system and a full web browser. It can develop, test and run code and applications — not just talk about it. Write a script, run it, see the result, fix the bug and run it again. All of that work stays in place between your sessions."
+title = "A real Machine — not a chat window"
+body = "Your agent gets its own private Linux computer environment in the cloud: a web UI, a terminal, a file system and a full web browser. It can develop, test, run and push code and applications — not just talk about it. Write a script, run it, see the result, fix the bug and run it again. Download your finished applications easily — or use cloud providers like Google to store your files! Did I mention it? Of course you can connect your email, social media and more."
+body2 = "Agent Zero is capable of being the support-bot for your business, and at the same time easy enough to help you learn how to use a computer!"
 img_src = "/img/agent-ui.png"
 img_alt = "Screenshot of agent zero working in its web interface"
 img_caption = "The agent plans, runs commands and installs what it needs — on its own."
@@ -106,11 +107,15 @@ title = "Start from your own GitHub projects"
 body = "When you start a new project, you can pick a public GitHub repository — or connect your private GitHub with your own login — and it is cloned into your project folder, ready to work on. Find an open-source project you want to change and make your own custom version. The repository's license applies when you change and share — your agent can help you check what it allows. Be your own software developer!"
 
 [[agent.details]]
-title = "It builds its own tools — safely"
-body = "When your agent is missing a tool, it can build one itself — or browse a hub of 100+ community plugins and add new abilities: document handling, integrations and much more. New tools go through a safety check and must be approved before they can be used. You get an assistant that grows with your needs, without opening the door to strangers."
+title = "Builds its own tools and skills"
+body = "When your agent is missing a tool, it can build one itself — or browse hundreds of community plugins and add new amazing abilities, like \"NeuralMind\" for persistent codebase memory, or \"Parallel Swarm\" to run multiple agents in parallel with fan-out/fan-in execution that lets agents share findings mid-execution. \"AutoResearch\" is an autonomous code-optimization experiment loop: it generates hypotheses, edits code, runs benchmarks, evaluates results and iterates until convergence! Then there is Dreaming, document handling, integrations and much more — and these are just some of the tools available. You can easily bring tools to any agent by telling Agent Zero to make it compatible. Plugins get a safety check that runs a full security scan of both new and old plugins! You get an assistant that grows with your needs, without opening the door to strangers."
 img_src = "/img/plugin-hub-browse.png"
 img_alt = "Screenshot of the plugin hub with community plugins"
 img_caption = "The plugin hub: browse 100+ community plugins and add new abilities whenever you need them."
+
+[[agent.details]]
+title = "Multimodal agent"
+body = "Agent Zero uses multiple models to be both more cost-efficient and faster. You choose one main reasoning model — the \"big brain\" that organizes everything — and a smaller, faster utility model that handles tool calls, memory consolidation, web search and more. That saves a lot of API tokens! And if your reasoning and utility models have no vision — and you do not want the value-versus-vision tradeoff — you can preset a separate vision model that steps in whenever a task needs to see. This multimodal framework is what makes Agent Zero truly unique — and revolutionary!"
 
 [[agent.details]]
 title = "It gets smarter the more you use it"
@@ -118,7 +123,7 @@ body = "Your agent remembers what matters. As you work together, the long and un
 
 [[agent.details]]
 title = "Branch a conversation from any point"
-body = "Whenever you want, you can split the conversation: pick any earlier point in the chat and press a button under the message — a new branch of the conversation grows from there. Explore a different idea without losing the original, and keep both."
+body = "Whenever you want, you can split the conversation: pick any earlier point in the chat and press a button under the message — a new branch of the conversation grows from there. Explore a different idea of what AI can be — and keep your memories, history and money for yourself."
 
 [[agent.details]]
 title = "Time travel for everything it does"
@@ -285,7 +290,6 @@ telegram_group_label = "Telegram group"
 telegram_dm_label = "@NexumBjorn"
 
 [legal]
-draft_banner = "DRAFT — not legally binding. Final text will be prepared with a lawyer before sales start."
 terms_h = "Terms of Use"
 terms_intro = "Nexum Hosting gives you a personal AI agent in the cloud, from $16 a month. These terms set out what you can expect from us and what we expect from you — in plain language, promising only what we can deliver. By using the service, you accept the terms below."
 privacy_h = "Privacy"
@@ -317,6 +321,14 @@ body = "We provide the service in good faith and expect the same from you. Delib
 title = "Keep your own backups."
 body = "We do what we can to look after your data, but keeping prices this low means we cannot back up as often as we would like. Back up important code and files regularly."
 
+[[legal.terms_items]]
+title = "Keep your login personal."
+body = "Your account and password are yours alone. Sharing access makes it harder for us to keep your agent safe — and you are responsible for what happens through your account."
+
+[[legal.terms_items]]
+title = "Give your agent only the access it needs."
+body = "Connect just the tools, repos and accounts a task requires. It is the easiest way to stay in control — and the smartest way to work with your agent."
+
 [[legal.privacy_items]]
 title = "We do not collect or sell customer data."
 body = "We do not build profiles and we do not sell anything on. The only data we handle is what it takes to run your account and your billing."
@@ -336,6 +348,14 @@ body = "We are firm believers in open source and encrypted applications — the 
 [[legal.privacy_items]]
 title = "Where we are heading."
 body = "We are working toward full, verifiable encryption from model to agent, so you do not have to take our word for it. This is a goal we are building toward — not a feature we offer today."
+
+[[legal.privacy_items]]
+title = "Share as little as you need to."
+body = "Your agent only needs what your task requires. The less you share, the less there is to protect — that is by design."
+
+[[legal.privacy_items]]
+title = "Review what you connect."
+body = "When you connect email, social media or other accounts, take a moment to check what access you are granting — and remove what you no longer use."
 
 
 [misc]
