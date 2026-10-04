@@ -520,3 +520,8 @@ html.dark .aw-word {
 .cookie-btn.primary { background: var(--accent); color: #04211f; border-color: var(--accent); font-weight: 600; }
 .cookie-btn:hover { filter: brightness(1.05); }
 html.dark .cookie-btn.primary { color: #050508; }
+
+/* Pull quote — agent page */
+.pull-quote { margin: 2.4rem 0 0; padding: 0.2rem 0 0.2rem 1.3rem; border-left: 3px solid var(--accent-dim); }
+.pull-quote p { margin: 0; color: var(--text-2); font-style: italic; }
+.pull-quote .quote-note { margin-top: 0.55rem; color: var(--text-muted); font-style: normal; font-size: 0.95rem; }
