@@ -1,0 +1,9 @@
+Contact: mailto:amplify-yelp-penny@duck.com
+Expires: 2031-09-09T16:41:00Z
+Encryption: https://nexumhosting.net/pgpnexum.txt
+Encryption: https://nexumhosting.net/pgpnexum.asc
+Acknowledgements: https://nexumhosting.net/terms.html
+Canonical: https://nexumhosting.net/.well-known/security.txt
+Hiring: https://t.me/+dyneo8fNnBFiNGM8
+Policy: https://nexumhosting.net/privacy
+Preferred-Languages: en, nb
