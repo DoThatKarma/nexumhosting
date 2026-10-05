@@ -180,6 +180,10 @@ def main():
                 "plans": plans if page == "index" else None,
                 "page_id": page,
             }
+            og_page = "agent" if kind == "agent" else "default"
+            og_name = "og-" + og_page + ("-no" if lang == "nb" else "") + ".png"
+            og_image = "/img/og/" + og_name if (DIST / ("img/og/" + og_name)).exists() else "/img/og/og-default.png"
+            ctx["og_image"] = og_image
             rel = self_url.lstrip("/")
             out = DIST / rel / "index.html" if page == "index" else DIST / rel
             out.parent.mkdir(parents=True, exist_ok=True)

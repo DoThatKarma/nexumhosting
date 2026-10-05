@@ -27,11 +27,11 @@ def json_ld_for(page, t, plans, site_base):
             "serviceType": "Hosted AI agent hosting (Agent Zero)",
             "name": "Hosted Agent Zero instance",
             "provider": {"@type": "Organization", "name": "Nexum Hosting", "url": site_base + "/"},
-                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication. A managed, safer alternative to a raw VPS.",
-                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication. A managed, safer alternative to a raw VPS.",
-                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication. A managed, safer alternative to a raw VPS.",
-                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication. A managed, safer alternative to a raw VPS.",
-                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication. A managed, safer alternative to a raw VPS.",
+                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication and a kill-switch for the web UI and domain. A managed, safer alternative to a raw VPS.",
+                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication and a kill-switch for the web UI and domain. A managed, safer alternative to a raw VPS.",
+                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication and a kill-switch for the web UI and domain. A managed, safer alternative to a raw VPS.",
+                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication and a kill-switch for the web UI and domain. A managed, safer alternative to a raw VPS.",
+                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication and a kill-switch for the web UI and domain. A managed, safer alternative to a raw VPS.",
             "areaServed": ["NO", "EU", "US"],
             "url": site_base + "/agent.html",
         }
@@ -148,7 +148,7 @@ def write_extras(meta, plans, t, pages, site_base, dist):
 3. Your agent goes live at username.nxm.nu, typically in 2-3 minutes.
 
 ## Key facts
-- Security: account access protected by two-factor authentication (2FA); each agent runs in an isolated, encrypted container on its own private network - the safer managed alternative to a raw VPS.
+- Security: account access protected by two-factor authentication (2FA); account access is protected by two-factor authentication (2FA) and each agent runs in an isolated, encrypted container with a kill-switch that keeps the web UI and domain locked until login - the safer managed alternative to a raw VPS.
 - Real Agent Zero in a strictly isolated environment: minimal system privileges, hard resource limits, a private encrypted network per agent, and automatic HTTPS on your own subdomain.
 - Plans are fixed tiers. 30% early-bird pricing for the first 1,000 customers.
 - Non-renewal: suspension after a short grace period, then cold storage for at least 3 months (reactivation possible) — never instant deletion.

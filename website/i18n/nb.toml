@@ -5,13 +5,13 @@
 
 [meta]
 agent_title = "Hva agenten din kan — Agent Zero-funksjoner | Nexum Hosting"
-agent_description = "Se hva en hostet Agent Zero-agent kan gjøre: kjøre kode på ekte Linux 24/7, jobbe i dokumenter, søke på nettet og bygge ferdigheter — med vektorminne. Tryggere enn en VPS - 2FA og isolert container."
+agent_description = "Se hva en hostet Agent Zero-agent kan gjøre: kjøre kode på ekte Linux 24/7, jobbe i dokumenter, søke på nettet og bygge ferdigheter — med vektorminne. Isolert container med 2FA og kill-switch for web UI og domene — tryggere enn å kjøre på en VPS."
 agent_og_title = "Agent Zero-funksjoner — se hva din hostede AI-agent kan"
 agent_og_description = "Ekte Linux-arbeidsflate, vektorminne, multimodale modeller og egen subdomene på nxm.nu — se hva Agent Zero-agenten din kan gjøre."
 agent_keywords = "agent zero funksjoner, agent zero hosting Norge, hostet AI-agent, hva kan en AI-agent gjøre, leie AI-agent, AI-agent med vektorminne, multimodal AI-agent, privat AI-agent"
 site_name = "Nexum Hosting"
 home_title = "Hostet AI-agent med Agent Zero — fra $16/mnd | Nexum"
-home_description = "Lei din egen AI-agent på en ekte Linux-maskin 24/7. Isolert og kryptert container med 2FA. Fra $16/mnd. Vipps, Klarna eller kort."
+home_description = "Lei din egen AI-agent på en ekte Linux-maskin 24/7. Isolert og kryptert container med 2FA og kill-switch. Fra $16/mnd. Vipps, Klarna eller kort."
 home_og_title = "Hostet AI-agent med Agent Zero — din personlige AI i skyen"
 home_og_description = "Din egen Agent Zero-instans: ekte Linux 24/7, isolerte containere, kryptert nettverk og egen subdomene. Fra $16/mnd — norskoperert, drift i EU."
 home_keywords = "AI agent hosting Norge, leie AI-agent, AI-agent vertstjeneste, agent zero hosting Norge, hostet AI-agent, AI-agent i skyen, privat AI-agent Norge, Agent Zero Norge, leie agent zero, AI-agent abonnement"
@@ -384,4 +384,4 @@ decline = "Avslå"
 
 [[faq.qa]]
 q = "Er en hostet AI-agent trygg?"
-a = "Ja. Agenten din kjører i en isolert, kryptert container på eget privat nettverk, bak tofaktorinnlogging. Ingen delt filsystem med andre kunder."
+a = "Ja. Agenten din kjører i en isolert, kryptert container på eget privat nettverk, bak tofaktorinnlogging — med en kill-switch som holder web UI og domene låst til du har logget inn. Ingen delt filsystem med andre kunder."
