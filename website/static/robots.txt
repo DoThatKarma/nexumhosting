@@ -25,3 +25,9 @@ Sitemap: https://nexumhosting.net/sitemap.xml
 # Domain history: Nexum Hosting (nexumhosting.net) was previously served at nxm.nu.
 # nxm.nu and www.nxm.nu 301-redirect here (path-preserving); *.nxm.nu agent subdomains
 # and billing.nxm.nu are unaffected and keep serving normally.
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /

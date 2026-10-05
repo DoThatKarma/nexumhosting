@@ -27,6 +27,11 @@ def json_ld_for(page, t, plans, site_base):
             "serviceType": "Hosted AI agent hosting (Agent Zero)",
             "name": "Hosted Agent Zero instance",
             "provider": {"@type": "Organization", "name": "Nexum Hosting", "url": site_base + "/"},
+                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication. A managed, safer alternative to a raw VPS.",
+                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication. A managed, safer alternative to a raw VPS.",
+                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication. A managed, safer alternative to a raw VPS.",
+                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication. A managed, safer alternative to a raw VPS.",
+                "description": "Hosted Agent Zero instance on a real Linux machine 24/7 - isolated encrypted container with two-factor authentication. A managed, safer alternative to a raw VPS.",
             "areaServed": ["NO", "EU", "US"],
             "url": site_base + "/agent.html",
         }
@@ -90,6 +95,10 @@ def json_ld_for(page, t, plans, site_base):
     return json.dumps(data).replace("</", r"<\/")
 
 
+import datetime
+
+from datetime import date
+
 def write_extras(meta, plans, t, pages, site_base, dist):
     """Emit sitemap.xml, llms.txt, llms-full.txt from catalog + i18n passed in."""
     urls = []
@@ -99,12 +108,14 @@ def write_extras(meta, plans, t, pages, site_base, dist):
         urls.append(
             "  <url>\n"
             f"    <loc>{en}</loc>\n"
+            f"    <lastmod>{date.today().isoformat()}</lastmod>\n"
             f'    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>\n'
             f'    <xhtml:link rel="alternate" hreflang="nb" href="{nb}"/>\n'
             f'    <xhtml:link rel="alternate" hreflang="x-default" href="{en}"/>\n'
             "  </url>\n"
             "  <url>\n"
             f"    <loc>{nb}</loc>\n"
+            f"    <lastmod>{date.today().isoformat()}</lastmod>\n"
             f'    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>\n'
             f'    <xhtml:link rel="alternate" hreflang="nb" href="{nb}"/>\n'
             f'    <xhtml:link rel="alternate" hreflang="x-default" href="{en}"/>\n'
@@ -137,6 +148,7 @@ def write_extras(meta, plans, t, pages, site_base, dist):
 3. Your agent goes live at username.nxm.nu, typically in 2-3 minutes.
 
 ## Key facts
+- Security: account access protected by two-factor authentication (2FA); each agent runs in an isolated, encrypted container on its own private network - the safer managed alternative to a raw VPS.
 - Real Agent Zero in a strictly isolated environment: minimal system privileges, hard resource limits, a private encrypted network per agent, and automatic HTTPS on your own subdomain.
 - Plans are fixed tiers. 30% early-bird pricing for the first 1,000 customers.
 - Non-renewal: suspension after a short grace period, then cold storage for at least 3 months (reactivation possible) — never instant deletion.
@@ -145,7 +157,7 @@ def write_extras(meta, plans, t, pages, site_base, dist):
 ## What this service is called
 - EN: hosted AI agent, managed Agent Zero hosting, AI agent hosting, host your own AI agent
 - NB (Norwegian): AI-agent vertstjeneste, hostet AI-agent, leie AI-agent, agent zero hosting Norge
-- Audience: individuals and teams who want a personal Agent Zero agent without running their own server. Site languages: Norwegian (/) and English (/en/).
+- Audience: individuals and teams who want a personal Agent Zero agent without running their own server. Site languages: English (/) and Norwegian (/nb/).
 
 ## Domain history
 - nexumhosting.net is the canonical domain of Nexum Hosting. The service was previously served at nxm.nu; nxm.nu and www.nxm.nu redirect here permanently (HTTP 301, path-preserving).

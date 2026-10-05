@@ -5,16 +5,16 @@
 
 [meta]
 agent_title = "Agent Zero Features — See What Your AI Agent Can Do | Nexum"
-agent_description = "See what a hosted Agent Zero agent can do: real Linux 24/7, web browsing, documents, coding and skills that grow — with vector memory and demo clips."
+agent_description = "See what a hosted Agent Zero agent can do: real Linux 24/7, web browsing, documents, coding and skills that grow — with vector memory and demo clips. Safer than a VPS - 2FA and an isolated container."
 agent_og_title = "Agent Zero features — see what your hosted AI agent can do"
 agent_keywords = "agent zero features, agent zero hosting, hosted agent zero, what can an AI agent do, agent zero self-hosted alternative, multimodal AI agent, AI-agent med vektorminne, agent zero funksjoner, leie AI-agent"
 agent_og_description = "A real Linux workspace, vector memory, multimodal models and your own subdomain — see what your hosted Agent Zero agent can do."
 site_name = "Nexum Hosting"
 home_title = "Hosted Agent Zero — Your AI Agent, Ready in Minutes | Nexum"
-home_description = "Rent your own hosted AI agent powered by Agent Zero: a real Linux machine, isolated containers and encrypted networks — from $16/month, Vipps or Klarna."
+home_description = "Your own hosted AI agent on a real Linux machine 24/7. Isolated, encrypted container with 2FA. From $16/month. Vipps, Klarna or card."
 home_og_title = "Hosted Agent Zero — your personal AI agent in the cloud | Nexum"
 home_og_description = "Your own Agent Zero instance: real Linux 24/7, isolated containers, encrypted per-agent network and your own subdomain. From $16/month — 30% early bird."
-home_keywords = "AI agent hosting, hosted AI agent, agent zero hosting, host your own AI agent, hosted agent zero, personal AI agent hosting, AI-agent vertstjeneste, AI agent hosting Norge, leie AI-agent, hostet AI-agent"
+home_keywords = "secure AI agent hosting, managed AI agent hosting, AI agent hosting, hosted AI agent, agent zero hosting, host your own AI agent, hosted agent zero, personal AI agent hosting, AI-agent vertstjeneste, AI agent hosting Norge, leie AI-agent, hostet AI-agent"
 terms_title = "Terms of Service — Nexum Hosting"
 terms_description = "The Terms of Use for Nexum Hosting — in plain language."
 privacy_title = "Privacy — Nexum Hosting"
@@ -381,3 +381,7 @@ notice = "We don’t use tracking cookies — your browser only stores small loc
 link_label = "Privacy"
 accept = "OK"
 decline = "Decline"
+
+[[faq.qa]]
+q = "Is a hosted AI agent secure?"
+a = "Yes. Your agent runs in an isolated, encrypted container on its own private network, behind two-factor authentication. No shared filesystem with other customers."
