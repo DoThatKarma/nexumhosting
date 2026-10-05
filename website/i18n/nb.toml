@@ -88,8 +88,8 @@ cmp_aria = "Sammenlign mørk og lys modus"
 cmp_caption = "Samme grensesnitt i begge temaer — dra i slideren for å sammenligne."
 
 [[agent.details]]
-title = "Jobb i ekte dokumenter — og skriv sammen med den"
-body = "Agenten jobber side om side med deg i ekte dokumenter — tekster, regneark og presentasjoner — i stedet for at arbeidet forsvinner i chatten. Be den lage et utkast i det åpne dokumentet og se teksten dukke opp, tegn for tegn — mens du selv skriver videre i en annen seksjon. Dine redigeringer og agentens er likeverdige operasjoner i samme dokument. Planer, huskelister, møtereferater, overleveringer — alt som fortjener å leve som et dokument, ikke som chathistorikk. Og den bruker nettleseren sin som verktøy: lese sider, fylle ut skjemaer og hente strukturert informasjon ut av nettsider."
+title = "Jobb med ekte dokumenter — og skriv sammen med den"
+body = "Agenten jobber side om side med deg i dokumenter, tekster, regneark og presentasjoner — i stedet for å ty til en nettside for hjelp med hvordan det gjøres. Be den lage et utkast i det åpne dokumentet og se teksten dukke opp i den delte konteksten, mens du selv jobber videre i en annen seksjon. Du og agenten lærer å jobbe sammen, i de samme dokumentene. Lag planer, huskelister, møtereferater, overleveringer — alt du kan gjøre på en datamaskin, kan agenten gjøre! Den har sin egen dedikerte søkemotor, aka SearXNG, som den bruker til å finne informasjon, spørre dokumenter og mer. Og den kan også bruke Chromium-nettleseren sin (Playwright): så du kan se hvordan nettsiden din ser ut, fylle ut komplekse skjemaer på nett — uansett hva du gjør, er du dekket! Vil du se Python-applikasjonen du jobber på sammen med agenten? Aktiver pluginet og koble til skrivebordet med WebSocket. (FYI: Husk at jo mer du bruker minne og prosesser, jo flere ressurser trenger du)"
 img_src = "/img/markdown-editor.gif"
 img_alt = "Animert klipp: agenten og brukeren skriver i samme markdown-dokument"
 img_caption = "Cowork i dokumenter: agenten skriver i samme dokument som du har åpent — dens endringer og dine er likeverdige."
@@ -102,8 +102,8 @@ img_alt = "Animert klipp: agenten bruker verktøy på maskinen til brukeren"
 img_caption = "Utvid til din egen maskin: når du tillater det, kan agenten nå verktøyene der du er."
 
 [[agent.details]]
-title = "Start fra dine egne GitHub-prosjekter"
-body = "Starter du et nytt prosjekt, kan du velge et offentlig GitHub-repo — eller koble til ditt private GitHub med din egen innlogging — så klones det inn i prosjektmappen din, klart til å jobbe med. Finn et åpen kildekode-prosjekt du vil endre på, og lag din egen tilpassede versjon. Repoets lisens gjelder når du endrer og deler — agenten kan hjelpe deg å sjekke hva den tillater. Bli din egen programvareutvikler!"
+title = "Bli din egen programvareutvikler"
+body = "Når du starter et nytt prosjekt, kan du velge et offentlig GitHub-repo — eller koble til ditt private repo med din egen git-innlogging — så klones det rett inn i prosjektmappen din, klart til å jobbe med. Finn et åpen kildekode-prosjekt du vil jobbe med, og lag din egen tilpassede versjon av programvaren — skreddersydd til dine behov!"
 
 [[agent.details]]
 title = "Bygger sine egne verktøy og ferdigheter"
@@ -132,16 +132,19 @@ img_alt = "Skjermbilde som viser versjonshistorikk og angring av agentarbeid"
 img_caption = "Versjonshistorikk: se hva som endret seg, sammenlign og rull tilbake når du vil."
 
 [[agent.details]]
-title = "Velg mellom hundrevis av AI-modeller — med pseudonymitet"
-body = "Agenten din kan velge mellom hundrevis av modeller — fra sivkre arbeidshester til de kraftigste frontmodellene — og du finner de som passer best til det du gjør. Den er multi-modell av design: en sterk modell kan ta seg av resonnering og planlegging, mens effektive modeller håndterer minnekonsolidering, verktøykall og kjøring av kommandoer. Arbeidsdelingen sparer en god del tokens sammenlignet med å kjøre alt på én dyr modell — uten å gi fra deg noen kapabilitet. Personvern er fortsatt en del av designet: vi sender kun det oppgaven trenger — navnet og kontaktopplysningene dine følger ikke med, leverandørene møter bare et pseudonym. Det gjør det vanskeligere å spore deg som person, og du er aldri låst til én leverandør."
+title = "Velg mellom hundrevis av LLM-er — bruk den med pseudonymitet"
+body = "Hundrevis av modeller er ved fingertuppene dine — fra lette arbeidshester til tunge frontmodeller til 50 dollar per million tokens! Du velger de du vil. Vi låser deg ikke til noen modell, men vi gir sterke anbefalinger og forhåndsinnstillinger som gjør det enkelt å bruke billige, men sterke modeller! Agenten er også multi-modell av design: en sterkere modell håndterer som standard resonnering, planlegging og orkestrering, mens mindre, mer effektive modeller tar seg av minnekonsolidering, verktøykall, skriving av kommandoer og søk på internett. Å fordele arbeidet mellom en resonneringsmodell og en bruksmodell sparer en god del tokens — uten å gi fra deg noen kapabilitet (du vinner faktisk kvalitet og fart)."
+body2 = "Personvern er fortsatt i fokus for oss: vi lagrer bare det som trengs — navnet og kontaktopplysningene dine følger ikke med, eller blir sendt videre! Det er kun vi som kommuniserer med leverandørene (vi leter etter gode API-token-avtaler for brukerne våre). Vi overvåker hver måned hvilke leverandører som gir best verdi målt mot stabilitet! Og siden vi ikke deler hvem brukerne våre er med leverandørene, blir det vanskeligere å spore deg som person — og du er aldri låst til én leverandør."
 
 [[agent.details]]
 title = "Flere agenter som jobber sammen"
-body = "Store oppgaver deles opp: agenten din kan delegere deloppgaver — research, koding, analyse — til egne hjelpe-agenter og samle resultatene når de er ferdige. Du styrer hoved-agenten; arbeidet skjer i parallell."
+body = "Store oppgaver deles opp: agenten din kan delegere oppgaver — research, koding og analyse — til underordnede agenter som jobber parallell (sett i gang så mange du vil) og samler resultatene når de er ferdige. Du styrer flyten, optimerer arbeidsflyten og lager dine egne tilpassede prompter og tilbakemeldingssløyfer, slik at agenten er så smart som mulig for så lite som mulig! (Eller du bruker bare et plugin fra noen andre som har mer tid enn deg.) Uansett er det gratis — det er åpen kildekode :)"
 
 [[agent.details]]
-title = "Isolert av design"
-body = "Din agent kjører i et eget avskjermet miljø med kun de ressursene den trenger. Den er atskilt fra andre kunders agenter, og du bestemmer hvem som har tilgang."
+title = "Åpent av design. Skjermet for deg!"
+body = "Agenten din kjører i sitt eget skjermede miljø med tilgang til bare det den trenger. Den er adskilt på sitt eget krypterte nettverk, og du bestemmer hvem som får tilgang til agenten. Vi har implementert 2FA, så du kan være trygg på at ingen bryter seg inn i orkestrator-agenten din — den som styrer YouTube-imperiet ditt eller supportbotene for bedriften din. Du skal føle deg trygg! Det er misjonen min — og å gjøre det billig."
+body2 = "Trenger agenten din flere ressurser, er ressursgrensene ikke hugget i stein! Du har høyere burst tilgjengelig, og serveren har automatisk lastbalansering som gir deg flere ressurser når de er ledige. Trenger du enda mer sikkerhet eller dedikert kraft — si for tunge 3D-arbeid i Blender eller lignende prosjekter — er Professional-planen for deg: få eget domene, tilkobling gjennom personlig virtuelt nettverk (VPN) som vi leverer, eller en 100 % dedikert server av sikkerhetshensyn — eller hvis du vil ha et team av agenter på én server. Egendefinerte servere provisjoneres innen 24–48 timer."
+body3 = "*Vanlige servere fra Small til Large på nxm.nu står klare i løpet av minutter! (Så lenge vi ikke er utsolgt!)"
 
 [[agent.usecases]]
 title = "Skriving og redigering"

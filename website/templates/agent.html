@@ -28,6 +28,7 @@
         <h3>{{ d.title }}</h3>
         <p>{{ d.body }}</p>
         {% if d.body2 %}<p>{{ d.body2 }}</p>{% endif %}
+        {% if d.body3 %}<p class="muted"><small>{{ d.body3 }}</small></p>{% endif %}
         {% if d.cmp_light_src %}
         <figure class="cmp-wrap">
           <div class="cmp-frame">
