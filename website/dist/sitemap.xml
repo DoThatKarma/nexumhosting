@@ -1,59 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nexumhosting.net/</loc>
     <lastmod>2026-10-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/"/>
-    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/"/>
   </url>
   <url>
     <loc>https://nexumhosting.net/nb/</loc>
     <lastmod>2026-10-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/"/>
-    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/"/>
   </url>
   <url>
     <loc>https://nexumhosting.net/agent</loc>
     <lastmod>2026-10-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/agent"/>
-    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/agent"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/agent"/>
   </url>
   <url>
     <loc>https://nexumhosting.net/nb/agent</loc>
     <lastmod>2026-10-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/agent"/>
-    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/agent"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/agent"/>
   </url>
   <url>
     <loc>https://nexumhosting.net/terms</loc>
     <lastmod>2026-10-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/terms"/>
-    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/terms"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/terms"/>
   </url>
   <url>
     <loc>https://nexumhosting.net/nb/terms</loc>
     <lastmod>2026-10-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/terms"/>
-    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/terms"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/terms"/>
   </url>
   <url>
     <loc>https://nexumhosting.net/privacy</loc>
     <lastmod>2026-10-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/privacy"/>
-    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/privacy"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/privacy"/>
   </url>
   <url>
     <loc>https://nexumhosting.net/nb/privacy</loc>
     <lastmod>2026-10-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nexumhosting.net/privacy"/>
-    <xhtml:link rel="alternate" hreflang="nb" href="https://nexumhosting.net/nb/privacy"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexumhosting.net/privacy"/>
   </url>
 </urlset>

@@ -109,22 +109,15 @@ def write_extras(meta, plans, t, pages, site_base, dist):
             "  <url>\n"
             f"    <loc>{en}</loc>\n"
             f"    <lastmod>{date.today().isoformat()}</lastmod>\n"
-            f'    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>\n'
-            f'    <xhtml:link rel="alternate" hreflang="nb" href="{nb}"/>\n'
-            f'    <xhtml:link rel="alternate" hreflang="x-default" href="{en}"/>\n'
             "  </url>\n"
             "  <url>\n"
             f"    <loc>{nb}</loc>\n"
             f"    <lastmod>{date.today().isoformat()}</lastmod>\n"
-            f'    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>\n'
-            f'    <xhtml:link rel="alternate" hreflang="nb" href="{nb}"/>\n'
-            f'    <xhtml:link rel="alternate" hreflang="x-default" href="{en}"/>\n'
             "  </url>"
         )
     sitemap = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
-        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "\n".join(urls)
         + "\n</urlset>\n"
     )
