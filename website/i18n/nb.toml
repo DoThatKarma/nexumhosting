@@ -4,11 +4,17 @@
 # =============================================================================
 
 [meta]
-agent_title = "Agenten — se hva den kan | Nexum Hosting"
-agent_description = "Møt Nexum-agenten din: en personlig AI-arbeider med ekte Linux-arbeidsflate, tilgjengelig fra nettleseren. Skjermbilder og demoklipp inne."
+agent_title = "Hva agenten din kan — Agent Zero-funksjoner | Nexum Hosting"
+agent_description = "Se hva en hostet Agent Zero-agent kan gjøre: kjøre kode på ekte Linux 24/7, jobbe i dokumenter, søke på nettet og bygge ferdigheter — med vektorminne."
+agent_og_title = "Agent Zero-funksjoner — se hva din hostede AI-agent kan"
+agent_og_description = "Ekte Linux-arbeidsflate, vektorminne, multimodale modeller og egen subdomene på nxm.nu — se hva Agent Zero-agenten din kan gjøre."
+agent_keywords = "agent zero funksjoner, agent zero hosting Norge, hostet AI-agent, hva kan en AI-agent gjøre, leie AI-agent, AI-agent med vektorminne, multimodal AI-agent, privat AI-agent"
 site_name = "Nexum Hosting"
-home_title = "Nexum Hosting — Dedikerte Agent Zero-instanser på *.nxm.nu"
-home_description = "Din egen hostede AI-agent i et fullt isolert miljø. Automatisk provisjonering, privat nettverksisolasjon, betal med Vipps, Klarna eller kort."
+home_title = "Hostet AI-agent med Agent Zero — fra $16/mnd | Nexum"
+home_description = "Lei din egen AI-agent drevet av Agent Zero: ekte Linux-maskin 24/7, isolerte containere og kryptert nettverk — fra $16/mnd med Vipps eller Klarna."
+home_og_title = "Hostet AI-agent med Agent Zero — din personlige AI i skyen"
+home_og_description = "Din egen Agent Zero-instans: ekte Linux 24/7, isolerte containere, kryptert nettverk og egen subdomene. Fra $16/mnd — norskoperert, drift i EU."
+home_keywords = "AI agent hosting Norge, leie AI-agent, AI-agent vertstjeneste, agent zero hosting Norge, hostet AI-agent, AI-agent i skyen, privat AI-agent Norge, Agent Zero Norge, leie agent zero, AI-agent abonnement"
 terms_title = "Bruksvilkår — Nexum Hosting"
 terms_description = "Bruksvilkårene for Nexum Hosting — i vanlig språk."
 privacy_title = "Personvern — Nexum Hosting"
@@ -280,6 +286,10 @@ a = "Du får varsler før forfall. Uteblir betalingen, suspenderes agenten etter
 q = "Hva får jeg med Professional?"
 id = "pro-faq"
 a = "Professional er vår tilpassede plan for bedrifter, team og profesjonelle brukere. Du får samme ressurser som Large — men med høyere prioritet på ressurser, slik at agenten din beholder sin del selv når en node er travel. Du kan bruke ditt eget domene i stedet for brukernavn.nxm.nu, og for maksimal sikkerhet kan vi begrense tilgangen slik at agenten kun nås via ditt eget private virtuelle nettverk — ingenting eksponeres offentlig i det hele tatt. Du får også tettere og mer personlig support. Trenger du mer, setter vi opp en dedikert server kun for deg — enkelt-tenant, med plass til flere agenter slik at teammedlemmer eller brukere med høye behov også kan ha hver sin agent. Oppsett gjøres innen 24-48 timer. Professional koster fra $70/mnd (opp mot rundt $300/mnd avhengig av behov) med $20 oppsettgebyr; dedikert server har $50 oppsettgebyr i tillegg til server- og domenekostnader. Interessert? Send e-post til bjorn@nxai.no eller meld @NexumBjorn på Telegram (t.me/NexumBjorn) for et tilbud."
+[[faq.qa]]
+q = "Kan jeg leie min egen AI-agent?"
+a = "Ja. Nexum Hosting kjører din egen Agent Zero-instans på en ekte Linux-maskin i en isolert container med kryptert nettverk — med egen subdomene, fra $16/mnd. Den er typisk i drift i løpet av få minutter etter verifisert betaling."
+
 [footer]
 tagline = "Hostede AI-agenter, klare på minutter."
 product = "Produkt"

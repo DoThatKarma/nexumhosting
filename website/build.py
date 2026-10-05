@@ -154,6 +154,8 @@ def main():
             title = getattr(t.meta, f"{kind}_title")
             description = getattr(t.meta, f"{kind}_description")
             og_description = getattr(t.meta, f"{kind}_og_description", None) or description
+            og_title = getattr(t.meta, f"{kind}_og_title", None) or title
+            keywords = getattr(t.meta, f"{kind}_keywords", None) or ""
             page_home = "" if page == "index" else f"{page}.html"
             ctx = {
                 "t": t,
@@ -162,8 +164,10 @@ def main():
                 "page_home": page_home,
                 "title": title,
                 "description": description,
+                "og_title": og_title,
+                "keywords": keywords,
                 "og_description": og_description,
-                "alternates": [(alt_lang, alt_url)],
+                "alternates": [(lang, SITE_BASE + self_url), (alt_lang, alt_url)],
                 "xdefault": en_url,   # English root = default per CEO decision 2026-09-07
                 "lang_alt_url": alt_url,
                 "alt_lang": alt_lang,

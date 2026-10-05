@@ -18,6 +18,11 @@
 - Non-renewal: suspension after a short grace period, then cold storage for at least 3 months (reactivation possible) — never instant deletion.
 - Professional managed tier from $70/mo: same as Large + resource priority, custom domain, optional private-network-only access, optional dedicated server ($50 setup). Contact @NexumBjorn.
 
+## What this service is called
+- EN: hosted AI agent, managed Agent Zero hosting, AI agent hosting, host your own AI agent
+- NB (Norwegian): AI-agent vertstjeneste, hostet AI-agent, leie AI-agent, agent zero hosting Norge
+- Audience: individuals and teams who want a personal Agent Zero agent without running their own server. Site languages: Norwegian (/) and English (/en/).
+
 ## Domain history
 - nexumhosting.net is the canonical domain of Nexum Hosting. The service was previously served at nxm.nu; nxm.nu and www.nxm.nu redirect here permanently (HTTP 301, path-preserving).
 - Agent instances live at username.nxm.nu and the client area at billing.nxm.nu — those subdomains are NOT redirected and keep working.
@@ -26,8 +31,8 @@
 ## Links
 - [Pricing & features](https://nexumhosting.net/)
 - [Client area / ordering](https://billing.nxm.nu)
-- [Terms](https://nexumhosting.net/terms.html) (draft)
-- [Privacy](https://nexumhosting.net/privacy.html) (draft)
+- [Terms](https://nexumhosting.net/terms.html)
+- [Privacy](https://nexumhosting.net/privacy.html)
 - [Telegram community](https://t.me/+dyneo8fNnBFiNGM8)
 
 ## Full FAQ
@@ -50,3 +55,5 @@ Q: What happens if I don't renew?
 A: You get reminders before the due date. If payment fails, your agent is suspended after a short grace period — it is never deleted right away. After suspension your data moves to cold storage, where it is kept for at least 3 months offline unless you ask us to delete it. Returning customers can reactivate their agent. Contact us to rescue or restore your files.
 Q: What do I get with Professional?
 A: Professional is our custom tier for businesses, teams and power users. You get the same resources as Large — with higher priority on resources, so your agent keeps its fair share even when a node is busy. You can use your own custom domain instead of username.nxm.nu, and for maximum security we can restrict access so your agent is only reachable through your own private virtual network — nothing exposed publicly at all. You also get closer, more personal support. Need more? We can set up a dedicated server just for you — single-tenant, with room for several agents so team members or users with high needs can each have their own. Setup is completed within 24-48 hours. Professional runs from $70/mo (up to around $300/mo depending on requirements) with a $20 setup fee; the dedicated server option carries a $50 setup fee plus server and domain costs. Interested? Email bjorn@nxai.no or message @NexumBjorn on Telegram (t.me/NexumBjorn) for a quote.
+Q: Can I host my own AI agent without a server?
+A: Yes. Nexum Hosting runs your own Agent Zero instance on a real Linux machine in an isolated container with an encrypted per-agent network — you get your own subdomain, from $16/month. It typically goes live within minutes of verified payment.

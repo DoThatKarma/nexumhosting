@@ -4,12 +4,17 @@
 # =============================================================================
 
 [meta]
-agent_title = "The Agent — see what it can do | Nexum Hosting"
-agent_description = "Meet your Agent: a personal AI worker with a real Linux workspace, reachable from your browser. Screenshots and demo clips inside."
-agent_og_description = "Meet Agent Zero: a personal AI worker with a real Linux workspace, reachable from your browser. Screenshots and demo clips inside."
+agent_title = "Agent Zero Features — See What Your AI Agent Can Do | Nexum"
+agent_description = "See what a hosted Agent Zero agent can do: real Linux 24/7, web browsing, documents, coding and skills that grow — with vector memory and demo clips."
+agent_og_title = "Agent Zero features — see what your hosted AI agent can do"
+agent_keywords = "agent zero features, agent zero hosting, hosted agent zero, what can an AI agent do, agent zero self-hosted alternative, multimodal AI agent, AI-agent med vektorminne, agent zero funksjoner, leie AI-agent"
+agent_og_description = "A real Linux workspace, vector memory, multimodal models and your own subdomain — see what your hosted Agent Zero agent can do."
 site_name = "Nexum Hosting"
-home_title = "Nexum Hosting — Dedicated Agent Zero instances on *.nxm.nu"
-home_description = "Your own hosted AI agent in a fully isolated environment. Automated provisioning, private networking, pay with Vipps, Klarna or card."
+home_title = "Hosted Agent Zero — Your AI Agent, Ready in Minutes | Nexum"
+home_description = "Rent your own hosted AI agent powered by Agent Zero: a real Linux machine, isolated containers and encrypted networks — from $16/month, Vipps or Klarna."
+home_og_title = "Hosted Agent Zero — your personal AI agent in the cloud | Nexum"
+home_og_description = "Your own Agent Zero instance: real Linux 24/7, isolated containers, encrypted per-agent network and your own subdomain. From $16/month — 30% early bird."
+home_keywords = "AI agent hosting, hosted AI agent, agent zero hosting, host your own AI agent, hosted agent zero, personal AI agent hosting, AI-agent vertstjeneste, AI agent hosting Norge, leie AI-agent, hostet AI-agent"
 terms_title = "Terms of Service — Nexum Hosting"
 terms_description = "The Terms of Use for Nexum Hosting — in plain language."
 privacy_title = "Privacy — Nexum Hosting"
@@ -281,6 +286,10 @@ a = "You get reminders before the due date. If payment fails, your agent is susp
 q = "What do I get with Professional?"
 id = "pro-faq"
 a = "Professional is our custom tier for businesses, teams and power users. You get the same resources as Large — with higher priority on resources, so your agent keeps its fair share even when a node is busy. You can use your own custom domain instead of username.nxm.nu, and for maximum security we can restrict access so your agent is only reachable through your own private virtual network — nothing exposed publicly at all. You also get closer, more personal support. Need more? We can set up a dedicated server just for you — single-tenant, with room for several agents so team members or users with high needs can each have their own. Setup is completed within 24-48 hours. Professional runs from $70/mo (up to around $300/mo depending on requirements) with a $20 setup fee; the dedicated server option carries a $50 setup fee plus server and domain costs. Interested? Email bjorn@nxai.no or message @NexumBjorn on Telegram (t.me/NexumBjorn) for a quote."
+[[faq.qa]]
+q = "Can I host my own AI agent without a server?"
+a = "Yes. Nexum Hosting runs your own Agent Zero instance on a real Linux machine in an isolated container with an encrypted per-agent network — you get your own subdomain, from $16/month. It typically goes live within minutes of verified payment."
+
 [footer]
 tagline = "Hosted AI agents, ready in minutes."
 product = "Product"

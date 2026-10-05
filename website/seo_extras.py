@@ -20,6 +20,18 @@ import sys
 def json_ld_for(page, t, plans, site_base):
     """JSON-LD graph (Organization + FAQPage + Product offers) for the index
     page, built from catalog rows + i18n passed in by build.py."""
+    if page == "agent":
+        data = {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "serviceType": "Hosted AI agent hosting (Agent Zero)",
+            "name": "Hosted Agent Zero instance",
+            "provider": {"@type": "Organization", "name": "Nexum Hosting", "url": site_base + "/"},
+            "areaServed": ["NO", "EU", "US"],
+            "url": site_base + "/agent.html",
+        }
+        return json.dumps(data).replace("</", r"<\/")
+
     if page != "index":
         return ""
     rows = plans
@@ -30,7 +42,16 @@ def json_ld_for(page, t, plans, site_base):
                 "@type": "Organization",
                 "name": "Nexum Hosting",
                 "url": site_base + "/",
+                "logo": site_base + "/img/favicon.svg",
+                "slogan": "Hosted Agent Zero — your AI agent, ready in minutes",
+                "areaServed": ["NO", "EU", "US"],
                 "sameAs": [t.links.telegram_group, t.links.telegram_dm],
+            },
+            {
+                "@type": "WebSite",
+                "name": "Nexum Hosting",
+                "url": site_base + "/",
+                "inLanguage": ["en", "nb"],
             },
             {
                 "@type": "FAQPage",
@@ -59,6 +80,7 @@ def json_ld_for(page, t, plans, site_base):
                             f"{r['credit']} USD included agent credit"
                         ),
                         "url": site_base + "/#pricing",
+                        "availability": "https://schema.org/InStock",
                     }
                     for r in rows
                 ],
@@ -85,6 +107,7 @@ def write_extras(meta, plans, t, pages, site_base, dist):
             f"    <loc>{nb}</loc>\n"
             f'    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>\n'
             f'    <xhtml:link rel="alternate" hreflang="nb" href="{nb}"/>\n'
+            f'    <xhtml:link rel="alternate" hreflang="x-default" href="{en}"/>\n'
             "  </url>"
         )
     sitemap = (
@@ -119,6 +142,11 @@ def write_extras(meta, plans, t, pages, site_base, dist):
 - Non-renewal: suspension after a short grace period, then cold storage for at least 3 months (reactivation possible) — never instant deletion.
 - Professional managed tier from $70/mo: same as Large + resource priority, custom domain, optional private-network-only access, optional dedicated server ($50 setup). Contact @NexumBjorn.
 
+## What this service is called
+- EN: hosted AI agent, managed Agent Zero hosting, AI agent hosting, host your own AI agent
+- NB (Norwegian): AI-agent vertstjeneste, hostet AI-agent, leie AI-agent, agent zero hosting Norge
+- Audience: individuals and teams who want a personal Agent Zero agent without running their own server. Site languages: Norwegian (/) and English (/en/).
+
 ## Domain history
 - nexumhosting.net is the canonical domain of Nexum Hosting. The service was previously served at nxm.nu; nxm.nu and www.nxm.nu redirect here permanently (HTTP 301, path-preserving).
 - Agent instances live at username.nxm.nu and the client area at billing.nxm.nu — those subdomains are NOT redirected and keep working.
@@ -127,8 +155,8 @@ def write_extras(meta, plans, t, pages, site_base, dist):
 ## Links
 - [Pricing & features](https://nexumhosting.net/)
 - [Client area / ordering](https://billing.nxm.nu)
-- [Terms](https://nexumhosting.net/terms.html) (draft)
-- [Privacy](https://nexumhosting.net/privacy.html) (draft)
+- [Terms](https://nexumhosting.net/terms.html)
+- [Privacy](https://nexumhosting.net/privacy.html)
 - [Telegram community](https://t.me/+dyneo8fNnBFiNGM8)
 """
     (dist / "llms.txt").write_text(llms, encoding="utf-8")
