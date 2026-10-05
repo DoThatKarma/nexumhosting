@@ -147,6 +147,7 @@ def main():
             t = load_i18n(lang)
             prefix = PREFIX[lang]
             self_url = en_url if lang == "en" else nb_url
+            pretty_url = self_url[:-5] if self_url.endswith(".html") else self_url
             alt_lang = "nb" if lang == "en" else "en"
             alt_url = nb_url if lang == "en" else en_url
             kind = "home" if page == "index" else page
@@ -169,11 +170,11 @@ def main():
         "og_title": og_title,
                 "keywords": keywords,
                 "og_description": og_description,
-                "alternates": [(lang, SITE_BASE + self_url), (alt_lang, alt_url)],
-                "xdefault": en_url,   # English root = default per CEO decision 2026-09-07
+                "alternates": [(lang, SITE_BASE + pretty_url), (alt_lang, SITE_BASE + (alt_url[:-5] if alt_url.endswith(".html") else alt_url))],
+                "xdefault": SITE_BASE + (en_url[:-5] if en_url.endswith(".html") else en_url),   # English root = default per CEO decision 2026-09-07
                 "lang_alt_url": alt_url,
                 "alt_lang": alt_lang,
-                "canonical_url": SITE_BASE + self_url,
+                "canonical_url": SITE_BASE + pretty_url,
                 "noindex": not LAUNCHED,
                 "json_ld": ld,
                 "build_stamp": stamp,

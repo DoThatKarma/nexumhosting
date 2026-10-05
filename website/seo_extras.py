@@ -103,8 +103,8 @@ def write_extras(meta, plans, t, pages, site_base, dist):
     """Emit sitemap.xml, llms.txt, llms-full.txt from catalog + i18n passed in."""
     urls = []
     for page, (tpl, en_url, nb_url) in pages.items():
-        en = site_base + en_url
-        nb = site_base + nb_url
+        en = site_base + (en_url[:-5] if en_url.endswith(".html") else en_url)
+        nb = site_base + (nb_url[:-5] if nb_url.endswith(".html") else nb_url)
         urls.append(
             "  <url>\n"
             f"    <loc>{en}</loc>\n"
