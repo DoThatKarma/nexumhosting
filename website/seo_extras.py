@@ -70,10 +70,11 @@ def json_ld_for(page, t, plans, site_base):
                 ],
             },
             {
-                "@type": "Product",
+                "@type": "Service",
+                "serviceType": "AI agent hosting",
                 "name": "Hosted Agent Zero instance",
                 "description": t.meta.home_description,
-                "brand": {"@type": "Brand", "name": "Nexum Hosting"},
+                "provider": {"@type": "Organization", "name": "Nexum Hosting", "url": site_base + "/"},
                 "offers": [
                     {
                         "@type": "Offer",
