@@ -278,6 +278,7 @@ def main():
 
     write_extras(catalog_meta, plans, load_i18n("en"), PAGES, SITE_BASE, DIST)
     md_count = write_markdown_pages(DIST)
+    shutil.copy2(ROOT / "_worker.js", DIST / "_worker.js")  # must sit at deploy root for Pages advanced mode
     print(f"markdown pages written: {md_count}")
     home = (DIST / "index.html").read_text(encoding="utf-8")
     if LAUNCHED and 'content="noindex"' in home:
