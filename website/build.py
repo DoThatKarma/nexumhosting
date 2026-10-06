@@ -126,6 +126,91 @@ def enrich_checkout(plans, t):
         row["checkout_url"] = url
 
 
+# --- Markdown for agents (content negotiation) ---------------------------
+import html as _html_mod
+from html.parser import HTMLParser
+import re  # noqa: F401  (re-exported for _HTML2MD)
+
+
+class _HTML2MD(HTMLParser):
+    """Minimal stdlib HTML->Markdown converter for our own rendered pages.
+    Drops nav/header/footer/script/style and the duplicated hero <h1> keeps
+    structure: title->#, h2->##, h3->###, li->-, links -> [text](href)."""
+    SKIP = {"script", "style", "nav", "header", "footer", "noscript"}
+    HEAD = {1: "# ", 2: "## ", 3: "### ", 4: "#### "}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.skip, self.href, self.hbuf, self.heading = [], 0, None, None, 0
+        self.abuf = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP:
+            self.skip += 1
+        elif tag == "a":
+            self.href = dict(attrs).get("href")
+            self.abuf = []
+        elif tag in {"h1", "h2", "h3", "h4"}:
+            self.heading = int(tag[1]); self.hbuf = []
+        elif tag in {"p", "li", "br", "section", "article"} and tag == "li":
+            self.out.append("\n- ")
+        elif tag == "p":
+            self.out.append("\n\n")
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP:
+            self.skip = max(0, self.skip - 1)
+        elif tag == "a":
+            atext = "".join(self.abuf).strip() if self.abuf else ""
+            if self.href and not self.href.startswith("#"):
+                self.out.append(f"[{atext}]({self.href})" if atext else f"({self.href})")
+            self.href, self.abuf = None, None
+        elif tag in {"h1", "h2", "h3", "h4"} and self.hbuf is not None:
+            text = "".join(self.hbuf).strip()
+            if text:
+                self.out.append("\n\n" + self.HEAD[self.heading] + text)
+            self.hbuf, self.heading = None, 0
+
+    def handle_data(self, data):
+        if self.skip or not data.strip():
+            return
+        t = re.sub(r"\s+", " ", data.strip())
+        if self.hbuf is not None:
+            self.hbuf.append(t)
+        elif self.abuf is not None:
+            self.abuf.append(t)
+        else:
+            self.out.append(t + " ")
+
+
+def markdown_for(html_text: str, title: str) -> str:
+    p = _HTML2MD()
+    p.feed(html_text)
+    p.close()
+    body = "".join(p.out)
+    body = re.sub(r"\n{3,}", "\n\n", body).strip()
+    return f"# {title}\n\n{body}\n"
+
+
+def write_markdown_pages(dist: Path) -> int:
+    """Write .md next to each rendered HTML page (en root + /nb/)."""
+    titles = {
+        "index.html": "Nexum Hosting — Hosted Agent Zero",
+        "agent.html": "Meet your agent — Hosted Agent Zero",
+        "terms.html": "Terms of Service — Nexum Hosting",
+        "privacy.html": "Privacy Policy — Nexum Hosting",
+    }
+    n = 0
+    for name, title in titles.items():
+        for html_path in [dist / name, dist / "nb" / name]:
+            if not html_path.is_file():
+                continue
+            md = markdown_for(html_path.read_text(encoding="utf-8"), title)
+            html_path.with_suffix(".md").write_text(md, encoding="utf-8")
+            n += 1
+    return n
+
+
 def main():
     catalog_meta, plans = load_catalog()
     enrich_checkout(plans, load_i18n("en"))
@@ -192,6 +277,8 @@ def main():
             print(f"  {lang}: {self_url} -> {out.relative_to(ROOT)} ({out.stat().st_size} bytes)")
 
     write_extras(catalog_meta, plans, load_i18n("en"), PAGES, SITE_BASE, DIST)
+    md_count = write_markdown_pages(DIST)
+    print(f"markdown pages written: {md_count}")
     home = (DIST / "index.html").read_text(encoding="utf-8")
     if LAUNCHED and 'content="noindex"' in home:
         sys.exit("build FAILED: LAUNCH exists but noindex still in dist/index.html")
