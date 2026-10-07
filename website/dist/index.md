@@ -44,13 +44,13 @@ Fixed prices. Month to month. Cancel anytime.
 
 ### Small
 
-$16 /mo CPU (average max) 1.6 RAM (max) 3200 MB Process limit 360 Included credit $10 Mode Always on [Choose Small](https://billing.nxm.nu/products/agent-zero/small-agent-zero/checkout)
+$16 /mo CPU (average max) 1.6 RAM (max) 3200 MB Process limit 1000 Included credit $10 Mode Always on [Choose Small](https://billing.nxm.nu/products/agent-zero/small-agent-zero/checkout)
 
 Most popular 
 
 ### Medium
 
-$21 /mo CPU (average max) 2 RAM (max) 3500 MB Process limit 480 Included credit $15 Mode Always on [Choose Medium](https://billing.nxm.nu/products/agent-zero/medium-agent-zero/checkout)
+$21 /mo CPU (average max) 2 RAM (max) 3500 MB Process limit 600 Included credit $15 Mode Always on [Choose Medium](https://billing.nxm.nu/products/agent-zero/medium-agent-zero/checkout)
 
 ### Large
 

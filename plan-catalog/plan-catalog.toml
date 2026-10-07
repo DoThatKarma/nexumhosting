@@ -30,7 +30,7 @@ name = "Small"
 price_monthly = 16.0
 burst_cpus = "1.6"
 memory = "3200M"
-pids = 360
+pids = 1000
 nc_balance = 10
 on_demand = false
 
@@ -40,7 +40,7 @@ name = "Small On-Demand"
 price_monthly = 10.0
 burst_cpus = "1.6"
 memory = "3200M"
-pids = 360
+pids = 600
 nc_balance = 10
 on_demand = true
 idle_stop_hours = 2
@@ -51,7 +51,7 @@ name = "Medium"
 price_monthly = 21.0
 burst_cpus = "2"
 memory = "3500M"
-pids = 480
+pids = 600
 nc_balance = 15
 on_demand = false
 

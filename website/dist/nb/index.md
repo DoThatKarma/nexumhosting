@@ -44,13 +44,13 @@ Faste priser. Måned for måned. Avslutt når du vil.
 
 ### Small
 
-$16 /mnd CPU (snitt maks) 1.6 RAM (maks) 3200 MB Prosessgrense 360 Inkludert kreditt $10 Drift Alltid på [Velg Small](https://billing.nxm.nu/products/agent-zero/small-agent-zero/checkout)
+$16 /mnd CPU (snitt maks) 1.6 RAM (maks) 3200 MB Prosessgrense 1000 Inkludert kreditt $10 Drift Alltid på [Velg Small](https://billing.nxm.nu/products/agent-zero/small-agent-zero/checkout)
 
 Mest populær 
 
 ### Medium
 
-$21 /mnd CPU (snitt maks) 2 RAM (maks) 3500 MB Prosessgrense 480 Inkludert kreditt $15 Drift Alltid på [Velg Medium](https://billing.nxm.nu/products/agent-zero/medium-agent-zero/checkout)
+$21 /mnd CPU (snitt maks) 2 RAM (maks) 3500 MB Prosessgrense 600 Inkludert kreditt $15 Drift Alltid på [Velg Medium](https://billing.nxm.nu/products/agent-zero/medium-agent-zero/checkout)
 
 ### Large
 
