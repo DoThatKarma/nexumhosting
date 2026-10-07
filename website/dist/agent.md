@@ -6,7 +6,7 @@ Agent Zero Features — See What Your AI Agent Can Do | Nexum (/)
 - (/agent.html#meetyouragent)
 - (/#faq)(/nb/agent.html)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
 
-# Your own AI agent. Agent Zero hosting, ready in minutes.
+# Your own AI agent, ready in minutes. Norwegian host.
 
 A chat window forgets. Your agent develops. 
 

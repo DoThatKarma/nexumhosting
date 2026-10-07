@@ -1,6 +1,6 @@
 # Nexum Hosting
 
-> Hosted Agent Zero instances: your own AI agent on your own subdomain, provisioned automatically after verified payment. Main site: https://nexumhosting.net — agents live at username.nxm.nu. Operated from Norway; EU hosting in Germany.
+> Hosted Agent Zero instances: your own AI agent on your own subdomain, provisioned automatically after verified payment. Main site: https://nexumhosting.net — agents live at username.nxm.nu. Norwegian hosting with servers in Europe.
 
 ## Plans (USD/month, catalog v1)
 - Small: $16/mo — 1.6 CPU max, 3200 MB RAM, $10 included agent credit

@@ -140,7 +140,7 @@ def write_extras(meta, plans, t, pages, site_base, dist):
     )
     llms = f"""# Nexum Hosting
 
-> Hosted Agent Zero instances: your own AI agent on your own subdomain, provisioned automatically after verified payment. Main site: https://nexumhosting.net — agents live at username.nxm.nu. Operated from Norway; EU hosting in Germany.
+> Hosted Agent Zero instances: your own AI agent on your own subdomain, provisioned automatically after verified payment. Main site: https://nexumhosting.net — agents live at username.nxm.nu. Norwegian hosting with servers in Europe.
 
 ## Plans (USD/month, catalog v{meta.get('version')})
 {plan_lines}

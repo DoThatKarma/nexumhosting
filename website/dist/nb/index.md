@@ -1,6 +1,6 @@
 # Nexum Hosting — Hosted Agent Zero
 
-Agent Zero hosting fra et norsk selskap — klar på minutter | Nexum (/nb/)
+Hostet AI-agent (Agent Zero) — norsk vert, klar på minutter | Nexum (/nb/)
 - (/nb/agent.html#underthehood)
 - (/nb/#pricing)
 - (/nb/agent.html#meetyouragent)
@@ -8,7 +8,7 @@ Agent Zero hosting fra et norsk selskap — klar på minutter | Nexum (/nb/)
 
 Nexum Hosting · Agent Zero · *.nxm.nu 
 
-# Din egen AI-agent — hostet og klar på minutter.
+# Din egen AI-agent, klar på minutter. Norsk vert.
 
 Tilgjengelig direkte i nettleseren, på ditt eget tilpassede subdomene. Kjører i isolerte containere med krypterte per-agent-nettverk. Bruk den med TLS (HTTPS) på dittdomene.nxm.nu — provisionert automatisk etter betaling. [Velg en plan](https://nexumhosting.net/nb/#pricing)[Slik fungerer det](/nb/agent.html)
 - Automatisk provisjonering 
