@@ -6,7 +6,7 @@ Hva agenten din kan — Agent Zero-funksjoner | Nexum Hosting (/nb/)
 - (/nb/agent.html#meetyouragent)
 - (/nb/#faq)(/agent.html)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
 
-# Bli kjent med agenten din
+# Din egen AI-agent — hostet i Norge
 
 Et chatvindu glemmer. Agenten din utvikler seg. 
 

@@ -1,6 +1,6 @@
 # Nexum Hosting — Hosted Agent Zero
 
-Hosted Agent Zero — Your AI Agent, Ready in Minutes | Nexum (/)
+Agent Zero Hosting in Norway — Ready in Minutes | Nexum (/)
 - (/agent.html#underthehood)
 - (/#pricing)
 - (/agent.html#meetyouragent)
@@ -8,7 +8,7 @@ Hosted Agent Zero — Your AI Agent, Ready in Minutes | Nexum (/)
 
 Nexum Hosting · Agent Zero · *.nxm.nu 
 
-# Your own Agent. Hosted, isolated, ready in minutes.
+# Your own AI agent. Hosted in Norway, ready in minutes.
 
 Accessible directly in the browser, on your own custom subdomain. Runs in isolated containers with encrypted per-agent networks. Access it with TLS (HTTPS) on yourdomain.nxm.nu — provisioned automatically after payment. [Choose a plan](https://nexumhosting.net/#pricing)[How it works](/agent.html)
 - Automated provisioning 
