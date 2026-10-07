@@ -11,6 +11,7 @@ Outputs RGB PNGs to ../og/ :
     og-default-no, og-agent-no, og-pricing-no   1200x630 (Norwegian)
     social-square                               1080x1080
     plan-small/medium/large (=Small/Medium/Large), plan-professional (Custom)  1200x630
+    og-default-square                         1080x1080 (Telegram/X square variant)
 
 v2 changes (Telegram-thumbnail contrast round):
   - sublines: #6b7280 / inter-400  ->  #E5E7EB / inter-600
@@ -252,6 +253,11 @@ def SPECS():
              wordmark_y=128,
              glow=[(560, 300, 520, 80)],
              wm=(690, 712, 210), domain_y=902, domain_s=28),
+        dict(name='og-default-square', size=(1080, 1080), margin=80,
+             lines=[('Your own', 96), ('AI agent,', 96), ('ready in minutes', 96)], hy=300,
+             sub=[('Hosted Agent Zero on your own subdomain', LEAD)], sy=664, sub_s=34,
+             glow=[(560, 300, 520, 80), (160, 900, 320, 45)],
+             wm=(740, 740, 190), domain_y=908, domain_s=26),
         dict(name='og-default-no', size=(1200, 630), margin=60,
              lines=[('Din egen AI-agent,', 76), ('klar på minutter', 76)], hy=196,
              sub=[('Hosted Agent Zero på ditt eget subdomene', LEAD)], sy=424,
@@ -346,7 +352,7 @@ def render(spec):
     else:
         headline(d, xt, spec['hy'] * S, spec['lines'])
         if spec.get('sub'):
-            subline(d, xt, spec['sy'] * S, spec['sub'])
+            subline(d, xt, spec['sy'] * S, spec['sub'], size=spec.get('sub_s', 30))
         if spec.get('chips'):
             chips(d, xt, spec['chip_y'] * S, spec['chips'])
         if spec.get('wm'):
