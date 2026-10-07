@@ -30,7 +30,7 @@ name = "Small"
 price_monthly = 16.0
 burst_cpus = "1.6"
 memory = "3200M"
-pids = 1000
+pids = 600
 nc_balance = 10
 on_demand = false
 
@@ -61,6 +61,6 @@ name = "Large"
 price_monthly = 32.0
 burst_cpus = "2.5"
 memory = "4500M"
-pids = 600
+pids = 1000
 nc_balance = 25
 on_demand = false
