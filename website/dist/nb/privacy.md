@@ -4,7 +4,8 @@ Personvern — Nexum Hosting (/nb/)
 - (/nb/agent.html#underthehood)
 - (/nb/#pricing)
 - (/nb/agent.html#meetyouragent)
-- (/nb/#faq)(/privacy.html)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
+- (/nb/#faq)
+- (/nb/about.html)(/privacy.html)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
 
 # Personvern
 
@@ -25,6 +26,8 @@ Spørsmål om dette innholdet? Nå oss gjennom kundeområdet.
 - (/nb/#pricing)
 - (/nb/agent.html#meetyouragent)
 - (/nb/#faq)
+- (/nb/about.html)
+- (/nb/about.html)
 - (/nb/terms.html)
 - (/nb/privacy.html)
 - (https://billing.nxm.nu/login)

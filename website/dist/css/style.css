@@ -530,3 +530,11 @@ html.dark .lex-word { color: var(--accent); }
 .lex-pos { color: var(--text-muted); font-style: italic; font-size: 0.95rem; }
 .lex-def { margin: 0; }
 .lex-note { margin: 0.95rem 0 0; padding-top: 0.9rem; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.9rem; }
+
+
+/* About page: goal blocks 2-per-row + personal word box (CEO layout 2026-10-08) */
+.goals-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; margin: 1.4rem 0 2.2rem; }
+.goal { position: relative; padding-top: 2.6rem; }
+.goal-n { position: absolute; top: 1.1rem; left: 1.3rem; font-family: var(--font-head); font-weight: 700; color: var(--accent); letter-spacing: 0.08em; }
+.about-word { margin-top: 2.4rem; }
+@media (max-width: 760px) { .goals-grid { grid-template-columns: 1fr; } }

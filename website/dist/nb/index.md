@@ -4,7 +4,8 @@ Hostet AI-agent (Agent Zero) — norsk vert, klar på minutter | Nexum (/nb/)
 - (/nb/agent.html#underthehood)
 - (/nb/#pricing)
 - (/nb/agent.html#meetyouragent)
-- (/nb/#faq)(/)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
+- (/nb/#faq)
+- (/nb/about.html)(/)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
 
 Nexum Hosting · Agent Zero · *.nxm.nu 
 
@@ -13,7 +14,7 @@ Nexum Hosting · Agent Zero · *.nxm.nu
 Tilgjengelig direkte i nettleseren, på ditt eget tilpassede subdomene. Kjører i isolerte containere med krypterte per-agent-nettverk. Bruk den med TLS (HTTPS) på dittdomene.nxm.nu — provisionert automatisk etter betaling. [Velg en plan](https://nexumhosting.net/nb/#pricing)[Slik fungerer det](/nb/agent.html)
 - Automatisk provisjonering 
 - Per-agent isolasjon 
-- Vipps, Klarna & kort 
+- Klarna & kort 
 - Norsk operatør 
 
 ## Hva du får
@@ -73,7 +74,7 @@ Fire steg. Null manuelt oppsett.
 
 ### Velg plan og betal
 
-Vipps, Klarna eller kort via Stripe i kundeportalen på billing.nxm.nu. Ingen binding. 
+Klarna eller kort via Stripe i kundeportalen på billing.nxm.nu. Ingen binding. 
 - 2 
 
 ### Betaling verifiseres
@@ -90,6 +91,10 @@ Agenten din opprettes i sitt eget isolerte miljø med dedikerte ressurser og sub
 
 Du får innloggingsdetaljer. Agenten står på brukernavn.nxm.nu. Start, stopp og forny fra portalen. 
 
+Skjermet, ikke eksponert 
+
+Agenten din står aldri direkte eksponert mot internett. Den ligger bak en reverse proxy med kill-switch og to-faktor-autentisering — kun du kan nå agentens web UI, etter innlogging. 
+
 [Se nærmere på hvordan det fungerer →](/nb/agent.html#how)
 
 Hvor raskt er agenten min klar? 
@@ -98,7 +103,7 @@ Etter bekreftet betaling starter provisjoneringen automatisk. Betalingen re-veri
 
 Ja. Planene er faste tiers (Small, Medium, Large). Bytte gjøres i kundeportalen; ressursgrensene gjelder ved neste omstart av instansen din. Hvilke betalingsmetoder støttes? 
 
-Vipps, Klarna, bankkort og PayPal via Stripe — alt håndteres i kundeportalen på billing.nxm.nu. Er det binding? 
+Klarna, bankkort og PayPal via Stripe — alt håndteres i kundeportalen på billing.nxm.nu. Er det binding? 
 
 Nei. Du betaler måned for måned og kan avslutte når som helst. Hvor kjører agentene? 
 
@@ -122,6 +127,8 @@ Ja. Agenten din kjører i en isolert, kryptert container på eget privat nettver
 - (/nb/#pricing)
 - (/nb/agent.html#meetyouragent)
 - (/nb/#faq)
+- (/nb/about.html)
+- (/nb/about.html)
 - (/nb/terms.html)
 - (/nb/privacy.html)
 - (https://billing.nxm.nu/login)

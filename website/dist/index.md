@@ -4,7 +4,8 @@ Agent Zero Hosting — Norwegian Host, Ready in Minutes | Nexum (/)
 - (/agent.html#underthehood)
 - (/#pricing)
 - (/agent.html#meetyouragent)
-- (/#faq)(/nb/)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
+- (/#faq)
+- (/about.html)(/nb/)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
 
 Nexum Hosting · Agent Zero · *.nxm.nu 
 
@@ -73,7 +74,7 @@ Four steps. Zero manual setup.
 
 ### Pick a plan and pay
 
-Vipps, Klarna or card via Stripe in the client area at billing.nxm.nu. No lock-in. 
+Klarna or card via Stripe in the client area at billing.nxm.nu. No lock-in. 
 - 2 
 
 ### Payment is verified
@@ -90,6 +91,10 @@ Your agent is created in its own isolated environment with dedicated resources a
 
 You receive your credentials. Your agent lives at username.nxm.nu. Start, stop and renew from the portal. 
 
+Shielded, not exposed 
+
+Your agent is never exposed directly to the internet. It sits behind a reverse proxy with a kill-switch and two-factor authentication — only you can reach your agent's web UI, after login. 
+
 [A deeper look at how it works →](/agent.html#how)
 
 How fast is my agent ready? 
@@ -98,7 +103,7 @@ Once payment is confirmed, provisioning starts automatically. The payment is re-
 
 Yes. Plans are fixed tiers (Small, Medium, Large). Switch in the client area; the new resource limits apply at the next restart of your instance. Which payment methods are supported? 
 
-Vipps, Klarna, bank cards and PayPal via Stripe — all handled in the client area at billing.nxm.nu. Am I locked in? 
+Klarna, bank cards and PayPal via Stripe — all handled in the client area at billing.nxm.nu. Am I locked in? 
 
 No. You pay month to month and can cancel at any time. Where do the agents run? 
 
@@ -122,6 +127,8 @@ Yes. Your agent runs in an isolated, encrypted container on its own private netw
 - (/#pricing)
 - (/agent.html#meetyouragent)
 - (/#faq)
+- (/about.html)
+- (/about.html)
 - (/terms.html)
 - (/privacy.html)
 - (https://billing.nxm.nu/login)

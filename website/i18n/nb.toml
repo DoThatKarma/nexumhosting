@@ -11,10 +11,13 @@ agent_og_description = "Ekte Linux-arbeidsflate, vektorminne, multimodale modell
 agent_keywords = "agent zero funksjoner, agent zero hosting Norge, hostet AI-agent, hva kan en AI-agent gjøre, leie AI-agent, AI-agent med vektorminne, multimodal AI-agent, privat AI-agent"
 site_name = "Nexum Hosting"
 home_title = "Hostet AI-agent (Agent Zero) — norsk vert, klar på minutter | Nexum"
-home_description = "Hostet AI-agent hos norsk selskap: Agent Zero i isolert, kryptert miljø — klar på minutter. Fra $16/mnd. Betal med Vipps eller Klarna."
+home_description = "Hostet AI-agent hos norsk selskap: Agent Zero i isolert, kryptert miljø — klar på minutter. Fra $16/mnd. Betal med Klarna."
 home_og_title = "Hostet AI-agent med Agent Zero — norsk vert"
 home_og_description = "Din egen Agent Zero-instans: ekte Linux 24/7, isolerte containere, kryptert nettverk og egen subdomene. Fra $16/mnd — norskoperert, drift i EU."
 home_keywords = "agent hosting norge, ai agent hosting norge, agent zero norge, leie AI-agent, hostet AI-agent"
+about_title = "Om Nexum Hosting — norsk AI-agent-hosting | Nexum"
+about_description = "Hvem står bak Nexum Hosting? Et norsk selskap som gjør hostede Agent Zero AI-agenter tilgjengelige, rettferdig priset og private — våre mål og vårt løfte."
+about_og_title = "Om Nexum Hosting — våre mål"
 terms_title = "Bruksvilkår — Nexum Hosting"
 terms_description = "Bruksvilkårene for Nexum Hosting — i vanlig språk."
 privacy_title = "Personvern — Nexum Hosting"
@@ -39,7 +42,7 @@ mid_cta_2 = "Lå dette bra så langt? Se pakker og priser"
 cta_title = "Klar til å bli kjent med agenten din?"
 cta_body = "Velg et abonnement — fra $16/mnd. 30 % early bird, måned for måned."
 cta_primary = "Velg din plan"
-hero_title = "Din egen AI-agent, klar på minutter. Norsk vert."
+hero_title = "Din egen AI-agent — klar på minutter"
 hero_tagline = "Et chatvindu glemmer. Agenten din utvikler seg."
 hero_lead1 = "De fleste chatboter er bare det — en chatbot. Agent Zero er noe helt annet! Den utvikler seg jo mer du bruker den, og blir smartere jo mer du jobber med den — samtidig som den er like enkel å bruke. Den konsoliderer minne og gjør det om til maskinoptimalisert vektorbasert minne, slik at agenten alltid forbedrer konteksten: ingen nye chatvinduer når maks kontekstlengde er nådd."
 hero_lead2 = "Gi den en oppgave, og se hvordan den kjører kommandoer, installerer repos, søker på nettet etter løsninger og gjør alt oppgaven krever. Alt den bygger, lærer og husker kan sikkerhetskopieres lokalt og nås når som helst."
@@ -63,7 +66,7 @@ detail_title = "Agent Zeros nevrale nettverk"
 detail_intro = "Her er det store bildet. Inkludert det som virkelig skiller en agent fra en chatbot."
 resources_note = "Trenger agenten ekstra mye råkraft — for eksempel 3D-arbeid i Blender eller andre tunge kreative prosjekter — er Professional-planen laget nettopp for det."
 dhow_title = "Hvert steg, forklart"
-dh1_body = "Velg Small, Medium eller Large i kundeområdet og betal med Vipps, Klarna eller kort. Planen setter agentens ressursbudsjett — du kan oppgradere eller si opp når som helst."
+dh1_body = "Velg Small, Medium eller Large i kundeområdet og betal med Klarna eller kort. Planen setter agentens ressursbudsjett — du kan oppgradere eller si opp når som helst."
 dh2_body = "Før agenten din opprettes, dobbeltsjekker vårt eget system betalingen automatisk. Den ekstra kontrollen er grunnen til at du aldri betaler for en agent som aldri dukker opp."
 dh3_body = "Agenten din opprettes automatisk med planens ressurser, sitt eget private nettverk og sin egen adresse. Ingen saker, ingen kø — opprettelsen starter i det øyeblikket betalingen går gjennom."
 dh4_body = "Du får innloggingen din og agentens personlige adresse. Åpne den i hvilken som helst nettleser og kom i gang. Start, stopp og forny alt selv fra portalen."
@@ -181,6 +184,7 @@ body = "Skrive skript, bygge små verktøy, feilsøke kode — og klone inn GitH
 features = "Funksjoner"
 pricing = "Priser"
 how = "Bli kjent med agenten"
+about = "Om oss"
 faq = "FAQ"
 login = "Kundeportal"
 cta = "Kom i gang"
@@ -192,7 +196,7 @@ subtitle = "Tilgjengelig direkte i nettleseren, på ditt eget tilpassede subdome
 cta_secondary = "Slik fungerer det"
 badge_1 = "Automatisk provisjonering"
 badge_2 = "Per-agent isolasjon"
-badge_3 = "Vipps, Klarna & kort"
+badge_3 = "Klarna & kort"
 badge_4 = "Norsk operatør"
 
 cta_primary = "Velg en plan"
@@ -242,13 +246,17 @@ pro_details = "Professional er en tilpasset plan for bedrifter, team og brukere 
 title = "Slik fungerer det"
 subtitle = "Fire steg. Null manuelt oppsett."
 s1_title = "Velg plan og betal"
-s1_body = "Vipps, Klarna eller kort via Stripe i kundeportalen på billing.nxm.nu. Ingen binding."
+s1_body = "Klarna eller kort via Stripe i kundeportalen på billing.nxm.nu. Ingen binding."
 s2_title = "Betaling verifiseres"
 s2_body = "Systemet re-verifiserer fakturaen server-side før noe opprettes. Fail-closed: ingen betaling, ingen agent."
 s3_title = "Agenten provisioneres"
 s3_body = "Agenten din opprettes i sitt eget isolerte miljø med dedikerte ressurser og subdomene — fullt automatisert."
 s4_title = "Logg inn og kjør"
 s4_body = "Du får innloggingsdetaljer. Agenten står på brukernavn.nxm.nu. Start, stopp og forny fra portalen."
+
+
+security_note_title = """Skjermet, ikke eksponert"""
+security_note_body = """Agenten din står aldri direkte eksponert mot internett. Den ligger bak en reverse proxy med kill-switch og to-faktor-autentisering — kun du kan nå agentens web UI, etter innlogging."""
 
 [[faq.qa]]
 q = "Hvor raskt er agenten min klar?"
@@ -260,7 +268,7 @@ a = "Ja. Planene er faste tiers (Small, Medium, Large). Bytte gjøres i kundepor
 
 [[faq.qa]]
 q = "Hvilke betalingsmetoder støttes?"
-a = "Vipps, Klarna, bankkort og PayPal via Stripe — alt håndteres i kundeportalen på billing.nxm.nu."
+a = "Klarna, bankkort og PayPal via Stripe — alt håndteres i kundeportalen på billing.nxm.nu."
 
 [[faq.qa]]
 q = "Er det binding?"
@@ -291,6 +299,7 @@ q = "Kan jeg leie min egen AI-agent?"
 a = "Ja. Nexum Hosting kjører din egen Agent Zero-instans på en ekte Linux-maskin i en isolert container med kryptert nettverk — med egen subdomene, fra $16/mnd. Den er typisk i drift i løpet av få minutter etter verifisert betaling."
 
 [footer]
+about = "Om oss"
 tagline = "Hostede AI-agenter, klare på minutter."
 product = "Produkt"
 legal = "Juridisk"
@@ -385,3 +394,82 @@ decline = "Avslå"
 [[faq.qa]]
 q = "Er en hostet AI-agent trygg?"
 a = "Ja. Agenten din kjører i en isolert, kryptert container på eget privat nettverk, bak tofaktorinnlogging — med en kill-switch som holder web UI og domene låst til du har logget inn. Ingen delt filsystem med andre kunder."
+
+[about]
+title = """Om oss"""
+intro = """Nexum Hosting er et norsk selskap med én misjon: gjøre seriøse AI-agenter tilgjengelig for alle — uten servere, abonnementer eller binding."""
+goals_title = """Våre mål"""
+word_title = """Et personlig ord fra Bjørn"""
+word_signature = """— Bjørn, Nexum"""
+
+[[about.goal]]
+n = "01"
+title = """Tilgjengelig for alle"""
+body = """Vårt første og viktigste mål er å gjøre Agent Zero AI tilgjengelig for vanlige dataentusiaster som ikke har tid eller ressurser til å hoste egne servere. Vi vet at mange har lyst til å bruke kraftige AI-agenter, men oppsettet kan være overveldende.
+
+Jeg oppdaget dette da jeg brukte Claude Code — det var helt fantastisk, men enten ble jeg blokkert etter 30 minutter med abonnement, eller jeg brukte opp 100 kr på samme halvtimen med API-token. Det var frustrerende.
+
+Med Nexum slipper du alt det. Vi setter opp alt for deg, og du er i gang på to minutter. Ingen tekniske forhåndskunnskaper kreves."""
+
+[[about.goal]]
+n = "02"
+title = """Billigere enn de store"""
+body = """Vi gjør det billigere enn de store modellene ved å bruke billige, enkle modeller til å utføre enkle oppgaver — som å kjøre kommandoer — og mer kraftige modeller der det trengs.
+
+Systemet vårt bruker tre hovedmodeller: Organisasjon (som styrer samtalen), Utility (som utfører oppgaver) og Web browsing (som surfer og henter data). På denne måten får du Claude-lignende kvalitet til en brøkdel av prisen."""
+
+[[about.goal]]
+n = "03"
+title = """Personvern"""
+body = """Ved å bruke våre hostingtjenester, som er drevet fra Norge med norske standarder og syn på personvern, unngår du at modellleverandørene vet hvem som bruker modellene. Vi sender ikke slik data videre.
+
+Vi logger heller ikke hva du bruker modellene til, med mindre vi får masse misuse-klager. Dine data er dine data. Punktum. Som norsk selskap med servere i Europa er du dekket av GDPR og norske personvernstandarder."""
+
+[[about.goal]]
+n = "04"
+title = """Frihet"""
+body = """Siden dette er en AI-computer, ikke bare en AI-agent, kan du gjøre alt du kan gjøre med en PC. Den kjører Kali Linux som standard, og vi har også versjoner optimalisert for nettverkspenetreringstesting.
+
+Du kan be AI-en installere programmer med Linux-støtte (Debian-basert) så lenge det støtter tekstbaserte kommandoer. Den eneste grensen vil være lagringsplass."""
+
+[[about.goal]]
+n = "05"
+title = """Rettferdig pris"""
+body = """Dette prosjektet er basert på flere forks fra open-source programvare, og vi tar derfor ikke betalt for selve programmet. Vi tar en liten servicefee for å drifte servere, sette opp alt og kontinuerlig optimalisere tjenesten.
+
+Vi tar en beskjeden margin på 20 % i forhold til hva det koster oss å drifte. I tillegg lar vi token-krediter rulle over til neste måned. Vi er ikke her for å bli rike. Vi er her for å tilby en tjeneste vi selv elsker."""
+
+[[about.goal]]
+n = "06"
+title = """Fritt valg"""
+body = """Vi har forhåndsinnstilt og optimalisert agenten til å bruke de modellene som etter mye testing fungerer aller best — spesielt med tanke på kostnadene. Standardkonfigurasjonen er det vi anbefaler.
+
+Men vi har også lagt inn muligheten til å bruke Claudes aller nyeste modeller, for de som ønsker maksimal kvalitet. Vi merker modellene vi anbefaler — valget er ditt. Det er din agent."""
+
+[[about.goal]]
+n = "07"
+title = """Sikkerhet"""
+body = """Vi jobber hele tiden med å sikre tjenestene mest mulig. Hver agent er helt isolert fra hverandre, selv om de er på samme domene og servere. Se på det som en egen VPS.
+
+Isolasjonen skjer via Docker-containere med egne volumes, egne API-nøkler og egne miljøvariabler. Ingen bruker kan påvirke en annen."""
+
+[[about.goal]]
+n = "08"
+title = """Profesjonelle funksjoner"""
+body = """MCP-server, SSH, A2A (agent-til-agent) og mye mer. Terminal vil være tilgjengelig i nettleseren, slik at du kan bruke agentens OS direkte.
+
+Vi begynner med en blank slate uten annet enn standard Kali-repos installert. Som en ny PC: i starten går ting tregere fordi agenten må installere programmer og lære seg å bruke dem. Men etter hvert blir den bare raskere og mer kapabel."""
+
+[[about.goal]]
+n = "09"
+title = """Prosjekter og minne"""
+body = """Prosjekter kan aktiveres på tvers av chatter, slik at du slipper å passe på at chatten er i riktig prosjektmappe. Agenten får minnene fra det aktive prosjektet og behandler innholdet annerledes enn om et annet prosjekt er aktivt.
+
+Agenten har også mulighet til å kalle inn subagenter — researchers, developers og mer. Men dette lar vi deg utforske selv!"""
+
+[about_word]
+paragraphs = [
+  """Grunnen til at jeg har tatt meg så mye tid til å sette opp dette, er fordi jeg brukte Claude Code og syntes det var helt fantastisk — helt til jeg enten ble blokkert etter 30 min eller brukte opp 100 kr på samme halvtimen.""",
+  """Når jeg fikk satt opp dette selv, ble jeg veldig gira. Dette MÅ jeg dele med folket. Det gjør det mulig å jobbe lange sessioner med samme kvalitet som Claude — etter min mening bedre — men mye billigere.""",
+  """Mitt håp er at dette gjør at flere ser nytten av AI, istedenfor å bruke en tungvindt chatbot eller risikere å installere OpenClaw på PC-en. Vi tar ikke betalt for å bli rike — men for å tilby tjenester vi selv elsker!""",
+]

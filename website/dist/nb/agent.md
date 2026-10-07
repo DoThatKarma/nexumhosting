@@ -4,9 +4,10 @@ Hva agenten din kan — Agent Zero-funksjoner | Nexum Hosting (/nb/)
 - (/nb/agent.html#underthehood)
 - (/nb/#pricing)
 - (/nb/agent.html#meetyouragent)
-- (/nb/#faq)(/agent.html)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
+- (/nb/#faq)
+- (/nb/about.html)(/agent.html)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
 
-# Din egen AI-agent, klar på minutter. Norsk vert.
+# Din egen AI-agent — klar på minutter
 
 Et chatvindu glemmer. Agenten din utvikler seg. 
 
@@ -140,7 +141,7 @@ Fire steg. Null manuelt oppsett.
 
 ### 1Velg plan og betal
 
-Velg Small, Medium eller Large i kundeområdet og betal med Vipps, Klarna eller kort. Planen setter agentens ressursbudsjett — du kan oppgradere eller si opp når som helst. 
+Velg Small, Medium eller Large i kundeområdet og betal med Klarna eller kort. Planen setter agentens ressursbudsjett — du kan oppgradere eller si opp når som helst. 
 
 ### 2Betaling verifiseres
 
@@ -166,6 +167,8 @@ Nexum og Agent Zeros utviklingsteam er alltid på forkant med det som er mulig.
 - (/nb/#pricing)
 - (/nb/agent.html#meetyouragent)
 - (/nb/#faq)
+- (/nb/about.html)
+- (/nb/about.html)
 - (/nb/terms.html)
 - (/nb/privacy.html)
 - (https://billing.nxm.nu/login)

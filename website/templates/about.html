@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="wrap">
+    <h1>{{ t.about.title }}</h1>
+    <p class="hero-sub">{{ t.about.intro }}</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <h2>{{ t.about.goals_title }}</h2>
+    <div class="goals-grid">
+      {% for g in t.about.goal %}
+      <article class="card glass clip goal">
+        <span class="goal-n">{{ g.n }}</span>
+        <h3>{{ g.title }}</h3>
+        {% for para in g.body.split("\n\n") %}<p>{{ para }}</p>{% endfor %}
+      </article>
+      {% endfor %}
+    </div>
+    <aside class="lexicon-card glass clip about-word">
+      <p class="lex-head"><span class="lex-word">{{ t.about.word_title }}</span></p>
+      {% for para in t.about_word.paragraphs %}<p class="lex-def">{{ para }}</p>{% endfor %}
+      <p class="lex-note">{{ t.about.word_signature }}</p>
+    </aside>
+  </div>
+</section>
+{% endblock %}

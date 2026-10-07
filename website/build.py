@@ -48,6 +48,7 @@ if unknown:
 PAGES = {
     "index":   ("index.html", "/", "/nb/"),
     "agent":   ("agent.html", "/agent.html", "/nb/agent.html"),
+    "about":   ("about.html", "/about.html", "/nb/about.html"),
     "terms":   ("legal.html", "/terms.html", "/nb/terms.html"),
     "privacy": ("legal.html", "/privacy.html", "/nb/privacy.html"),
 }
@@ -197,6 +198,7 @@ def write_markdown_pages(dist: Path) -> int:
     titles = {
         "index.html": "Nexum Hosting — Hosted Agent Zero",
         "agent.html": "Meet your agent — Hosted Agent Zero",
+        "about.html": "About Nexum Hosting — Hosted Agent Zero",
         "terms.html": "Terms of Service — Nexum Hosting",
         "privacy.html": "Privacy Policy — Nexum Hosting",
     }

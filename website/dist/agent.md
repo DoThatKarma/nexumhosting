@@ -4,9 +4,10 @@ Agent Zero Features — See What Your AI Agent Can Do | Nexum (/)
 - (/agent.html#underthehood)
 - (/#pricing)
 - (/agent.html#meetyouragent)
-- (/#faq)(/nb/agent.html)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
+- (/#faq)
+- (/about.html)(/nb/agent.html)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
 
-# Your own AI agent, ready in minutes. Norwegian host.
+# Your own AI agent — ready in minutes
 
 A chat window forgets. Your agent develops. 
 
@@ -140,7 +141,7 @@ Four steps. Zero manual setup.
 
 ### 1Pick a plan and pay
 
-Pick Small, Medium or Large in the customer portal and pay with Vipps, Klarna or card. Your plan sets the agent's resource budget — upgrade or cancel anytime. 
+Pick Small, Medium or Large in the customer portal and pay with Klarna or card. Your plan sets the agent's resource budget — upgrade or cancel anytime. 
 
 ### 2Payment is verified
 
@@ -166,6 +167,8 @@ Nexum and Agent Zero's dev team are always on the edge of what is possible.
 - (/#pricing)
 - (/agent.html#meetyouragent)
 - (/#faq)
+- (/about.html)
+- (/about.html)
 - (/terms.html)
 - (/privacy.html)
 - (https://billing.nxm.nu/login)

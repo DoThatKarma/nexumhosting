@@ -43,7 +43,7 @@ A: Once payment is confirmed, provisioning starts automatically. The payment is 
 Q: Can I upgrade or downgrade later?
 A: Yes. Plans are fixed tiers (Small, Medium, Large). Switch in the client area; the new resource limits apply at the next restart of your instance.
 Q: Which payment methods are supported?
-A: Vipps, Klarna, bank cards and PayPal via Stripe — all handled in the client area at billing.nxm.nu.
+A: Klarna, bank cards and PayPal via Stripe — all handled in the client area at billing.nxm.nu.
 Q: Am I locked in?
 A: No. You pay month to month and can cancel at any time.
 Q: Where do the agents run?

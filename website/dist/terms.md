@@ -4,7 +4,8 @@ Terms of Service — Nexum Hosting (/)
 - (/agent.html#underthehood)
 - (/#pricing)
 - (/agent.html#meetyouragent)
-- (/#faq)(/nb/terms.html)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
+- (/#faq)
+- (/about.html)(/nb/terms.html)(https://billing.nxm.nu/login)(https://billing.nxm.nu/products/agent-zero)
 
 # Terms of Use
 
@@ -24,6 +25,8 @@ Questions about this content? Reach us through the client area.
 - (/#pricing)
 - (/agent.html#meetyouragent)
 - (/#faq)
+- (/about.html)
+- (/about.html)
 - (/terms.html)
 - (/privacy.html)
 - (https://billing.nxm.nu/login)

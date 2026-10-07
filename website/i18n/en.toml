@@ -11,10 +11,13 @@ agent_keywords = "agent zero features, agent zero hosting, hosted agent zero, wh
 agent_og_description = "A real Linux workspace, vector memory, multimodal models and your own subdomain — see what your hosted Agent Zero agent can do."
 site_name = "Nexum Hosting"
 home_title = "Agent Zero Hosting — Norwegian Host, Ready in Minutes | Nexum"
-home_description = "Hosted Agent Zero from a Norwegian company: your AI agent isolated, encrypted and ready in minutes. From $16/mo — pay with Vipps or Klarna."
+home_description = "Hosted Agent Zero from a Norwegian company: your AI agent isolated, encrypted and ready in minutes. From $16/mo — pay with Klarna."
 home_og_title = "Hosted Agent Zero — AI agent hosting from Norway"
 home_og_description = "Your own Agent Zero instance: real Linux 24/7, isolated containers, encrypted per-agent network and your own subdomain. From $16/month — 30% early bird."
 home_keywords = "agent zero hosting, AI agent hosting, hosted AI agent, agent hosting norway, ai agent norway"
+about_title = "About Nexum Hosting — Norwegian AI Agent Hosting | Nexum"
+about_description = "Who is behind Nexum Hosting? A Norwegian company making hosted Agent Zero AI agents accessible, fairly priced and private — our goals and our promise."
+about_og_title = "About Nexum Hosting — our goals"
 terms_title = "Terms of Service — Nexum Hosting"
 terms_description = "The Terms of Use for Nexum Hosting — in plain language."
 privacy_title = "Privacy — Nexum Hosting"
@@ -39,7 +42,7 @@ mid_cta_2 = "Liked what you saw so far? See plans and pricing"
 cta_title = "Ready to meet your agent?"
 cta_body = "Pick a subscription — from $16/month. 30% early bird, month to month."
 cta_primary = "Choose your plan"
-hero_title = "Your own AI agent, ready in minutes. Norwegian host."
+hero_title = "Your own AI agent — ready in minutes"
 hero_tagline = "A chat window forgets. Your agent develops."
 hero_lead1 = "Most chatbots are just that — a chatbot. Agent Zero is something different completely! It develops the more you use it, and gets smarter the more you work with it — while staying just as easy to use. It consolidates memory and converts it into machine-optimized vector-based memory, so your agent is always improving the context: no more starting a new chat window when the max context length is reached."
 hero_lead2 = "Give it a task, and watch how it runs commands, installs repos, searches the internet for solutions and does whatever the task needs. Everything it builds, learns and remembers can be backed up locally and accessed at any time."
@@ -63,7 +66,7 @@ detail_title = "Agent Zero's Neural network"
 detail_intro = "Here is the bigger picture. Including what truly sets an agent apart from a chatbot."
 resources_note = "If your agent needs extra raw power — say, 3D work in Blender or other heavy creative projects — the Professional plan is built exactly for that."
 dhow_title = "Each step, explained"
-dh1_body = "Pick Small, Medium or Large in the customer portal and pay with Vipps, Klarna or card. Your plan sets the agent's resource budget — upgrade or cancel anytime."
+dh1_body = "Pick Small, Medium or Large in the customer portal and pay with Klarna or card. Your plan sets the agent's resource budget — upgrade or cancel anytime."
 dh2_body = "Before your agent is created, our own system double-checks the payment automatically. That extra check is why you will never pay for an agent that never shows up."
 dh3_body = "Your agent is created automatically with your plan's resources, its own private network and its own address. No tickets, no queues — provisioning starts the moment your payment clears."
 dh4_body = "You receive your login and the agent's personal address. Open it in any browser and go. Start, stop and renew everything yourself from the portal."
@@ -181,6 +184,7 @@ body = "Write scripts, build small tools, debug code — and clone in GitHub pro
 features = "Features"
 pricing = "Pricing"
 how = "Meet your agent"
+about = "About us"
 faq = "FAQ"
 login = "Client area"
 cta = "Get started"
@@ -242,13 +246,17 @@ pro_details = "Professional is a custom tier for businesses, teams and users wit
 title = "How it works"
 subtitle = "Four steps. Zero manual setup."
 s1_title = "Pick a plan and pay"
-s1_body = "Vipps, Klarna or card via Stripe in the client area at billing.nxm.nu. No lock-in."
+s1_body = "Klarna or card via Stripe in the client area at billing.nxm.nu. No lock-in."
 s2_title = "Payment is verified"
 s2_body = "The invoice is re-verified server-side before anything is created. Fail-closed: no payment, no agent."
 s3_title = "Your agent is provisioned"
 s3_body = "Your agent is created in its own isolated environment with dedicated resources and subdomain — fully automated."
 s4_title = "Log in and run"
 s4_body = "You receive your credentials. Your agent lives at username.nxm.nu. Start, stop and renew from the portal."
+
+
+security_note_title = """Shielded, not exposed"""
+security_note_body = """Your agent is never exposed directly to the internet. It sits behind a reverse proxy with a kill-switch and two-factor authentication — only you can reach your agent's web UI, after login."""
 
 [[faq.qa]]
 q = "How fast is my agent ready?"
@@ -260,7 +268,7 @@ a = "Yes. Plans are fixed tiers (Small, Medium, Large). Switch in the client are
 
 [[faq.qa]]
 q = "Which payment methods are supported?"
-a = "Vipps, Klarna, bank cards and PayPal via Stripe — all handled in the client area at billing.nxm.nu."
+a = "Klarna, bank cards and PayPal via Stripe — all handled in the client area at billing.nxm.nu."
 
 [[faq.qa]]
 q = "Am I locked in?"
@@ -291,6 +299,7 @@ q = "Can I host my own AI agent without a server?"
 a = "Yes. Nexum Hosting runs your own Agent Zero instance on a real Linux machine in an isolated container with an encrypted per-agent network — you get your own subdomain, from $16/month. It typically goes live within minutes of verified payment."
 
 [footer]
+about = "About us"
 tagline = "Hosted AI agents, ready in minutes."
 product = "Product"
 legal = "Legal"
@@ -385,3 +394,82 @@ decline = "Decline"
 [[faq.qa]]
 q = "Is a hosted AI agent secure?"
 a = "Yes. Your agent runs in an isolated, encrypted container on its own private network, behind two-factor authentication — with a kill-switch that keeps the web UI and domain locked until you log in. No shared filesystem with other customers."
+
+[about]
+title = """About us"""
+intro = """Nexum Hosting is a Norwegian company on a mission: make serious AI agents available to everyone — without servers, subscriptions or lock-in."""
+goals_title = """Our goals"""
+word_title = """A personal word from Bjørn"""
+word_signature = """— Bjørn, Nexum"""
+
+[[about.goal]]
+n = "01"
+title = """Accessible to everyone"""
+body = """Our first and most important goal is to make Agent Zero AI accessible to ordinary tech enthusiasts who don't have the time or resources to host their own servers. Many want powerful AI agents, but the setup can be overwhelming.
+
+I discovered this using Claude Code — it was fantastic, but I was either locked out after 30 minutes on a subscription, or burned 100 kr on the same half hour with API tokens. Frustrating.
+
+With Nexum you skip all of that. We set everything up for you, and you are up and running in two minutes. No technical expertise required."""
+
+[[about.goal]]
+n = "02"
+title = """Cheaper than the big ones"""
+body = """We make it cheaper than the big models by using cheap, simple models for simple tasks — like running commands — and more powerful models where they matter.
+
+The system uses three main models: Organisation (steering the conversation), Utility (executing tasks) and Web browsing (surfing and fetching data). That is how you get Claude-like quality at a fraction of the price."""
+
+[[about.goal]]
+n = "03"
+title = """Privacy"""
+body = """Our hosting is operated from Norway, with Norwegian standards and attitudes to privacy — so model providers do not know who is using the models. We do not pass that data on.
+
+We do not log what you use the models for either, unless we receive mass misuse complaints. Your data is your data. Full stop. As a Norwegian company with servers in Europe, you are covered by GDPR and Norwegian privacy standards."""
+
+[[about.goal]]
+n = "04"
+title = """Freedom"""
+body = """This is an AI computer, not just an AI agent — you can do everything you can do with a PC. It runs Kali Linux by default, and we also have versions optimised for network penetration testing.
+
+You can ask the AI to install any program with Linux (Debian-based) support, as long as it works with text-based commands. The only limit is storage space."""
+
+[[about.goal]]
+n = "05"
+title = """Fair price"""
+body = """This project builds on several open-source forks, so we do not charge for the software itself. We take a small service fee to run servers, set everything up and continuously optimise the service.
+
+We take a modest 20% margin on running costs. Token credits roll over to the next month. We are not here to get rich — we are here to offer a service we love ourselves."""
+
+[[about.goal]]
+n = "06"
+title = """Free choice"""
+body = """We have pre-configured and optimised the agent to use the models that — after extensive testing — work best, especially considering cost. The standard configuration is what we recommend.
+
+But you can also use the very latest Claude models if you want maximum quality. We mark the models we recommend — the choice is yours. It is your agent."""
+
+[[about.goal]]
+n = "07"
+title = """Security"""
+body = """We work continuously to secure the service as much as possible. Every agent is fully isolated from the others, even on the same domain and servers. Think of it as your own VPS.
+
+Isolation is done with Docker containers with separate volumes, separate API keys and separate environment variables. No user can affect another."""
+
+[[about.goal]]
+n = "08"
+title = """Professional features"""
+body = """MCP server, SSH, A2A (agent-to-agent) and much more. The terminal is available in the browser, so you can use the agent's OS directly.
+
+We start from a blank slate with nothing but the standard Kali repositories. Like a new PC: things are slower at first while the agent installs programs and learns to use them — then it just keeps getting faster and more capable."""
+
+[[about.goal]]
+n = "09"
+title = """Projects and memory"""
+body = """Projects can be activated across chats, so you do not have to keep track of which chat is in the right project folder. The agent receives the memories of the active project and treats content differently than when another project is active.
+
+The agent can also call in sub-agents — researchers, developers and more. But we will let you explore that yourself!"""
+
+[about_word]
+paragraphs = [
+  """The reason I have spent so much time setting this up is that I used Claude Code and thought it was absolutely fantastic — until I was either locked out after 30 minutes or burned 100 kr in the same half hour.""",
+  """When I got this set up myself, I got really excited. This I MUST share with the people. It makes it possible to work long sessions with the same quality as Claude — in my opinion better — but much cheaper.""",
+  """My hope is that this helps more people see the value of AI, instead of using a cumbersome chatbot or risking installing OpenClaw on their PC. We do not charge to get rich — but to offer services we love ourselves!""",
+]
