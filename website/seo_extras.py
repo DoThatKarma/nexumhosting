@@ -41,9 +41,9 @@ def json_ld_for(page, t, plans, site_base):
         return ""
     rows = plans
     # Plan preview images (1200x630 OG cards) per displayed tier. Filenames per
-    # CEO brief 2026-10-06: plan-bas.png = Small, plan-mellom.png = Medium,
-    # plan-stor.png = Large. Fail closed on missing mapping (house rule).
-    PLAN_IMAGES = {"liten": "plan-bas.png", "mellom": "plan-mellom.png", "stor": "plan-stor.png"}
+    # CEO decision 2026-10-07: plan-small/medium/large.png (was bas/mellom/stor).
+    # Fail closed on missing mapping (house rule).
+    PLAN_IMAGES = {"liten": "plan-small.png", "mellom": "plan-medium.png", "stor": "plan-large.png"}
     for r in rows:
         if r["key"] not in PLAN_IMAGES:
             sys.exit(f"build FAILED: no plan image mapping for displayed plan {r['key']} — add it to PLAN_IMAGES in seo_extras.py")
