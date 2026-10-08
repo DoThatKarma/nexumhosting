@@ -29,9 +29,9 @@ Not unlike using big tech — and getting locked into their environment.
 
 [See plans and pricing →](/#pricing)
 
-## Agent Zero's Neural network
+## Inside Agent Zero's Neural network
 
-Here is the bigger picture. Including what truly sets an agent apart from a chatbot. 
+More about Agent Zero capabilities, including what sets an agent apart from a chatbot. 
 
 ### A real Machine — not a chat window
 

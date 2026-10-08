@@ -29,9 +29,9 @@ Ikke ulikt big tech — bruk miljøet deres, og du er låst fast.
 
 [Se pakker og priser →](/nb/#pricing)
 
-## Agent Zeros nevrale nettverk
+## Innblikk i Agent Zeros nevrale nettverk
 
-Her er det store bildet. Inkludert det som virkelig skiller en agent fra en chatbot. 
+Mer om Agent Zeros evner, inkludert det som skiller en agent fra en chatbot. 
 
 ### En ekte maskin — ikke et chatvindu
 
