@@ -397,6 +397,7 @@ a = "Ja. Agenten din kjører i en isolert, kryptert container på eget privat ne
 
 [about]
 title = """Om oss"""
+draft_note = """Denne siden er under utvikling — innholdet vil bli utvidet fortløpende."""
 intro = """Nexum Hosting er et norsk selskap med én misjon: gjøre seriøse AI-agenter tilgjengelig for alle — uten servere, abonnementer eller binding."""
 goals_title = """Våre mål"""
 word_title = """Et personlig ord fra Bjørn"""
