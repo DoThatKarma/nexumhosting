@@ -188,7 +188,7 @@ about = "Om oss"
 faq = "FAQ"
 login = "Kundeportal"
 cta = "Kom i gang"
-draft_note = "30 % EARLY BIRD-pris for de første 1 000 kundene — sikre deg prisene før mva. kommer til."
+draft_note = "STILL UNDER DEVELOPMENT! LANSERES SNART! 30 % EARLY BIRD-pris for de første 1 000 kundene — sikre deg prisene før mva. kommer til."
 
 [hero]
 title = "Din egen AI-agent, klar på minutter. Norsk vert."
@@ -397,7 +397,6 @@ a = "Ja. Agenten din kjører i en isolert, kryptert container på eget privat ne
 
 [about]
 title = """Om oss"""
-draft_note = """Denne siden er under utvikling — innholdet vil bli utvidet fortløpende."""
 intro = """Nexum Hosting er et norsk selskap med én misjon: gjøre seriøse AI-agenter tilgjengelig for alle — uten servere, abonnementer eller binding."""
 goals_title = """Våre mål"""
 word_title = """Et personlig ord fra Bjørn"""

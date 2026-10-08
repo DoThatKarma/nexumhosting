@@ -397,7 +397,6 @@ a = "Yes. Your agent runs in an isolated, encrypted container on its own private
 
 [about]
 title = """About us"""
-draft_note = """This page is under development — content will be expanded over time."""
 intro = """Nexum Hosting is a Norwegian company on a mission: make serious AI agents available to everyone — without servers, subscriptions or lock-in."""
 goals_title = """Our goals"""
 word_title = """A personal word from Bjørn"""

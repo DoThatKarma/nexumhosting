@@ -11,8 +11,6 @@ About Nexum Hosting — Norwegian AI Agent Hosting | Nexum (/)
 
 Nexum Hosting is a Norwegian company on a mission: make serious AI agents available to everyone — without servers, subscriptions or lock-in. 
 
-This page is under development — content will be expanded over time. 
-
 ## Our goals01 
 
 ### Accessible to everyone
